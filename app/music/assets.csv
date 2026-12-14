@@ -1,0 +1,250 @@
+﻿文件,秒,循环,来源,引用素材,峰值 dBFS,均方根 dBFS,SHA256
+audio_001.wav,0.2273469387755102,False,Vehicle / CC0 1.0,boots-leather-step-01.wav,-8.58,-24.9,058769de8856897ba8b52301ccf99ba45548bd133eed4aa3d687da28acf98b1c
+audio_002.wav,0.574,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_concrete_001.ogg,-3.98,-25.07,d34f6fbf7b48230f07aac629dfb7146436c2696205bdeda5fee59586c1c53a2c
+audio_003.wav,0.583,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_concrete_002.ogg,-3.98,-25.67,44665a86043b297340b07e32d699a67d822196dfb95825dd84726a8caab2b533
+audio_004.wav,0.584,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_concrete_003.ogg,-3.98,-25.74,d298c910d50065ea05e88ba2b5035a3269bb7f9b6e9b25f388678b979043eb4f
+audio_005.wav,0.579,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_grass_000.ogg,-3.98,-25.27,a6b5bff1f2dd1910f75c196dcf1e80adb25c559d1df395139ff553adc99ebf23
+audio_006.wav,0.584,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_grass_001.ogg,-3.98,-23.74,f3ebf391bd8c96590a18ed714257e2bdfb866246846b3d0b483bd2bf595b465f
+audio_007.wav,0.58,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_grass_002.ogg,-3.98,-25.11,97a972fa14d37d16f753d414cf0af39957bc1fd67087cb4c78c7f15c36b1bb6c
+audio_008.wav,0.582,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_grass_003.ogg,-3.98,-25.14,0d399a406c56d68c5028ff1a9edd0148753750d80b76fd12a74de5198824699f
+audio_009.wav,0.586,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_wood_000.ogg,-3.98,-25.19,5c2e2dde477e9dfcb397383a994e069bf6882bd0f019639504132b0990ebc941
+audio_010.wav,0.571,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_wood_001.ogg,-3.98,-24.75,cbd51886b4ca5e6ff6a00c63fc3cf5d38b5b245db2b0df231509d7c3dfbd1804
+audio_011.wav,0.573,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_wood_002.ogg,-3.98,-24.51,5fcc72d2d8734898dca8c605eff8501f0fb0858275ba11094f4e1022f2288ba7
+audio_012.wav,0.589,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_wood_003.ogg,-3.98,-24.24,b1fa2c63a15d571e5411478b55980033018dd383f9a42109f289eafe8e160552
+audio_013.wav,0.782,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_carpet_000.ogg | kenney_impact-sounds/Audio/footstep_grass_000.ogg,-3.98,-26.07,f156d8676d516aa85c83ce3ab051a04d7a16d2639abb0b27735bd9b140890b09
+audio_014.wav,0.767,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_carpet_001.ogg | kenney_impact-sounds/Audio/footstep_grass_001.ogg,-3.98,-21.7,9002ed763939f64443d373583b1637ab9ead0d5f3228b37ada6c2b16ccce2be4
+audio_015.wav,0.781,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_carpet_002.ogg | kenney_impact-sounds/Audio/footstep_grass_002.ogg,-3.98,-23.57,249c2a6a09292e68d364f354f277435725953e09d7fccbfc534ce085f7f50211
+audio_016.wav,0.782,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_carpet_003.ogg | kenney_impact-sounds/Audio/footstep_grass_003.ogg,-3.98,-25.74,0134bb312e309adeb35899d55f4f5a31e9026a3c70d21f887e87fac7842a3d57
+audio_017.wav,0.553,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_snow_000.ogg | kenney_impact-sounds/Audio/impactGlass_light_000.ogg,-3.98,-24.31,286f79b3a5bbabef0e5b2b1adce3c1cf506db0b7ddf620dce07bfa0f45ae4877
+audio_018.wav,0.553,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_snow_001.ogg | kenney_impact-sounds/Audio/impactGlass_light_001.ogg,-3.98,-22.29,4053e0c162237dd21df602bc132b5f9a1253ba73352489be983ce6798758dabe
+audio_019.wav,0.555,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_snow_002.ogg | kenney_impact-sounds/Audio/impactGlass_light_002.ogg,-3.98,-22.18,2a4109ef43040375ea0a3ff7fb6dd4763b4a5aba0ce92419b5d58544a2fa8deb
+audio_020.wav,0.569,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_snow_003.ogg | kenney_impact-sounds/Audio/impactGlass_light_003.ogg,-3.98,-25.18,7a5aa6736b64e15749c160a6ef0fb7af2ebda6c5ea44a2061da4cafe2b867e63
+audio_021.wav,0.5213832199546485,False,rubberduck / CC0 1.0,splash_08.ogg,-9.69,-27.38,1fe9d0c4370db537127d0cbf708515769f8beed81f07bf5adae0dfcb6a564d46
+audio_022.wav,0.7,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_concrete_001.ogg,-4.9,-19.86,9bcbdd591a1042d18cf09f188acfc6011ee49dc724a3cdbb4afad0d768f3e8dc
+audio_023.wav,0.75,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_concrete_002.ogg,-4.58,-19.87,c534337fe45868b7f8d09e2e4105aff4ac3f1a0b1e2151d0c33060acf0bc25f4
+audio_024.wav,0.708,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_concrete_003.ogg,-5.19,-19.86,fb7b07b7fb1083273b8739181697849f6e9d0ddcf17d40ce01a4d70580155192
+audio_025.wav,0.933,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactPlate_light_000.ogg | kenney_rpg-audio/Audio/metalClick.ogg,-3.98,-27.47,8e447fa7a067bc38abed587d09711d4c17e65de1ad47dd429b3d4e0df694d9b8
+audio_026.wav,0.948,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactPlate_light_001.ogg | kenney_rpg-audio/Audio/metalClick.ogg,-3.98,-27.92,ef585da3252ad148aa359b311aa3a26ec50fa4bcd227d463e2e2c141f4ad00f4
+audio_027.wav,0.957,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactPlate_light_002.ogg | kenney_rpg-audio/Audio/metalClick.ogg,-3.98,-28.06,bfb17791d7fda4ca470a6e74e36e8cafe6fa7db187f9d15e62729449044fe766
+audio_028.wav,0.737,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactMetal_light_001.ogg | kenney_impact-sounds/Audio/impactMetal_light_002.ogg | kenney_impact-sounds/Audio/impactMetal_light_003.ogg | kenney_rpg-audio/Audio/metalClick.ogg,-3.98,-26.3,626d658bab6307b482ea97bd73a5de1384bc6231de6be8b6996b5d34162e2451
+audio_029.wav,0.733,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactMetal_light_002.ogg | kenney_impact-sounds/Audio/impactMetal_light_003.ogg | kenney_impact-sounds/Audio/impactMetal_light_004.ogg | kenney_rpg-audio/Audio/metalClick.ogg,-3.98,-27.14,aea80d47168473b893f61a47a15b7a564d949bab6be489c0306f61895cd37c7b
+audio_030.wav,0.732,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactMetal_light_000.ogg | kenney_impact-sounds/Audio/impactMetal_light_003.ogg | kenney_impact-sounds/Audio/impactMetal_light_004.ogg | kenney_rpg-audio/Audio/metalClick.ogg,-3.98,-25.62,2d7a0655496a47e88917e0e2f0a43c3d8b553f3d383221a3cf9590a39181d5ae
+audio_031.wav,0.581,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/handleSmallLeather.ogg,-3.98,-28.03,f1b11dd8866eaeecad6e21a2d777a6b00b5d4ad815a1e7db682e808923cee42d
+audio_032.wav,0.624,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/handleSmallLeather2.ogg,-3.98,-27.39,db40fe8621b08eb5522124e747eb4f5c479c9838fb0ecfa69234e5df4ff05f94
+audio_033.wav,0.578,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/handleSmallLeather.ogg,-3.98,-28.13,9ea7b1dca90d71412c08af6fcf76d1228f8c63800a3ba1fc52d29c05ed9d1d0b
+audio_034.wav,1.246,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/doorOpen_1.ogg,-3.98,-26.13,4a9bb1059722cad9098d55ea9e4e77f6d3c6c0269b68f6afc788a499debdada5
+audio_035.wav,1.77,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/doorOpen_2.ogg,-3.98,-28.42,5926d0e6760ab0a8b3b73eee64fc39cc1b225b612734685d36a2afa8a542cd6e
+audio_036.wav,0.822,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/doorClose_1.ogg,-3.98,-22.25,874cee565b4954cb90cd99430976e9264da9d767a49dcfd677e00b747bd73489
+audio_037.wav,0.891,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/doorClose_2.ogg,-3.98,-21.46,e6ad7e963d0a66c8fd7fe3e5a9975b62094f0bea583d697af5cfbe06ae55360d
+audio_038.wav,0.979,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/creak1.ogg,-3.98,-21.33,5b3e34f848af3bee87da8bd192328d7c616977b7617b3e0d372cf288d9b4e14e
+audio_039.wav,1.138,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/creak2.ogg,-3.98,-20.95,2718786a9ccbb68b61babf595d431f93037c6ef3b47debbc8563816092e70caa
+audio_040.wav,1.177,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_concrete_000.ogg | kenney_impact-sounds/Audio/footstep_concrete_001.ogg | kenney_impact-sounds/Audio/footstep_concrete_002.ogg | kenney_impact-sounds/Audio/footstep_concrete_003.ogg,-3.98,-28.63,6f80c419c04ec112d8daf18dab136c0471ee0febd0327e48460b1a547cd2667f
+audio_041.wav,1.176,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_concrete_001.ogg | kenney_impact-sounds/Audio/footstep_concrete_002.ogg | kenney_impact-sounds/Audio/footstep_concrete_003.ogg | kenney_impact-sounds/Audio/footstep_concrete_004.ogg,-3.98,-28.54,8c9b05eab23ee5dd29d0534da4456b443c072468e59b8902dbdb4fc52a4e3a2b
+audio_042.wav,1.192,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_concrete_000.ogg | kenney_impact-sounds/Audio/footstep_concrete_001.ogg | kenney_impact-sounds/Audio/footstep_concrete_002.ogg | kenney_impact-sounds/Audio/footstep_concrete_003.ogg,-3.98,-27.0,de8e0dff7a8332bba9f347e7d143a1c61ea424477f00651a7206ac4bd3714c49
+audio_043.wav,1.198,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/footstep_concrete_001.ogg | kenney_impact-sounds/Audio/footstep_concrete_002.ogg | kenney_impact-sounds/Audio/footstep_concrete_003.ogg | kenney_impact-sounds/Audio/footstep_concrete_004.ogg,-3.98,-26.42,aa66db4d6a8984341936686dc359deb693cfdaa4b838abc54d0805e1a323035a
+audio_044.wav,1.064,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/handleCoins.ogg,-3.98,-33.66,3c30c035ed98d9324c5aeee1389b957ad60e6b7ac55d3ea741e1a58545fc6bdd
+audio_045.wav,0.659,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/handleCoins2.ogg,-3.98,-27.73,4dbd0485fdd56eac0d444affdfd52b3d644cb661bdc2e4f203aa91fe905a4430
+audio_046.wav,0.546,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactMetal_medium_000.ogg,-3.98,-22.31,7ed99cd7983ed4c77573052c51944e60fd7ae9824ac925c4be5017a7f8baeab3
+audio_047.wav,0.481,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactMetal_medium_001.ogg,-3.98,-23.6,07984cfb7c526ea746581c698a7e5b5322e8112a99203c3a6e74826a84f6f698
+audio_048.wav,0.569,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/bookPlace1.ogg,-3.98,-24.18,8b0d93e9f52fec5fb6b56e94234e7b2a2da891983018dc5ddc3bd5d2bfb11d2e
+audio_049.wav,0.602,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/bookPlace2.ogg,-3.98,-24.46,8b1f2a1e3cc9d4b1fdde0cd099bb4cd69abe440f705eae6f670a7867162ed322
+audio_050.wav,0.4614965986394558,False,qubodup / CC0 1.0,swallow-03.flac,-6.63,-23.7,bc55c040d510c78bccfbdb7fe44b8d243752a5c57b410eca39df98ee9426753a
+audio_051.wav,0.4816780045351474,False,qubodup / CC0 1.0,swallow-04.flac,-7.33,-23.1,dca3e0a0684e2cf820c8c5cc71052fa22bb5bce9c254b05fadbcc14209e6c7bb
+audio_052.wav,1.248,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/bookFlip1.ogg | kenney_rpg-audio/Audio/cloth1.ogg,-3.98,-32.5,4d33a73b73df9a5c67ba714658643b81baa9627199348c933abecf8ffc924808
+audio_053.wav,1.015,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/bookFlip2.ogg | kenney_rpg-audio/Audio/cloth2.ogg,-3.98,-29.66,329f00e7307bb159077653cfd7ea9dbcc0bd8cd4a6be8bff1275d8260e4bfd74
+audio_054.wav,1.063,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/cloth1.ogg | kenney_rpg-audio/Audio/metalLatch.ogg,-3.98,-29.26,bd5593469698286c24449ee6dc51df5f09bea36777bad2990419ddfb61d9cb1b
+audio_055.wav,0.864,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/cloth2.ogg | kenney_rpg-audio/Audio/metalLatch.ogg,-3.98,-25.9,160bae6aa0b5182a15d856a163dea6b804d82af44346ffa12adf21735d0a0acf
+audio_056.wav,1.058,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/beltHandle1.ogg | kenney_rpg-audio/Audio/cloth1.ogg,-3.98,-28.38,42ab52a0a4f9564f31a3dafbfc91f04cf495a709b4c3db4a365a21f93ab78eb4
+audio_057.wav,0.86,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/beltHandle2.ogg | kenney_rpg-audio/Audio/cloth2.ogg,-3.98,-25.65,4e58d5052b68a3c71dd81b454b3d90ef192a15cc50a3a1fece805e3ec0108c9c
+audio_058.wav,1.063,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactGlass_light_000.ogg | kenney_rpg-audio/Audio/cloth1.ogg,-3.98,-25.11,55087eddfb5c4384eda5782a43741b4f38df9fcc40f0e7ab670845c37e3abe17
+audio_059.wav,0.866,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactGlass_light_001.ogg | kenney_rpg-audio/Audio/cloth2.ogg,-3.98,-23.92,e3cf3da75ed02d34ccf172b0629ad1259392044a9ea19285c9c795e436d4c180
+audio_060.wav,0.67,False,原创合成,,-4.75,-19.85,4f2a8fa7432dd7049312088fc63b2eebd78d65b8cf85257b052f6938243eeead
+audio_061.wav,0.67,False,原创合成,,-5.21,-19.83,bd620a50e5a65a6ebb7892d0700abdcd234f14a4a30597f0a1f42c0a53a0e94b
+audio_062.wav,0.2135827664399093,False,artisticdude / CC0 1.0,swish_2.wav,-7.66,-24.38,5c119e4cea32cd06c644e0cd5e3aca2e5be61424275f7909a223ce220190a30d
+audio_063.wav,0.955,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/knifeSlice2.ogg,-4.0,-20.03,33421447317fe4e95042b655c41b129401812c588861891d97f2722f34c62d4a
+audio_064.wav,0.864,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/knifeSlice.ogg,-4.49,-19.96,6c22114f701394da1008a2adabd421c45ff9993900024575517dd500e1574fc7
+audio_065.wav,0.965,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/knifeSlice2.ogg,-4.45,-20.02,25c0c6011da84abd7b8910a43be98da3fe4a1177c9e1ac0d0d4385f0af837847
+audio_066.wav,1.1,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/cloth1.ogg,-4.83,-19.99,4613b0c943192002763b85e2f4169b623facbf05c5a8cb89784fea12217b1dca
+audio_067.wav,0.88,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/cloth2.ogg,-4.63,-19.86,47ef8d02ad09568d498c2a4422011accc9614d10e84f061fcd0e67913241b6e5
+audio_068.wav,0.978,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/cloth3.ogg,-5.1,-19.92,d717ef48af40f0b5282c8c5c3ff0db72d7510f4f2ea6e2976ba7af2fce0d9e4a
+audio_069.wav,0.918,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/cloth4.ogg,-4.16,-19.95,579ff8ba65ad9adbfc14984c22d478b4c5bcc44406931b8cdcbd9c75571e8f1c
+audio_070.wav,0.899,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/knifeSlice.ogg,-3.98,-22.15,b58b1d080097bde3ff5822c4d457ef7b25a6e296783c460147e40acaea4d7a97
+audio_071.wav,0.977,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/knifeSlice2.ogg,-3.98,-22.04,c80d3af5a863a48f188ba1984aeff4ffaf19ecc27c3677e600dfb12344e4a7a0
+audio_072.wav,0.895,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/knifeSlice.ogg,-3.98,-21.95,ec678e4b17a6ed32583b22db6836c58588c41e80b2df7665ca70122cca9dda1b
+audio_073.wav,0.965,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/knifeSlice2.ogg,-3.98,-22.57,f23aa23c74da1f0d289f81a5748ee3ae4d115215daabbf00a3143ed8579e651f
+audio_074.wav,1.135,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/cloth1.ogg,-5.31,-19.9,79a17a2c66245b59ba623004f87a6c1e1722d9cf1be1e49c965212fd45893a46
+audio_075.wav,0.956,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/cloth2.ogg,-5.93,-19.8,0527323f25a4e154b03f066f430e91f1b0371795544392269f509784838319e0
+audio_076.wav,0.953,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/cloth3.ogg,-4.75,-19.88,eb68860fa3519806993f5b0eb86a9f1f66c1a366d85c40b5f3331ae72fcf999e
+audio_077.wav,1.005,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/cloth4.ogg,-4.82,-19.85,e4e38e62336d0ae8147e19e02e670533e2dcfddadd838e4ca1f95257b9b9dd16
+audio_078.wav,1.11,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/creak1.ogg | kenney_rpg-audio/Audio/creak2.ogg,-6.4,-18.96,75dac08849065a64617a3b2bb86ef23037a9b91910304e2afbe8e110efa3b7ca
+audio_079.wav,1.295,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/creak1.ogg | kenney_rpg-audio/Audio/creak2.ogg | kenney_rpg-audio/Audio/creak3.ogg,-6.91,-18.97,467aa8cb65c6750acb2c83250d59bd157ce6bce9ff5b0c6b6c8a716790d43120
+audio_080.wav,1.3,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/creak1.ogg | kenney_rpg-audio/Audio/creak3.ogg,-7.48,-18.93,83facf10b55a053deda21aa7aa868e0a8cfbbfef6e1e4911ba33e5635bf0168d
+audio_081.wav,0.2752380952380952,False,artisticdude / CC0 1.0,Bow.wav,-8.91,-25.33,b5905dfabe0bebb4d58a6594cb5973c64661ed9ec40f4bcd249a63fee7006f94
+audio_082.wav,0.615,False,Kenney CC0 + 混音,kenney_ui-audio/Audio/switch10.ogg,-5.9,-19.8,bb7e71104bd50130fc4af60db865f272daa759c0485a5453a32ba7100a4822fd
+audio_083.wav,0.615,False,Kenney CC0 + 混音,kenney_ui-audio/Audio/switch11.ogg,-5.25,-19.81,4a7ce05bbbf772aa5f57e0c92f9f0a843e28e4ba55cee5acc0e318c8ca5b0bf3
+audio_084.wav,0.69,False,原创合成,,-3.98,-19.96,b211aaf94d94e1b499f6d332bd93abe13ae1719ba64eb50c13c046080abdbe10
+audio_085.wav,0.704,False,原创合成,,-5.0,-19.88,150200c07e88925ce5ae0c3d5befd03fd30fdb56ec0b57dd88ad8b803601943a
+audio_086.wav,0.69,False,原创合成,,-4.54,-19.92,db407c0963cde2b50d6910769cec587fc7591d1a1addc76ee1659d069009247a
+audio_087.wav,0.608,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactPunch_medium_000.ogg,-3.98,-21.08,94026e42009c406fa84c67e1e0aeba3a0e4014b5dc06d0ad4c43b87c18bc370a
+audio_088.wav,0.614,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactPunch_medium_001.ogg,-3.98,-20.83,13bcf155a3d8ca985752b0000a00c22d2767f7b3d35acae663e62b7a706c09e0
+audio_089.wav,0.645,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactPunch_medium_002.ogg,-3.98,-20.87,d96a5fc7cbbddd51456912ead7c050759436290d8987cd3f9d26b785313ac6e7
+audio_090.wav,0.729,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/knifeSlice.ogg | kenney_rpg-audio/Audio/knifeSlice2.ogg,-3.98,-20.96,5878897220d126d0c36952fea7695a28056d15b25bbf70bbdd9e259cdbf8f723
+audio_091.wav,0.758,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/knifeSlice.ogg | kenney_rpg-audio/Audio/knifeSlice2.ogg,-3.98,-21.22,b65246f6364a274dc99b9039dd2fd01cfa1830a5441f1478198b812ebe717f3e
+audio_092.wav,0.726,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/knifeSlice.ogg | kenney_rpg-audio/Audio/knifeSlice2.ogg,-3.98,-20.37,586725af9a74d2ffa8c7d506d829f7fef1a4866524d2bef3453ebdba01129afe
+audio_093.wav,0.928,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactPunch_heavy_000.ogg | kenney_rpg-audio/Audio/chop.ogg,-3.98,-24.18,d044f3b0fc4be4b0069c165caa4516f62f1e7f04bc32f7afd0eda98e6c4bdd21
+audio_094.wav,0.831,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactPunch_heavy_001.ogg | kenney_rpg-audio/Audio/chop.ogg,-3.98,-23.02,bbd0bab73334b16841c4ae8bb8d2549a92cda57d060b1e55f5b39e2361c89db7
+audio_095.wav,0.789,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactPunch_heavy_002.ogg | kenney_rpg-audio/Audio/chop.ogg,-3.98,-23.31,b960c2df4285baea2461bdc25a16de388921c771357dc18309776176d4e38ffd
+audio_096.wav,1.266,False,原创合成,,-5.2,-19.78,5fb27e524d75b5dac95fd95e0d8a54b9fe7e2c1c5b87382fda9066b8ec90e4f4
+audio_097.wav,1.25,False,原创合成,,-6.18,-19.76,b5354b31247e113d8807e465216c77fa5e8b8ba2450891fdae3e160f2a095367
+audio_098.wav,0.976,False,原创合成,,-4.88,-19.87,d50264ef8ad7a262fb081a823866d5e18066948fb898a4f20e95df0f5855215d
+audio_099.wav,0.81,False,原创合成,,-4.38,-19.92,338140d40e89956a34c303529a27453ec93464c2c547e5e2783c51bd70496d4a
+audio_100.wav,1.205,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactSoft_heavy_000.ogg,-4.99,-19.82,903b96f3307fad51d8f622746065adb46d5f24fcf0b5a557eeb40b02cf88652d
+audio_101.wav,1.08,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactSoft_heavy_001.ogg,-5.71,-19.83,80516a7eb6cc04d62a11a7f13321732472b342127f45677725adfcac3de3a6a5
+audio_102.wav,1.406,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactGlass_medium_000.ogg,-5.36,-19.76,00bb84083d56d8f9054aea7a62c38c905a0a75b21c5a0c603d851c893c043030
+audio_103.wav,1.475,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactGlass_medium_001.ogg,-5.5,-19.8,9caf42446c02388163e65833ab56b4827db98e9e1516da6d27ca805794dbd03b
+audio_104.wav,1.26,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactGlass_medium_000.ogg,-4.79,-19.83,153fe4aa2b0835122df0ec0860190cccc7238e32b05053c29012f186f387d8b7
+audio_105.wav,1.273,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactGlass_medium_001.ogg,-4.47,-19.84,bc8bee36d5b5fe484421a0334fc9072f22a5197851b083203f88894b08365f55
+audio_106.wav,1.422,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactGlass_heavy_000.ogg | kenney_impact-sounds/Audio/impactGlass_medium_000.ogg,-5.13,-19.82,1ffa8d167ad93393e4bcd27d514322961575a6a2e6d9f981024864a13ea355a8
+audio_107.wav,1.535,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactGlass_heavy_001.ogg | kenney_impact-sounds/Audio/impactGlass_medium_001.ogg,-5.98,-19.76,aa530047ce06ba1041310592170a25bda7424fe71d5dfaab1e3c73536ef0a4af
+audio_108.wav,1.229,False,原创合成,,-3.98,-20.26,ad67543158980d81955f63017cde093b38e8c85377358413612fcfe3dcd8cef3
+audio_109.wav,1.261,False,原创合成,,-3.98,-20.54,e787287c9b0962215a7b008d9049231a25128a08d1f1d28a2b6b4b4486f11253
+audio_110.wav,1.015,False,原创合成,,-4.35,-19.87,38f72c22cea1abdb709f70d9016e5c8cf2d578a72c66459f35e1e2ac4e3c5ace
+audio_111.wav,0.877,False,原创合成,,-4.01,-19.91,3bf51bf1189b3d9367cfa480b44af24f01180eca41d27559cd5019035bd7ffc2
+audio_112.wav,1.104,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactMetal_light_000.ogg,-3.98,-20.97,f69ec97055369414ff0e31b8cc1278b881fc79e0c8751f85b5647449d1ca1a38
+audio_113.wav,1.075,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactMetal_light_001.ogg,-3.98,-21.42,09ba34b4add44480f9cdf8d00b230b7c9b358ba9e90382bb4cec1cee28fceeb4
+audio_114.wav,1.496,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactMining_000.ogg | kenney_impact-sounds/Audio/impactMining_001.ogg | kenney_impact-sounds/Audio/impactMining_002.ogg | kenney_impact-sounds/Audio/impactMining_003.ogg,-5.29,-19.78,60b39853ef01fe58061a7124a4224f946fe1918b30a97de78e21df5a501c81cf
+audio_115.wav,1.724,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactMining_001.ogg | kenney_impact-sounds/Audio/impactMining_002.ogg | kenney_impact-sounds/Audio/impactMining_003.ogg | kenney_impact-sounds/Audio/impactMining_004.ogg,-5.52,-19.76,ec3ec7b7a397b87b7ead8983dadcc69a665248747ad28ba3ced1105e9f2a8339
+audio_116.wav,1.272,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactMining_000.ogg | kenney_impact-sounds/Audio/impactMining_001.ogg | kenney_impact-sounds/Audio/impactMining_002.ogg | kenney_impact-sounds/Audio/impactMining_003.ogg,-6.0,-19.77,39b26144b393f2ded9fb61df0f8de3a9f0d404c07c077f95bf0037478a70fd32
+audio_117.wav,1.365,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactMining_001.ogg | kenney_impact-sounds/Audio/impactMining_002.ogg | kenney_impact-sounds/Audio/impactMining_003.ogg | kenney_impact-sounds/Audio/impactMining_004.ogg,-3.98,-20.29,8679ad1c5a443a3e2d4ca4f7815b048de9bfab94f732b05851e48725beb6fbbc
+audio_118.wav,1.209,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactMining_000.ogg | kenney_impact-sounds/Audio/impactMining_001.ogg | kenney_impact-sounds/Audio/impactMining_002.ogg | kenney_impact-sounds/Audio/impactMining_003.ogg,-5.57,-19.85,5d850659cc34b012d571ec4be8aa20bd98fd3decc28b36cb3cfc5e12d04b823c
+audio_119.wav,1.403,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactMining_001.ogg | kenney_impact-sounds/Audio/impactMining_002.ogg | kenney_impact-sounds/Audio/impactMining_003.ogg | kenney_impact-sounds/Audio/impactMining_004.ogg,-6.14,-19.81,fb9d627b47aec304a82919d63c6044251f137410f0e8705b513afe8c8120a608
+audio_120.wav,1.091,False,原创合成,,-4.82,-19.84,634054ac8ab5cf1b4056fd2921d970041afe810c933fad14ecf2cb16d2f57f79
+audio_121.wav,1.004,False,原创合成,,-3.98,-19.94,8c94e21addcdddf9232c18486891ef15a11efb8d16710ff94fcf47f342db2163
+audio_122.wav,0.849,False,原创合成,,-4.22,-19.95,d267f6f1915527beeb1e7e021a1b677cadcc8fd9a5ea3a8c647af63ef0f551a7
+audio_123.wav,0.837,False,原创合成,,-4.32,-19.93,b6f222f91535af41ed944c02f846510266a2221780267fe856ee70e5fa2fa864
+audio_124.wav,1.034,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactPunch_medium_000.ogg,-4.8,-19.75,6724c984c82885a56ea1fca43e771f5d05f0e6d058b3c2c50f5b5e0e544b1c64
+audio_125.wav,1.039,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactPunch_medium_001.ogg,-5.47,-19.79,453400081251677a572e9e5c77412b55962d6def1ab6b7df7c74561bb77503ff
+audio_126.wav,1.281,False,原创合成,,-4.96,-19.8,b83316c35bab96f5e212ccffd501dd953f9f1cb3f2f3cc955d9cbe2826c33cc3
+audio_127.wav,1.277,False,原创合成,,-5.01,-19.77,e8e02fb465e94182426b59c6fa5fe5a47704274593f22981008d4657d9f0c039
+audio_128.wav,1.063,False,原创合成,,-4.57,-19.82,d6daaa8b0954a4ee47f9d86df4a145571cee729dbd3d2c8bdaec87e8cbb2760a
+audio_129.wav,1.089,False,原创合成,,-4.9,-19.83,49635dd4b292f3cdb026cc01b8714a833723105e070e265e3a18c2878b841c98
+audio_130.wav,1.133,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactSoft_medium_000.ogg,-6.54,-19.74,ca3c8b696b12ec9575f5847d4593de133cd6b72b0249b615bb80eb5ec047e410
+audio_131.wav,1.349,False,Kenney CC0 + 混音,kenney_impact-sounds/Audio/impactSoft_medium_001.ogg,-5.76,-19.73,3e999fe16c38e0e971bec2a7ca0e072bd4eb319ac5312711f60c836e1dd3953e
+audio_132.wav,1.136,False,原创合成,,-5.84,-19.79,51074eb27c2d39c7c02ec4967bcae2038007862a6b97e81e8cc8efd9a85ef83d
+audio_133.wav,1.184,False,原创合成,,-6.08,-19.78,3d519caf90d8e4c4a17fffe524be23b352bde59ba51fb81b6d072ac1a8d1892f
+audio_134.wav,1.38,False,原创合成,,-4.55,-19.9,9d2386cbc28787705fc247742350269497b098df591039ab137a268d6f075d9f
+audio_135.wav,1.38,False,原创合成,,-4.0,-19.95,8ecc965428aeb2464d480a1411186f769744e670d829d4737cbad1d8c68b8998
+audio_136.wav,1.258,False,原创合成,,-4.93,-19.86,e6f762e495b3464fb2ac5fba30670b2471f6e339aff669ae3c59e756e29b75ee
+audio_137.wav,1.206,False,原创合成,,-5.75,-19.85,eaf8006cb49d01458886fa010ffce72e9f982f748fca531c6d4674c2339826bd
+audio_138.wav,1.214,False,原创合成,,-6.05,-19.78,9e17f7e5c9a7ac777e10bcbaddeb5ae0430c3bed9bbf03b5d182487fc651d714
+audio_139.wav,1.176,False,原创合成,,-5.98,-19.79,a4d9f8aa990f3708ac8f1e7a855724f7cffa0bc41ab5c3f457f85feaecd3079f
+audio_140.wav,1.38,False,原创合成,,-4.5,-19.98,1caa9e732855b41e28a73c0fd6674a6e9fcb0ab8e2c1e0f37303b0b546ec60de
+audio_141.wav,1.38,False,原创合成,,-3.98,-20.2,c862dcfb6767bbc6629390b35123427adab83624d67d108413f089b5ee5d0339
+audio_142.wav,1.137,False,原创合成,,-6.03,-19.88,04f1977a2935e6b01a11fdc3f1df6ab1376c48ae3653be430a243fddb46f50a0
+audio_143.wav,1.038,False,原创合成,,-5.85,-19.86,7a17ddce2b5a94514971eb736c15c54cf8154a5ae68fdc65fe1ee88e3d456e9b
+audio_144.wav,0.6606802721088435,False,JaggedStone / CC0 1.0,magical_6_0.ogg,-15.12,-24.82,4756b3248ac16d8bd69e599a95e32925d3e8e726e2edc6ddc295e88bc172351e
+audio_145.wav,1.155,False,原创合成,,-5.91,-19.77,30c0b0f8a0e5a808e1d806505cb1de150202b4be547f3288a26dd5abfd1f07b6
+audio_146.wav,1.379,False,原创合成,,-3.98,-20.25,289ba305cc5a29179b86c3c3bf7c24436d01ff31477a1c56081e76422979f078
+audio_147.wav,1.377,False,原创合成,,-3.98,-20.18,cc21ba068f6696ac607f61c1f1b5066fbb2b1f4de828948393187175ef70e895
+audio_148.wav,1.278,False,原创合成,,-5.23,-19.84,3f7a58a2139731328999300fd36f9447ac594638766f66344bd1d6aa41bc539f
+audio_149.wav,1.216,False,原创合成,,-5.48,-19.85,4e585e31b3cf367a21ab5f1e0bc328db579c6eb60e034a83ff2790bfb561d65c
+audio_150.wav,1.747,False,原创合成,,-5.84,-19.79,4e1de158f1c4b3e81b24e160f08e05cfd0f6cb2756a9d29aa94f13a19e1f708d
+audio_151.wav,1.754,False,原创合成,,-5.06,-19.82,25332fdb3edd85e13e456c92f11ec805795e8e773a7f3cd1d22b2a9fce5e4339
+audio_152.wav,1.714,False,原创合成,,-5.94,-19.74,8e477bb6699fa906f6a13f57ed7c074f1a6dbddbbd12000434c9246e3a705a2d
+audio_153.wav,1.717,False,原创合成,,-5.94,-19.76,10cd4b7d9b80041a92abb422acab9a14510fc13977f397d7b28bb5bb8d94f2ea
+audio_154.wav,1.782,False,原创合成,,-8.37,-19.69,c79529dabb3be3f7441f7fdd68f81422979452e16bc0beef16ad57750ea6bdfd
+audio_155.wav,1.782,False,原创合成,,-8.55,-19.69,d43a3aacf9b8faf7ed8c580e0f548a6dc9ebfe46c283e2646819f084fc4203c1
+audio_156.wav,1.129,False,原创合成,,-5.75,-19.78,6cfa3d200d5c659947760fcd750cccb0dcc81cc65a27ede58462f3a8f1188259
+audio_157.wav,1.133,False,原创合成,,-5.42,-19.8,478b039f62050b234f1b6de6424ff158d056f54869e612a2e56e926281952ada
+audio_158.wav,1.379,False,原创合成,,-3.98,-19.94,fb8b0a8df71c04f25857ae4a4bb425c1974ac99f752181502d4baff0cf243f31
+audio_159.wav,1.38,False,原创合成,,-5.28,-19.86,f1af489bf865712da25510d5a2061f5a9c1718a1df28ae7bc58d3fa7fdde8450
+audio_160.wav,1.055,False,原创合成,,-4.99,-19.87,e7191a6ac951150bab9b4e48f5e8f7f651bcf664e55e95d039cbf83dcc7a20b3
+audio_161.wav,1.057,False,原创合成,,-5.02,-19.89,c32f50fb641d2ee7ea5e26bbc2bf81c4e2d4eb3527fe3c84eed2d53644e1d5e3
+audio_162.wav,1.872,False,原创合成,,-5.76,-19.75,6f46d9a5306190fa4a8e963035503c4780c1517d417ab42a62979f30ebdb6e90
+audio_163.wav,1.875,False,原创合成,,-6.16,-19.75,a378ded13a17e90847bfa6200f5708367687ab9b2015fbf441d28d405a8d1a9f
+audio_164.wav,1.813,False,原创合成,,-5.82,-19.79,a011b4a3aab10fdb2f892ae85fc6832997ead5346cf9d847854e9ec06574f17c
+audio_165.wav,1.818,False,原创合成,,-5.37,-19.78,54e2d94e52e810695fd61e9504bdf0b395fdf1427e2f508d83750ac944575b02
+audio_166.wav,1.904,False,原创合成,,-8.44,-19.67,2889c688cf0f2747935044077254211e90eed34b66bd5eb8f73b6740c1615959
+audio_167.wav,1.904,False,原创合成,,-7.93,-19.68,4d1867bf4395cc959bb4e1c8bfd81ba1473fbc6dcd940036ec54cf6efc8607cb
+audio_168.wav,0.15,False,Kenney CC0 + 混音,kenney_ui-audio/Audio/rollover3.ogg,-10.04,-23.35,a4e7e7c8995190b39dcf43fb01e4371602d0b960ad5e7ed01b62597360346dd3
+audio_169.wav,0.15,False,Kenney CC0 + 混音,kenney_ui-audio/Audio/rollover4.ogg,-8.97,-23.34,555c451f2f143c40fde0a84990ee2f7ab42dd91875e004374df39fefa0344b75
+audio_170.wav,0.15,False,Kenney CC0 + 混音,kenney_ui-audio/Audio/click3.ogg,-9.28,-23.33,04699d8c31b3422e1cead7261b6878e8364f1de5ffa18b8b8489cc2def929617
+audio_171.wav,0.15,False,Kenney CC0 + 混音,kenney_ui-audio/Audio/click4.ogg,-6.76,-23.38,33c3b4666cd84c12082de67b16815bbb900253149e4040ed0fcd8c96778113a8
+audio_172.wav,0.201,False,Kenney CC0 + 混音,kenney_ui-audio/Audio/switch13.ogg,-7.94,-23.32,cd1c4e6045f7952aeae3107ec2119aa9aeabc87ceaf5f0ec385c4a681de0961a
+audio_173.wav,0.201,False,Kenney CC0 + 混音,kenney_ui-audio/Audio/switch14.ogg,-10.01,-23.31,188a0a7a8ee6ed822efae6fabd948d3059016a38c41ae1f014bc175195017663
+audio_174.wav,0.201,False,Kenney CC0 + 混音,kenney_ui-audio/Audio/switch13.ogg,-7.29,-23.33,7142f122034cf2f2a674f1d0ccd58c2f48202acee08acc471cabd7f884955e4d
+audio_175.wav,0.201,False,Kenney CC0 + 混音,kenney_ui-audio/Audio/switch14.ogg,-7.53,-23.33,ce6cfd38a4bb4fd16f9ae5fc02531e6a4957d93835ab6fdffdb3fbe7e1573db9
+audio_176.wav,0.201,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/bookOpen.ogg,-8.43,-23.37,08a4f0de18b24529c7bb2869a76c45eb4166c63e435ff26b8970a630d9b2a638
+audio_177.wav,0.201,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/bookOpen.ogg,-9.92,-23.33,2e94e1132bdcf4a02813cbaf22af7eb07e541dcf8b42884baf17463d94aefd33
+audio_178.wav,0.201,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/bookClose.ogg,-8.71,-23.36,daf1aafa9ae67b9ca85820a9469efdfde4044b922c3c3f5bc3e4c5e0fd8c4a46
+audio_179.wav,0.201,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/bookClose.ogg,-8.39,-23.39,1c15702853ece371381eb521b288c39c817c8738a3126a61210b30518c616b9e
+audio_180.wav,0.202,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/bookFlip3.ogg,-6.3,-23.39,a9cf2ce2dc6b1109aca8fdfe311ae18cbc76da98829eef4264cd72032db9c0c5
+audio_181.wav,0.63,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/bookFlip1.ogg,-3.98,-24.44,b1a0f9fe70fba176abe82e3439cf9ac4562823a24c76bec4ae1a566c034055ad
+audio_182.wav,0.201,False,Kenney CC0 + 混音,kenney_ui-audio/Audio/switch13.ogg,-9.22,-23.32,682ddf0912e8b6cd0d81892fc3ddfe5f37e8ab9f55822437fe38b53909019851
+audio_183.wav,0.201,False,Kenney CC0 + 混音,kenney_ui-audio/Audio/switch14.ogg,-9.26,-23.31,cf27d0359da14e51464875bd47628b31e6667a61f43ba0d11ed6c7d28440dd90
+audio_184.wav,0.201,False,Kenney CC0 + 混音,kenney_ui-audio/Audio/switch13.ogg,-8.59,-23.31,e5a52cdcba357d8e2daf1ee005f84fbc6374d9d8601957fb8d1a86c05952caf6
+audio_185.wav,0.201,False,Kenney CC0 + 混音,kenney_ui-audio/Audio/switch14.ogg,-8.79,-23.31,af81250e7b944a637ee1d58c1a3664b67c95f24cb75f2bb12f23fcab1b1efb17
+audio_186.wav,1.329,False,原创合成,,-9.43,-23.36,7df9a7e5d5fd459ec29c21fce20188f27ae9a78ee6d400c6d987129e3e6ceaab
+audio_187.wav,1.329,False,原创合成,,-8.93,-23.36,2a72fac656615e312e282639b1e5f2c894a435c17bb215551eb74791af7b6017
+audio_188.wav,1.686,False,原创合成,,-9.23,-23.34,f21b3a70c2b716db060cba1b2411ca1d7650c68a2a24a5983ccb4ac50cc44a0e
+audio_189.wav,1.686,False,原创合成,,-8.61,-23.34,48a39c35dd2869ead02a328a46601db84ba90ab8c447239b9622800ebcc838a9
+audio_190.wav,1.448,False,原创合成,,-9.55,-23.35,f0449d564b6e05ee99141eb0f49cf2b9b6baa53744cc59c4f2a2c87204d97749
+audio_191.wav,1.448,False,原创合成,,-9.26,-23.35,969d33715b0fc5506e5435859a2679edb8a94272315dee07d10aaabd62734ecb
+audio_192.wav,1.567,False,原创合成,,-8.98,-23.34,87ba19f0b6c2489cad9a832b767c6285330ce242fc6eba07c700e0075e65fb4f
+audio_193.wav,1.567,False,原创合成,,-9.36,-23.34,44507bcb1dc7cb9543ad5c2f9e90f55abd8c6be877c9c29cd823e28cc7c625c4
+audio_194.wav,1.567,False,原创合成,,-9.4,-23.36,29ad5c62240b366bc8ffc96c5ef55083ebb51870be2a1dbcedfbdc2d1d2aa5e9
+audio_195.wav,1.567,False,原创合成,,-10.49,-23.34,6fd1656d9ef36d2d75b3957750957f11dd47c7ffa053c2b5905e09ca5e6e9b1b
+audio_196.wav,1.567,False,原创合成,,-9.7,-23.34,9a673ebff85b338155d9f643748ad8ea2639f3cdd5ce3988366b6e7684d22ca9
+audio_197.wav,1.567,False,原创合成,,-8.89,-23.34,0859693f7ba430f13074336d2356cece308f6ad5ad7645af8efabeba3bdbad24
+audio_198.wav,1.448,False,原创合成,,-9.38,-23.38,8f9a49f2e9302a375e8ded9aab9d3c32f123d88fa179828a74ac01fc839bf03b
+audio_199.wav,1.448,False,原创合成,,-8.85,-23.36,53a84016125e6aef554c05a3f551085935f78a3d6dbbc5cf1be8e7195c39d84a
+audio_200.wav,1.448,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/metalLatch.ogg,-5.94,-23.37,4f5bdc3b341b935d714a8afd1a6a8cb32bc9e5df19a418c1657b8a259b46773d
+audio_201.wav,1.448,False,Kenney CC0 + 混音,kenney_rpg-audio/Audio/metalLatch.ogg,-7.0,-23.37,5ff02ec37b5bf145f7c392bd671f7f46edfc080a87e2737a79f5721d5df829d1
+audio_202.wav,1.448,False,原创合成,,-9.31,-23.34,9e2a9aec019b326bb56014ce9bd2050a1d230c163230836e6a47a0e23ee1b712
+audio_203.wav,1.448,False,原创合成,,-9.02,-23.37,f4f8826d012e19cc53fe81895dc1c857bc26ba6bfb2f79323abafcc26fd358da
+audio_204.wav,1.448,False,原创合成,,-10.41,-23.34,ea5a38c4fdad2f5356b892f95a6b687454517faa7cabcb7b65e55b7ef995fb08
+audio_205.wav,1.448,False,原创合成,,-10.04,-23.35,aa00929b5d88d4d133ce9ce472a5312f15121a4f011f4453136b7500c4e54af4
+audio_206.wav,1.567,False,原创合成,,-8.49,-23.35,3071aa0a77f2265e124a38c68c267d560697b5ba632a9d7921ffc5392c8a9354
+audio_207.wav,1.567,False,原创合成,,-8.61,-23.35,1e47f7e1028855df1a7c09ed1ca353daa8c91e777bfda9b84d5af6158bafcd11
+audio_208.mp3,7,False,原创配乐,,-11.91,-23.92,bd812d2012e8edd6461ddf8e06092948191463fab9ac8f36be6d7f235a76ab3f
+audio_209.mp3,3,False,原创配乐,,-12.12,-23.92,5f7db16d705060a204046cbf2b5b04e2e9ed6bd8196a2ea27008acf0865d89fc
+audio_210.mp3,3,False,原创配乐,,-11.82,-23.92,3544dfe11a3f1db169fd9edaf6162b1d2674944b81997d33246344528b857971
+audio_211.mp3,7,False,原创配乐,,-11.77,-23.94,29736fa6a2d4fa9069dc35cecb0ce28528b87fdbc68c1f93233329129f157482
+audio_212.mp3,5,False,原创配乐,,-11.55,-23.92,242c8d375d57f754771c78ed3422a05e49bd52f6ceb6c744457076d9e551da36
+audio_213.mp3,4,False,原创配乐,,-9.87,-23.93,4ae0fb802a46b4d551750189ab1d7b921314a101c83ed37bef98481cb59070d3
+audio_214.mp3,4,False,原创配乐,,-10.38,-23.94,52d71fd72cb90ad03fea21937b21188dad250eae45e032650c656cb3ec5969f1
+audio_215.mp3,5,False,原创配乐,,-8.23,-23.93,c5426dcd9980195c1a646fdf9e840d20f42b3d63384803409fc458906e5f3c3b
+audio_216.mp3,6,False,原创配乐,,-10.95,-23.92,1605bdb2bef04549227df886e5e2775600f0a09b76dfb2b05b5606e3a3bda620
+audio_217.mp3,4,False,原创配乐,,-11.34,-23.93,3d9337fa1465c43f65b77e8393314fc842c0b471e90a3d9142db9ca0077ae42b
+audio_218.mp3,5,False,原创配乐,,-10.25,-23.93,77fdff3654b0410b30aae25e7d0ff6c1b1156d35186ab7df34db727c23f6aa00
+audio_219.mp3,4,False,原创配乐,,-10.69,-23.93,3fe1bbf5329322509a84f42cd2bfbf53620a7e3581a4fda5698551020d3a9e9b
+audio_220.mp3,10,False,原创配乐,,-11.18,-23.93,7e7a844f730407a87b38acf16fe4e602eba14e1fd8011a523a66fbaca0252857
+audio_221.mp3,11,False,原创配乐,,-10.36,-23.94,8f7ecaad448887ee5c5029f534f689bef705e653d3d56d3595f1164cc9429e39
+audio_222.mp3,8,False,原创配乐,,-11.75,-23.94,2a3d919af2029a719aa18f66d7cc7c20da0d3e3928913a1147d51cdfbb4c8540
+audio_223.mp3,6,False,原创配乐,,-10.03,-23.93,99cd90d522a268376433b06ceca5f8549ba8adf60baba7d55b0778038f2195bf
+audio_224.mp3,7,False,原创配乐,,-10.35,-23.96,306fb959d27d6266ae959aaacc7697cef8ddfabcc8d7c20a929a545aa4d93361
+audio_225.mp3,6,False,原创配乐,,-11.02,-23.93,900ffbefca09db26667d21bd64ac1c2627befa0fbb4720baf8e0c8e9fb8d1e2f
+audio_226.mp3,9,False,原创配乐,,-11.0,-23.21,5f8bc1cb0e022903400685e17667d200ef2cfb764c1c4ba10e30dd5a19bb2b7f
+audio_227.mp3,17,False,原创配乐,,-10.78,-23.94,e1b5438dfa9c58e2fdde12ae68d6b7045db7b6dfcd086ececf3f9e2ab3a5e410
+audio_228.mp3,96,True,原创配乐,,-7.74,-23.99,dfee074f8d24732226e92b4e77c8119b2fc282f7828c70ff1038350c25db2188
+audio_229.mp3,48,False,原创配乐,,-10.46,-23.92,09695c12571b4d707cfd25630c69ff221a31804db67e8ccacef66ab47f8396d0
+audio_230.mp3,48,True,原创配乐,,-10.85,-23.91,a30d1c11f320c8cba09e5aaf301468fee5c78f28ee9c81d804a65ac2f4f1757b
+audio_231.mp3,64,True,原创配乐,,-9.75,-23.94,5ba8d8d8c221f32db9251f347207e3f2f71bad0c917caa21fc7412cc4b4b704e
+audio_232.mp3,48,True,原创配乐,,-8.23,-21.39,fdfa804b69c0bca07fc05044f21f47bf99dfda258f980256019a866d060c4a99
+audio_233.mp3,64,True,原创配乐,,-9.72,-23.92,0b3246d707f5dd7123a13763dab2810e6c193bfdf067f7c512944223fb46f530
+audio_234.mp3,48,True,原创配乐,,-9.65,-23.93,3eb834975bfd0e2a67684de555e5fb99b7daea8a2f47465b635643617e7cc7a8
+audio_235.mp3,64,True,原创配乐,,-10.44,-23.93,ca45877d3b6bb02b677686b4a7c5ce9c5d9e0f294a0207c1ace22440598ed733
+audio_236.mp3,48,True,原创配乐,,-9.49,-23.91,edc6c53da96946f6c0656cd3505493785015dbb9a86791fe57d1bcaf715c0856
+audio_237.mp3,64,True,原创配乐,,-10.55,-23.93,5f672097de77d69cf2d9696f6ba56c44d7b865fbbe4127d974682a122b5c42d9
+audio_238.mp3,64,True,原创配乐,,-8.71,-23.93,354006a22b9a3ea7ed85c0bb1e3f73e94e8f2d5afa4f20d716d80bea0c943909
+audio_239.mp3,48,True,原创配乐,,-9.83,-23.92,0c566272030ede66a0e3ace7cf0f2c9ed9b607b4cf2825b0701bdfe7188c64ae
+audio_240.mp3,80,True,原创配乐,,-9.88,-23.92,bc7a682dc574c6f6e4aadc14ce7e3decd3f6ec8801184b73a9de6744b40434fc
+audio_241.mp3,64,True,原创配乐,,-9.44,-23.93,039c78d99f64475389f1b8e38bff877c039d74e47573dcdf0ed59917f1eba100
+audio_242.mp3,64,True,原创配乐,,-10.84,-23.92,3d11a1f758a0bc9c9c36ac721723c79bf9563b1aec7dbd63820d7d2593432fc7
+audio_243.mp3,64,True,原创配乐,,-9.91,-23.94,cbc6cc109e27ebc1b8d3d7a038dd4fbc6350be93a2bbe0fc04b9ba2f8c3e64a7
+audio_244.mp3,64,True,原创配乐,,-9.32,-23.93,8b274eaa0569d103dd370fb77d1bf6959150a28a7b111ed9f0d323e7c673f502
+audio_245.mp3,48,True,原创配乐,,-10.9,-23.91,5c4a78e12c4e6324bf8886b6d100d454d9c233b481f142b4c93e31785a333f5a
+audio_246.mp3,64,True,原创配乐,,-8.8,-23.92,f47881b390a1b20af9901a4588a9498f4e702f832cb2ce0fba108bcc2fc63103
+audio_247.mp3,64,True,原创配乐,,-9.65,-23.92,abda311b5821e21916377f66e2438808b19c3f45883f1f75c88faf0d95c44c2b
+audio_248.mp3,64,True,原创配乐,,-9.91,-23.91,86e5a19100f26e7ed5f81cb9315161758a8c460b40b515bde27e4bafb855af72
+audio_249.mp3,80,True,原创配乐,,-10.95,-23.92,b1241e1644ecdd3ebb10b71a1ed7701ef3b1e7a462eb2cb61db26f51d3c59e21

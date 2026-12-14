@@ -1,0 +1,7 @@
+DCSS 0.35.0 Windows 控制台中文补充版
+双击发行包根目录的「Classic.cmd」。F1 显示中文操作表，F2 切换界面翻译。
+使用英文输入法，建议 Windows Terminal，至少 80 列 24 行。游戏中大写 S 保存，主菜单 Esc 退出。
+直接打开 crawl.exe 使用官方界面。两种入口共用存档，请勿同时运行。
+本版使用本机 Python 3.14 与随附的 pywinpty、pyte、wcwidth 在本地处理终端文本。
+部分长句、专名、战斗提示及手册仍是英文。翻译按屏幕文字匹配，遇到歧义按 F2。
+本地词典为 zh.txt 和 monsters.txt。原版的七个中文说明文件保存在 originals，恢复时先退出游戏，将备份复制回 dat\descript\zh。

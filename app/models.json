@@ -1,0 +1,8454 @@
+{
+ "species": {
+  "653": [
+   "test blob",
+   "J",
+   "misc",
+   "medium",
+   "white",
+   [
+    "no_threat"
+   ],
+   "test_blob"
+  ],
+  "503": [
+   "test spawner",
+   "X",
+   "misc",
+   "large",
+   "white",
+   [
+    "stationary"
+   ],
+   "test_spawner"
+  ],
+  "642": [
+   "test statue",
+   "X",
+   "misc",
+   "large",
+   "white",
+   [
+    "stationary",
+    "no_threat"
+   ],
+   "test_statue"
+  ],
+  "359": [
+   "large abomination",
+   "X",
+   "misc",
+   "large",
+   "lightred",
+   [],
+   "abomination_large"
+  ],
+  "358": [
+   "small abomination",
+   "x",
+   "misc",
+   "large",
+   "lightred",
+   [],
+   "abomination_small"
+  ],
+  "807": [
+   "abyssal acolyte",
+   "p",
+   "humanoid",
+   "medium",
+   "lightblue",
+   [
+    "speaks"
+   ],
+   "abyssal_acolyte"
+  ],
+  "81": [
+   "acid blob",
+   "J",
+   "blob",
+   "small",
+   "lightcyan",
+   [],
+   "acid_blob"
+  ],
+  "64": [
+   "acid dragon",
+   "D",
+   "quadruped_winged",
+   "large",
+   "green",
+   [
+    "flies"
+   ],
+   "acid_dragon"
+  ],
+  "9": [
+   "adder",
+   "S",
+   "snake",
+   "little",
+   "lightgreen",
+   [],
+   "adder"
+  ],
+  "440": [
+   "Agnes",
+   "i",
+   "humanoid",
+   "little",
+   "lightcyan",
+   [
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "agnes"
+  ],
+  "155": [
+   "air elemental",
+   "E",
+   "misc",
+   "large",
+   "lightcyan",
+   [
+    "flies"
+   ],
+   "air_elemental"
+  ],
+  "475": [
+   "Aizul",
+   "S",
+   "snake",
+   "large",
+   "lightmagenta",
+   [
+    "speaks",
+    "unique"
+   ],
+   "aizul"
+  ],
+  "754": [
+   "alderking",
+   "f",
+   "plant",
+   "giant",
+   "cyan",
+   [
+    "speaks"
+   ],
+   "alderking"
+  ],
+  "128": [
+   "alligator snapping turtle",
+   "t",
+   "quadruped_tailless",
+   "large",
+   "lightgreen",
+   [],
+   "alligator_snapping_turtle"
+  ],
+  "35": [
+   "alligator",
+   "l",
+   "quadruped",
+   "large",
+   "lightblue",
+   [],
+   "alligator"
+  ],
+  "693": [
+   "Amaemon",
+   "6",
+   "humanoid",
+   "medium",
+   "green",
+   [
+    "speaks",
+    "unique"
+   ],
+   "amaemon"
+  ],
+  "12": [
+   "anaconda",
+   "S",
+   "snake",
+   "large",
+   "lightgray",
+   [],
+   "anaconda"
+  ],
+  "627": [
+   "elementalist",
+   "R",
+   "humanoid",
+   "medium",
+   "yellow",
+   [
+    "flies"
+   ],
+   "ancestor_elementalist"
+  ],
+  "628": [
+   "hexer",
+   "R",
+   "humanoid",
+   "medium",
+   "lightmagenta",
+   [
+    "flies"
+   ],
+   "ancestor_hexer"
+  ],
+  "626": [
+   "knight",
+   "R",
+   "humanoid",
+   "medium",
+   "lightcyan",
+   [
+    "flies"
+   ],
+   "ancestor_knight"
+  ],
+  "625": [
+   "ancestor",
+   "R",
+   "humanoid",
+   "medium",
+   "cyan",
+   [
+    "flies"
+   ],
+   "ancestor"
+  ],
+  "535": [
+   "ancient champion",
+   "z",
+   "humanoid",
+   "medium",
+   "lightcyan",
+   [
+    "fighter"
+   ],
+   "ancient_champion"
+  ],
+  "389": [
+   "ancient lich",
+   "L",
+   "humanoid",
+   "medium",
+   "white",
+   [
+    "speaks"
+   ],
+   "ancient_lich"
+  ],
+  "353": [
+   "ancient zyme",
+   "x",
+   "misc",
+   "medium",
+   "green",
+   [
+    "flies"
+   ],
+   "ancient_zyme"
+  ],
+  "401": [
+   "angel",
+   "A",
+   "humanoid_winged",
+   "medium",
+   "white",
+   [
+    "flies",
+    "fighter",
+    "speaks"
+   ],
+   "angel"
+  ],
+  "509": [
+   "animated tree",
+   "7",
+   "misc",
+   "medium",
+   "etc_tree",
+   [
+    "cant_spawn"
+   ],
+   "animated_tree"
+  ],
+  "416": [
+   "Antaeus",
+   "C",
+   "humanoid",
+   "giant",
+   "white",
+   [
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "antaeus"
+  ],
+  "710": [
+   "antique champion",
+   "z",
+   "humanoid",
+   "medium",
+   "blue",
+   [
+    "fighter"
+   ],
+   "antique_champion"
+  ],
+  "412": [
+   "apis",
+   "Y",
+   "quadruped",
+   "large",
+   "white",
+   [],
+   "apis"
+  ],
+  "513": [
+   "apocalypse crab",
+   "t",
+   "quadruped",
+   "small",
+   "white",
+   [],
+   "apocalypse_crab"
+  ],
+  "484": [
+   "Arachne",
+   "H",
+   "arachnid",
+   "large",
+   "lightcyan",
+   [
+    "speaks",
+    "unique"
+   ],
+   "arachne"
+  ],
+  "708": [
+   "arcanist",
+   "p",
+   "humanoid",
+   "medium",
+   "magenta",
+   [
+    "speaks"
+   ],
+   "arcanist"
+  ],
+  "656": [
+   "armour echo",
+   "[",
+   "humanoid",
+   "medium",
+   "green",
+   [
+    "flies"
+   ],
+   "armour_echo"
+  ],
+  "415": [
+   "Asmodeus",
+   "&",
+   "humanoid",
+   "large",
+   "lightred",
+   [
+    "flies",
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "asmodeus"
+  ],
+  "714": [
+   "aspiring flesh",
+   "P",
+   "orb",
+   "large",
+   "lightmagenta",
+   [
+    "stationary"
+   ],
+   "aspiring_flesh"
+  ],
+  "111": [
+   "assassin centipede",
+   "B",
+   "insect",
+   "small",
+   "green",
+   [],
+   "assassin_centipede"
+  ],
+  "592": [
+   "Asterion",
+   "H",
+   "humanoid",
+   "medium",
+   "lightblue",
+   [
+    "speaks",
+    "unique"
+   ],
+   "asterion"
+  ],
+  "457": [
+   "Azrael",
+   "R",
+   "humanoid",
+   "medium",
+   "lightred",
+   [
+    "flies",
+    "speaks",
+    "unique"
+   ],
+   "azrael"
+  ],
+  "79": [
+   "azure jelly",
+   "J",
+   "blob",
+   "small",
+   "lightblue",
+   [],
+   "azure_jelly"
+  ],
+  "631": [
+   "Bai Suzhen",
+   "D",
+   "snake",
+   "giant",
+   "etc_electricity",
+   [
+    "flies",
+    "speaks",
+    "unique"
+   ],
+   "bai_suzhen_dragon"
+  ],
+  "630": [
+   "Bai Suzhen",
+   "d",
+   "humanoid_tailed",
+   "medium",
+   "lightblue",
+   [
+    "speaks",
+    "unique"
+   ],
+   "bai_suzhen"
+  ],
+  "491": [
+   "ball lightning",
+   "*",
+   "orb",
+   "little",
+   "lightcyan",
+   [
+    "flies"
+   ],
+   "ball_lightning"
+  ],
+  "8": [
+   "ball python",
+   "S",
+   "snake",
+   "medium",
+   "green",
+   [],
+   "ball_python"
+  ],
+  "178": [
+   "ballistomycete spore",
+   "*",
+   "orb",
+   "small",
+   "green",
+   [
+    "flies"
+   ],
+   "ballistomycete_spore"
+  ],
+  "179": [
+   "ballistomycete",
+   "P",
+   "fungus",
+   "tiny",
+   "magenta",
+   [
+    "stationary"
+   ],
+   "ballistomycete"
+  ],
+  "336": [
+   "balrug",
+   "2",
+   "humanoid_winged",
+   "large",
+   "red",
+   [
+    "flies",
+    "fighter"
+   ],
+   "balrug"
+  ],
+  "640": [
+   "barachi",
+   "F",
+   "humanoid",
+   "medium",
+   "lightcyan",
+   [
+    "speaks"
+   ],
+   "barachi"
+  ],
+  "5": [
+   "basilisk",
+   "l",
+   "quadruped",
+   "little",
+   "magenta",
+   [],
+   "basilisk"
+  ],
+  "6": [
+   "bat",
+   "b",
+   "bat",
+   "tiny",
+   "lightgray",
+   [
+    "flies"
+   ],
+   "bat"
+  ],
+  "521": [
+   "battlesphere",
+   "*",
+   "orb",
+   "little",
+   "etc_magic",
+   [
+    "flies"
+   ],
+   "battlesphere"
+  ],
+  "510": [
+   "bear",
+   "a",
+   "misc",
+   "medium",
+   "lightgray",
+   [
+    "cant_spawn"
+   ],
+   "bear"
+  ],
+  "604": [
+   "bennu",
+   "b",
+   "bird",
+   "medium",
+   "yellow",
+   [
+    "flies",
+    "speaks"
+   ],
+   "bennu"
+  ],
+  "781": [
+   "bes kemwar",
+   "W",
+   "snake",
+   "tiny",
+   "green",
+   [
+    "flies"
+   ],
+   "bes_kemwar"
+  ],
+  "53": [
+   "black bear",
+   "a",
+   "quadruped_tailless",
+   "medium",
+   "blue",
+   [],
+   "black_bear"
+  ],
+  "272": [
+   "black draconian",
+   "d",
+   "humanoid_winged_tailed",
+   "medium",
+   "blue",
+   [
+    "flies",
+    "speaks"
+   ],
+   "black_draconian"
+  ],
+  "11": [
+   "black mamba",
+   "S",
+   "snake",
+   "medium",
+   "blue",
+   [],
+   "black_mamba"
+  ],
+  "719": [
+   "blazeheart core",
+   "*",
+   "orb",
+   "small",
+   "lightred",
+   [
+    "stationary"
+   ],
+   "blazeheart_core"
+  ],
+  "596": [
+   "blazeheart golem",
+   "9",
+   "humanoid",
+   "large",
+   "lightred",
+   [
+    "fighter"
+   ],
+   "blazeheart_golem"
+  ],
+  "50": [
+   "blink frog",
+   "F",
+   "quadruped_tailless",
+   "medium",
+   "lightgreen",
+   [],
+   "blink_frog"
+  ],
+  "335": [
+   "blizzard demon",
+   "2",
+   "misc",
+   "large",
+   "lightblue",
+   [
+    "flies"
+   ],
+   "blizzard_demon"
+  ],
+  "647": [
+   "bloated husk",
+   "U",
+   "humanoid",
+   "medium",
+   "yellow",
+   [],
+   "bloated_husk"
+  ],
+  "595": [
+   "block of ice",
+   "I",
+   "misc",
+   "medium",
+   "etc_ice",
+   [
+    "stationary",
+    "no_threat"
+   ],
+   "block_of_ice"
+  ],
+  "429": [
+   "Blorkula the Orcula",
+   "o",
+   "humanoid",
+   "medium",
+   "brown",
+   [
+    "speaks",
+    "unique"
+   ],
+   "blorkula_the_orcula"
+  ],
+  "367": [
+   "bog body",
+   "U",
+   "humanoid",
+   "medium",
+   "green",
+   [],
+   "bog_body"
+  ],
+  "186": [
+   "boggart",
+   "g",
+   "humanoid",
+   "little",
+   "magenta",
+   [],
+   "boggart"
+  ],
+  "716": [
+   "bombardier beetle",
+   "B",
+   "insect",
+   "little",
+   "lightblue",
+   [],
+   "bombardier_beetle"
+  ],
+  "747": [
+   "bomblet",
+   "*",
+   "orb",
+   "tiny",
+   "lightred",
+   [
+    "flies"
+   ],
+   "bomblet"
+  ],
+  "70": [
+   "bone dragon",
+   "D",
+   "quadruped_winged",
+   "giant",
+   "lightgray",
+   [
+    "flies"
+   ],
+   "bone_dragon"
+  ],
+  "815": [
+   "Boreas",
+   "c",
+   "centaur",
+   "large",
+   "lightblue",
+   [
+    "speaks",
+    "fighter",
+    "unique"
+   ],
+   "boreas"
+  ],
+  "450": [
+   "Boris",
+   "L",
+   "humanoid",
+   "medium",
+   "red",
+   [
+    "speaks",
+    "unique"
+   ],
+   "boris"
+  ],
+  "109": [
+   "boulder beetle",
+   "B",
+   "insect",
+   "large",
+   "lightgray",
+   [],
+   "boulder_beetle"
+  ],
+  "707": [
+   "boulder",
+   "*",
+   "orb",
+   "giant",
+   "brown",
+   [],
+   "boulder"
+  ],
+  "683": [
+   "bound soul",
+   "Z",
+   "misc",
+   "medium",
+   "lightred",
+   [
+    "flies"
+   ],
+   "bound_soul"
+  ],
+  "775": [
+   "boundless tesseract",
+   "I",
+   "misc",
+   "large",
+   "etc_orb_glow",
+   [
+    "speaks",
+    "stationary"
+   ],
+   "boundless_tesseract"
+  ],
+  "55": [
+   "brain worm",
+   "w",
+   "snake",
+   "small",
+   "lightmagenta",
+   [],
+   "brain_worm"
+  ],
+  "555": [
+   "briar patch",
+   "P",
+   "plant",
+   "small",
+   "yellow",
+   [
+    "stationary",
+    "no_threat"
+   ],
+   "briar_patch"
+  ],
+  "341": [
+   "Brimstone Fiend",
+   "1",
+   "humanoid_winged",
+   "large",
+   "lightred",
+   [
+    "flies"
+   ],
+   "brimstone_fiend"
+  ],
+  "687": [
+   "broodmother",
+   "s",
+   "arachnid",
+   "large",
+   "lightcyan",
+   [],
+   "broodmother"
+  ],
+  "48": [
+   "bullfrog",
+   "F",
+   "quadruped_tailless",
+   "medium",
+   "green",
+   [],
+   "bullfrog"
+  ],
+  "648": [
+   "bunyip",
+   "x",
+   "quadruped",
+   "large",
+   "yellow",
+   [],
+   "bunyip"
+  ],
+  "718": [
+   "burial acolyte",
+   "p",
+   "humanoid",
+   "medium",
+   "lightcyan",
+   [
+    "speaks"
+   ],
+   "burial_acolyte"
+  ],
+  "794": [
+   "burstshroom",
+   "P",
+   "fungus",
+   "tiny",
+   "etc_earth",
+   [
+    "stationary"
+   ],
+   "burstshroom"
+  ],
+  "176": [
+   "bush",
+   "P",
+   "plant",
+   "giant",
+   "brown",
+   [
+    "stationary",
+    "no_threat"
+   ],
+   "bush"
+  ],
+  "96": [
+   "butterfly",
+   "b",
+   "insect_winged",
+   "tiny",
+   "etc_jewel",
+   [
+    "flies",
+    "no_threat"
+   ],
+   "butterfly"
+  ],
+  "337": [
+   "cacodemon",
+   "2",
+   "humanoid",
+   "large",
+   "yellow",
+   [
+    "flies"
+   ],
+   "cacodemon"
+  ],
+  "664": [
+   "cactus giant",
+   "C",
+   "humanoid",
+   "giant",
+   "green",
+   [],
+   "cactus_giant"
+  ],
+  "49": [
+   "cane toad",
+   "F",
+   "quadruped_tailless",
+   "medium",
+   "yellow",
+   [],
+   "cane_toad"
+  ],
+  "780": [
+   "Cassandra",
+   "@",
+   "humanoid",
+   "medium",
+   "lightmagenta",
+   [
+    "speaks",
+    "unique"
+   ],
+   "cassandra"
+  ],
+  "41": [
+   "catoblepas",
+   "Y",
+   "quadruped",
+   "large",
+   "magenta",
+   [],
+   "catoblepas"
+  ],
+  "608": [
+   "caustic shrike",
+   "b",
+   "bird",
+   "tiny",
+   "lightgreen",
+   [
+    "flies"
+   ],
+   "caustic_shrike"
+  ],
+  "791": [
+   "caustic sporangium",
+   "*",
+   "orb",
+   "small",
+   "etc_gold",
+   [
+    "flies"
+   ],
+   "caustic_sporangium"
+  ],
+  "244": [
+   "centaur warrior",
+   "c",
+   "centaur",
+   "large",
+   "yellow",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "centaur_warrior"
+  ],
+  "243": [
+   "centaur",
+   "c",
+   "centaur",
+   "large",
+   "brown",
+   [
+    "speaks"
+   ],
+   "centaur"
+  ],
+  "422": [
+   "Cerebov",
+   "&",
+   "humanoid",
+   "giant",
+   "red",
+   [
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "cerebov"
+  ],
+  "704": [
+   "cerulean imp",
+   "5",
+   "humanoid_winged",
+   "little",
+   "lightblue",
+   [
+    "flies",
+    "speaks"
+   ],
+   "cerulean_imp"
+  ],
+  "814": [
+   "chaos battleshape",
+   "*",
+   "orb",
+   "little",
+   "etc_random",
+   [
+    "flies"
+   ],
+   "chaos_battleshape"
+  ],
+  "323": [
+   "chaos spawn",
+   "4",
+   "misc",
+   "large",
+   "etc_random",
+   [],
+   "chaos_spawn"
+  ],
+  "403": [
+   "cherub",
+   "A",
+   "humanoid_winged",
+   "medium",
+   "lightblue",
+   [
+    "flies",
+    "fighter",
+    "speaks"
+   ],
+   "cherub"
+  ],
+  "771": [
+   "chonchon",
+   "Q",
+   "misc",
+   "tiny",
+   "lightgreen",
+   [
+    "flies"
+   ],
+   "chonchon"
+  ],
+  "485": [
+   "Chuck",
+   "C",
+   "humanoid",
+   "giant",
+   "white",
+   [
+    "speaks",
+    "unique"
+   ],
+   "chuck"
+  ],
+  "783": [
+   "clockroach",
+   "B",
+   "insect",
+   "little",
+   "brown",
+   [],
+   "clockroach"
+  ],
+  "742": [
+   "dormant clockwork bee",
+   "y",
+   "insect_winged",
+   "tiny",
+   "lightcyan",
+   [
+    "stationary"
+   ],
+   "clockwork_bee_inactive"
+  ],
+  "741": [
+   "clockwork bee",
+   "y",
+   "insect_winged",
+   "tiny",
+   "lightcyan",
+   [
+    "flies"
+   ],
+   "clockwork_bee"
+  ],
+  "508": [
+   "Cloud Mage",
+   "@",
+   "humanoid",
+   "medium",
+   "etc_silver",
+   [
+    "flies",
+    "speaks"
+   ],
+   "cloud_mage"
+  ],
+  "770": [
+   "cognitogaunt",
+   "U",
+   "humanoid",
+   "small",
+   "magenta",
+   [
+    "speaks"
+   ],
+   "cognitogaunt"
+  ],
+  "78": [
+   "colossal amoeba",
+   "J",
+   "blob",
+   "giant",
+   "red",
+   [],
+   "colossal_amoeba"
+  ],
+  "599": [
+   "crab",
+   "t",
+   "misc",
+   "medium",
+   "lightgray",
+   [
+    "cant_spawn"
+   ],
+   "crab"
+  ],
+  "769": [
+   "crawling flesh cage",
+   "x",
+   "misc",
+   "large",
+   "lightblue",
+   [],
+   "crawling_flesh_cage"
+  ],
+  "477": [
+   "Crazy Yiuf",
+   "g",
+   "humanoid",
+   "medium",
+   "colour_undef",
+   [
+    "speaks",
+    "unique"
+   ],
+   "crazy_yiuf"
+  ],
+  "665": [
+   "creeping inferno",
+   "*",
+   "orb",
+   "small",
+   "lightred",
+   [
+    "flies"
+   ],
+   "creeping_inferno"
+  ],
+  "790": [
+   "creeping plasmodium",
+   "J",
+   "blob",
+   "medium",
+   "etc_gold",
+   [],
+   "creeping_plasmodium"
+  ],
+  "308": [
+   "crimson imp",
+   "5",
+   "humanoid_winged",
+   "little",
+   "red",
+   [
+    "flies",
+    "speaks"
+   ],
+   "crimson_imp"
+  ],
+  "36": [
+   "crocodile",
+   "l",
+   "quadruped",
+   "large",
+   "brown",
+   [],
+   "crocodile"
+  ],
+  "669": [
+   "crystal echidna",
+   "r",
+   "quadruped",
+   "little",
+   "green",
+   [],
+   "crystal_echidna"
+  ],
+  "149": [
+   "crystal guardian",
+   "8",
+   "humanoid",
+   "large",
+   "green",
+   [
+    "speaks"
+   ],
+   "crystal_guardian"
+  ],
+  "678": [
+   "walking crystal tome",
+   ";",
+   "misc",
+   "small",
+   "cyan",
+   [],
+   "crystal_tome"
+  ],
+  "688": [
+   "culicivora",
+   "s",
+   "arachnid",
+   "small",
+   "brown",
+   [],
+   "culicivora"
+  ],
+  "392": [
+   "curse skull",
+   "z",
+   "misc",
+   "tiny",
+   "lightmagenta",
+   [
+    "flies",
+    "speaks"
+   ],
+   "curse_skull"
+  ],
+  "391": [
+   "curse toe",
+   "U",
+   "misc",
+   "tiny",
+   "lightgreen",
+   [
+    "flies",
+    "speaks"
+   ],
+   "curse_toe"
+  ],
+  "256": [
+   "cyclops",
+   "C",
+   "humanoid",
+   "giant",
+   "yellow",
+   [
+    "speaks"
+   ],
+   "cyclops"
+  ],
+  "402": [
+   "daeva",
+   "A",
+   "humanoid_winged",
+   "medium",
+   "yellow",
+   [
+    "flies",
+    "fighter",
+    "speaks"
+   ],
+   "daeva"
+  ],
+  "90": [
+   "dancing weapon",
+   "(",
+   "misc",
+   "small",
+   "colour_undef",
+   [
+    "flies",
+    "fighter"
+   ],
+   "dancing_weapon"
+  ],
+  "623": [
+   "dart slug",
+   "w",
+   "snail",
+   "little",
+   "cyan",
+   [],
+   "dart_slug"
+  ],
+  "390": [
+   "death cob",
+   "f",
+   "humanoid",
+   "tiny",
+   "yellow",
+   [
+    "speaks"
+   ],
+   "death_cob"
+  ],
+  "62": [
+   "death drake",
+   "k",
+   "quadruped_winged",
+   "large",
+   "lightgray",
+   [
+    "flies"
+   ],
+   "death_drake"
+  ],
+  "204": [
+   "death knight",
+   "p",
+   "humanoid",
+   "medium",
+   "green",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "death_knight"
+  ],
+  "606": [
+   "death scarab",
+   "B",
+   "insect",
+   "little",
+   "blue",
+   [],
+   "death_scarab"
+  ],
+  "40": [
+   "death yak",
+   "Y",
+   "quadruped",
+   "large",
+   "yellow",
+   [],
+   "death_yak"
+  ],
+  "564": [
+   "deathcap",
+   "f",
+   "fungus",
+   "tiny",
+   "lightmagenta",
+   [],
+   "deathcap"
+  ],
+  "216": [
+   "deep elf annihilator",
+   "E",
+   "humanoid",
+   "medium",
+   "lightblue",
+   [
+    "speaks"
+   ],
+   "deep_elf_annihilator"
+  ],
+  "620": [
+   "deep elf archer",
+   "e",
+   "humanoid",
+   "medium",
+   "brown",
+   [
+    "speaks"
+   ],
+   "deep_elf_archer"
+  ],
+  "219": [
+   "deep elf blademaster",
+   "E",
+   "humanoid",
+   "medium",
+   "lightcyan",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "deep_elf_blademaster"
+  ],
+  "218": [
+   "deep elf death mage",
+   "E",
+   "humanoid",
+   "medium",
+   "white",
+   [
+    "speaks"
+   ],
+   "deep_elf_death_mage"
+  ],
+  "215": [
+   "deep elf demonologist",
+   "E",
+   "humanoid",
+   "medium",
+   "yellow",
+   [
+    "speaks"
+   ],
+   "deep_elf_demonologist"
+  ],
+  "619": [
+   "deep elf elementalist",
+   "E",
+   "humanoid",
+   "medium",
+   "lightred",
+   [
+    "speaks"
+   ],
+   "deep_elf_elementalist"
+  ],
+  "214": [
+   "deep elf high priest",
+   "E",
+   "humanoid",
+   "medium",
+   "lightgreen",
+   [
+    "speaks"
+   ],
+   "deep_elf_high_priest"
+  ],
+  "209": [
+   "deep elf knight",
+   "e",
+   "humanoid",
+   "medium",
+   "blue",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "deep_elf_knight"
+  ],
+  "220": [
+   "deep elf master archer",
+   "E",
+   "humanoid",
+   "medium",
+   "lightgray",
+   [
+    "speaks"
+   ],
+   "deep_elf_master_archer"
+  ],
+  "210": [
+   "deep elf pyromancer",
+   "e",
+   "humanoid",
+   "medium",
+   "red",
+   [
+    "speaks"
+   ],
+   "deep_elf_pyromancer"
+  ],
+  "217": [
+   "deep elf sorcerer",
+   "E",
+   "humanoid",
+   "medium",
+   "lightmagenta",
+   [
+    "speaks"
+   ],
+   "deep_elf_sorcerer"
+  ],
+  "655": [
+   "deep elf zephyrmancer",
+   "e",
+   "humanoid",
+   "medium",
+   "cyan",
+   [
+    "speaks"
+   ],
+   "deep_elf_zephyrmancer"
+  ],
+  "525": [
+   "deep troll earth mage",
+   "T",
+   "humanoid",
+   "large",
+   "magenta",
+   [
+    "speaks"
+   ],
+   "deep_troll_earth_mage"
+  ],
+  "526": [
+   "deep troll shaman",
+   "T",
+   "humanoid",
+   "large",
+   "white",
+   [
+    "speaks"
+   ],
+   "deep_troll_shaman"
+  ],
+  "253": [
+   "deep troll",
+   "T",
+   "humanoid",
+   "large",
+   "yellow",
+   [
+    "speaks"
+   ],
+   "deep_troll"
+  ],
+  "133": [
+   "demigod",
+   "p",
+   "humanoid",
+   "medium",
+   "yellow",
+   [
+    "speaks"
+   ],
+   "demigod"
+  ],
+  "126": [
+   "demonic crawler",
+   "s",
+   "centipede",
+   "large",
+   "lightgreen",
+   [],
+   "demonic_crawler"
+  ],
+  "621": [
+   "demonic plant",
+   "P",
+   "plant",
+   "small",
+   "etc_random",
+   [
+    "stationary",
+    "no_threat"
+   ],
+   "demonic_plant"
+  ],
+  "577": [
+   "demonspawn blood saint",
+   "6",
+   "humanoid",
+   "medium",
+   "lightblue",
+   [
+    "speaks"
+   ],
+   "demonspawn_blood_saint"
+  ],
+  "580": [
+   "demonspawn corrupter",
+   "6",
+   "humanoid",
+   "medium",
+   "lightgreen",
+   [
+    "speaks"
+   ],
+   "demonspawn_corrupter"
+  ],
+  "581": [
+   "demonspawn soul scholar",
+   "6",
+   "humanoid",
+   "medium",
+   "lightmagenta",
+   [
+    "speaks"
+   ],
+   "demonspawn_soul_scholar"
+  ],
+  "579": [
+   "demonspawn warmonger",
+   "6",
+   "humanoid",
+   "medium",
+   "lightcyan",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "demonspawn_warmonger"
+  ],
+  "134": [
+   "demonspawn",
+   "6",
+   "humanoid",
+   "medium",
+   "brown",
+   [
+    "speaks"
+   ],
+   "demonspawn"
+  ],
+  "527": [
+   "diamond obelisk",
+   "I",
+   "misc",
+   "large",
+   "white",
+   [
+    "stationary",
+    "no_threat"
+   ],
+   "diamond_obelisk"
+  ],
+  "743": [
+   "diamond sawblade",
+   "I",
+   "misc",
+   "large",
+   "white",
+   [
+    "stationary"
+   ],
+   "diamond_sawblade"
+  ],
+  "43": [
+   "dire elephant",
+   "Y",
+   "quadruped",
+   "giant",
+   "blue",
+   [],
+   "dire_elephant"
+  ],
+  "414": [
+   "Dispater",
+   "&",
+   "humanoid",
+   "large",
+   "magenta",
+   [
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "dispater"
+  ],
+  "464": [
+   "Dissolution",
+   "J",
+   "blob",
+   "medium",
+   "lightmagenta",
+   [
+    "speaks",
+    "unique"
+   ],
+   "dissolution"
+  ],
+  "679": [
+   "walking divine tome",
+   ";",
+   "misc",
+   "small",
+   "lightgreen",
+   [],
+   "divine_tome"
+  ],
+  "539": [
+   "djinni",
+   "n",
+   "humanoid",
+   "medium",
+   "magenta",
+   [
+    "flies",
+    "speaks"
+   ],
+   "djinni"
+  ],
+  "433": [
+   "Donald",
+   "@",
+   "humanoid",
+   "medium",
+   "blue",
+   [
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "donald"
+  ],
+  "470": [
+   "Dowan",
+   "e",
+   "humanoid",
+   "medium",
+   "red",
+   [
+    "speaks",
+    "unique"
+   ],
+   "dowan"
+  ],
+  "285": [
+   "draconian annihilator",
+   "q",
+   "humanoid_tailed",
+   "medium",
+   "yellow",
+   [
+    "speaks"
+   ],
+   "draconian_annihilator"
+  ],
+  "286": [
+   "draconian knight",
+   "q",
+   "humanoid_tailed",
+   "medium",
+   "lightblue",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "draconian_knight"
+  ],
+  "282": [
+   "draconian monk",
+   "q",
+   "humanoid_tailed",
+   "medium",
+   "lightgreen",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "draconian_monk"
+  ],
+  "287": [
+   "draconian scorcher",
+   "q",
+   "humanoid_tailed",
+   "medium",
+   "lightred",
+   [
+    "speaks"
+   ],
+   "draconian_scorcher"
+  ],
+  "284": [
+   "draconian shifter",
+   "q",
+   "humanoid_tailed",
+   "medium",
+   "lightmagenta",
+   [
+    "speaks"
+   ],
+   "draconian_shifter"
+  ],
+  "281": [
+   "draconian stormcaller",
+   "q",
+   "humanoid_tailed",
+   "medium",
+   "white",
+   [
+    "speaks"
+   ],
+   "draconian_stormcaller"
+  ],
+  "271": [
+   "draconian",
+   "d",
+   "humanoid_tailed",
+   "medium",
+   "brown",
+   [
+    "speaks"
+   ],
+   "draconian"
+  ],
+  "570": [
+   "dragon",
+   "D",
+   "misc",
+   "medium",
+   "green",
+   [
+    "cant_spawn"
+   ],
+   "dragon"
+  ],
+  "523": [
+   "drake",
+   "k",
+   "misc",
+   "medium",
+   "lightgray",
+   [
+    "cant_spawn"
+   ],
+   "drake"
+  ],
+  "533": [
+   "draugr",
+   "Z",
+   "misc",
+   "small",
+   "lightgray",
+   [],
+   "draugr"
+  ],
+  "654": [
+   "dread lich",
+   "L",
+   "humanoid",
+   "medium",
+   "lightmagenta",
+   [
+    "speaks"
+   ],
+   "dread_lich"
+  ],
+  "638": [
+   "dream sheep",
+   "Y",
+   "quadruped_tailless",
+   "medium",
+   "cyan",
+   [],
+   "dream_sheep"
+  ],
+  "585": [
+   "drowned soul",
+   "W",
+   "humanoid",
+   "medium",
+   "lightblue",
+   [
+    "flies",
+    "speaks"
+   ],
+   "drowned_soul"
+  ],
+  "309": [
+   "drude",
+   "5",
+   "humanoid",
+   "little",
+   "lightmagenta",
+   [
+    "speaks"
+   ],
+   "drude"
+  ],
+  "541": [
+   "dryad",
+   "n",
+   "humanoid",
+   "medium",
+   "lightgreen",
+   [
+    "speaks"
+   ],
+   "dryad"
+  ],
+  "469": [
+   "Duvessa",
+   "e",
+   "humanoid",
+   "medium",
+   "blue",
+   [
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "duvessa"
+  ],
+  "198": [
+   "dwarf",
+   "g",
+   "humanoid",
+   "medium",
+   "lightgreen",
+   [
+    "speaks"
+   ],
+   "dwarf"
+  ],
+  "153": [
+   "earth elemental",
+   "E",
+   "misc",
+   "large",
+   "brown",
+   [],
+   "earth_elemental"
+  ],
+  "677": [
+   "walking earthen tome",
+   ";",
+   "misc",
+   "small",
+   "brown",
+   [],
+   "earthen_tome"
+  ],
+  "430": [
+   "Edmund",
+   "@",
+   "humanoid",
+   "medium",
+   "red",
+   [
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "edmund"
+  ],
+  "345": [
+   "efreet",
+   "R",
+   "humanoid",
+   "medium",
+   "red",
+   [
+    "flies",
+    "speaks"
+   ],
+   "efreet"
+  ],
+  "384": [
+   "eidolon",
+   "W",
+   "humanoid",
+   "medium",
+   "brown",
+   [
+    "flies"
+   ],
+   "eidolon"
+  ],
+  "356": [
+   "eldritch tentacle segment",
+   "*",
+   "misc",
+   "giant",
+   "colour_undef",
+   [
+    "flies",
+    "stationary",
+    "no_threat"
+   ],
+   "eldritch_tentacle_segment"
+  ],
+  "355": [
+   "eldritch tentacle",
+   "w",
+   "snake",
+   "giant",
+   "colour_undef",
+   [
+    "flies",
+    "stationary"
+   ],
+   "eldritch_tentacle"
+  ],
+  "294": [
+   "electric eel",
+   "S",
+   "snake",
+   "small",
+   "lightcyan",
+   [],
+   "electric_eel"
+  ],
+  "151": [
+   "electric golem",
+   "8",
+   "humanoid",
+   "large",
+   "lightcyan",
+   [
+    "speaks"
+   ],
+   "electric_golem"
+  ],
+  "650": [
+   "eleionoma",
+   "n",
+   "humanoid",
+   "medium",
+   "green",
+   [
+    "speaks"
+   ],
+   "eleionoma"
+  ],
+  "562": [
+   "elemental wellspring",
+   "E",
+   "misc",
+   "large",
+   "lightblue",
+   [],
+   "elemental_wellspring"
+  ],
+  "511": [
+   "elemental",
+   "E",
+   "misc",
+   "medium",
+   "lightgray",
+   [
+    "cant_spawn"
+   ],
+   "elemental"
+  ],
+  "32": [
+   "elephant slug",
+   "w",
+   "snail",
+   "giant",
+   "white",
+   [
+    "cant_spawn"
+   ],
+   "elephant_slug"
+  ],
+  "42": [
+   "elephant",
+   "Y",
+   "quadruped",
+   "giant",
+   "green",
+   [],
+   "elephant"
+  ],
+  "206": [
+   "elf",
+   "e",
+   "humanoid",
+   "medium",
+   "lightred",
+   [
+    "speaks"
+   ],
+   "elf"
+  ],
+  "121": [
+   "emperor scorpion",
+   "s",
+   "arachnid",
+   "giant",
+   "lightgray",
+   [],
+   "emperor_scorpion"
+  ],
+  "419": [
+   "Enchantress",
+   "i",
+   "humanoid",
+   "little",
+   "lightmagenta",
+   [
+    "speaks",
+    "unique"
+   ],
+   "enchantress"
+  ],
+  "75": [
+   "endoplasm",
+   "j",
+   "blob",
+   "little",
+   "lightgray",
+   [],
+   "endoplasm"
+  ],
+  "613": [
+   "entropy weaver",
+   "B",
+   "humanoid",
+   "medium",
+   "lightcyan",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "entropy_weaver"
+  ],
+  "417": [
+   "Ereshkigal",
+   "&",
+   "humanoid",
+   "large",
+   "white",
+   [
+    "speaks",
+    "unique"
+   ],
+   "ereshkigal"
+  ],
+  "437": [
+   "Erica",
+   "x",
+   "misc",
+   "medium",
+   "lightmagenta",
+   [
+    "speaks",
+    "unique"
+   ],
+   "erica"
+  ],
+  "432": [
+   "Erolcha",
+   "O",
+   "humanoid",
+   "large",
+   "lightblue",
+   [
+    "speaks",
+    "unique"
+   ],
+   "erolcha"
+  ],
+  "787": [
+   "erythrospite",
+   "E",
+   "blob",
+   "small",
+   "etc_blood",
+   [
+    "speaks"
+   ],
+   "erythrospite"
+  ],
+  "257": [
+   "ettin",
+   "C",
+   "humanoid",
+   "giant",
+   "brown",
+   [
+    "speaks"
+   ],
+   "ettin"
+  ],
+  "456": [
+   "Eustachio",
+   "@",
+   "humanoid",
+   "medium",
+   "blue",
+   [
+    "speaks",
+    "unique"
+   ],
+   "eustachio"
+  ],
+  "333": [
+   "Executioner",
+   "1",
+   "humanoid",
+   "large",
+   "lightgray",
+   [
+    "fighter"
+   ],
+   "executioner"
+  ],
+  "87": [
+   "eye of devastation",
+   "G",
+   "orb",
+   "medium",
+   "yellow",
+   [
+    "flies"
+   ],
+   "eye_of_devastation"
+  ],
+  "85": [
+   "eye of draining",
+   "G",
+   "orb",
+   "medium",
+   "cyan",
+   [
+    "flies"
+   ],
+   "eye_of_draining"
+  ],
+  "512": [
+   "Fannar",
+   "E",
+   "humanoid",
+   "medium",
+   "lightblue",
+   [
+    "speaks",
+    "unique"
+   ],
+   "fannar"
+  ],
+  "543": [
+   "faun",
+   "c",
+   "humanoid_tailed",
+   "medium",
+   "green",
+   [
+    "speaks"
+   ],
+   "faun"
+  ],
+  "131": [
+   "felid",
+   "a",
+   "quadruped",
+   "little",
+   "magenta",
+   [
+    "speaks"
+   ],
+   "felid"
+  ],
+  "651": [
+   "fenstrider witch",
+   "H",
+   "humanoid",
+   "giant",
+   "lightmagenta",
+   [
+    "speaks"
+   ],
+   "fenstrider_witch"
+  ],
+  "7": [
+   "fire bat",
+   "b",
+   "bat",
+   "tiny",
+   "lightred",
+   [
+    "flies"
+   ],
+   "fire_bat"
+  ],
+  "93": [
+   "fire crab",
+   "t",
+   "quadruped",
+   "small",
+   "lightred",
+   [],
+   "fire_crab"
+  ],
+  "66": [
+   "fire dragon",
+   "D",
+   "quadruped_winged",
+   "giant",
+   "lightred",
+   [
+    "flies"
+   ],
+   "fire_dragon"
+  ],
+  "154": [
+   "fire elemental",
+   "E",
+   "misc",
+   "large",
+   "red",
+   [],
+   "fire_elemental"
+  ],
+  "259": [
+   "fire giant",
+   "C",
+   "humanoid",
+   "giant",
+   "red",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "fire_giant"
+  ],
+  "158": [
+   "fire vortex",
+   "v",
+   "misc",
+   "large",
+   "red",
+   [
+    "flies"
+   ],
+   "fire_vortex"
+  ],
+  "378": [
+   "flayed ghost",
+   "W",
+   "humanoid",
+   "medium",
+   "red",
+   [
+    "flies",
+    "speaks"
+   ],
+   "flayed_ghost"
+  ],
+  "709": [
+   "floating eye",
+   "G",
+   "misc",
+   "medium",
+   "white",
+   [
+    "cant_spawn"
+   ],
+   "floating_eye"
+  ],
+  "566": [
+   "formicid",
+   "B",
+   "humanoid",
+   "medium",
+   "green",
+   [
+    "speaks"
+   ],
+   "formicid"
+  ],
+  "705": [
+   "formless jellyfish",
+   "J",
+   "blob",
+   "large",
+   "white",
+   [],
+   "formless_jellyfish"
+  ],
+  "643": [
+   "foxfire",
+   "*",
+   "orb",
+   "little",
+   "red",
+   [
+    "flies",
+    "no_threat"
+   ],
+   "foxfire"
+  ],
+  "443": [
+   "Frances",
+   "@",
+   "humanoid",
+   "medium",
+   "yellow",
+   [
+    "speaks",
+    "unique"
+   ],
+   "frances"
+  ],
+  "739": [
+   "fravashi",
+   "A",
+   "humanoid_winged",
+   "medium",
+   "green",
+   [
+    "flies",
+    "fighter",
+    "speaks"
+   ],
+   "fravashi"
+  ],
+  "448": [
+   "Frederick",
+   "@",
+   "humanoid",
+   "medium",
+   "green",
+   [
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "frederick"
+  ],
+  "381": [
+   "freezing wraith",
+   "W",
+   "humanoid",
+   "medium",
+   "lightblue",
+   [
+    "flies"
+   ],
+   "freezing_wraith"
+  ],
+  "1": [
+   "frilled lizard",
+   "l",
+   "quadruped",
+   "tiny",
+   "green",
+   [],
+   "frilled_lizard"
+  ],
+  "639": [
+   "giant frog",
+   "F",
+   "misc",
+   "medium",
+   "lightgreen",
+   [
+    "cant_spawn"
+   ],
+   "frog"
+  ],
+  "260": [
+   "frost giant",
+   "C",
+   "humanoid",
+   "giant",
+   "lightblue",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "frost_giant"
+  ],
+  "680": [
+   "walking frostbound tome",
+   ";",
+   "misc",
+   "small",
+   "lightblue",
+   [],
+   "frostbound_tome"
+  ],
+  "520": [
+   "fulminant prism",
+   "*",
+   "orb",
+   "little",
+   "etc_magic",
+   [
+    "flies",
+    "stationary"
+   ],
+   "fulminant_prism"
+  ],
+  "798": [
+   "fungal shambler",
+   "f",
+   "humanoid",
+   "medium",
+   "magenta",
+   [],
+   "fungal_shambler"
+  ],
+  "171": [
+   "fungus",
+   "P",
+   "fungus",
+   "tiny",
+   "lightgray",
+   [
+    "stationary",
+    "no_threat"
+   ],
+   "fungus"
+  ],
+  "135": [
+   "gargoyle",
+   "9",
+   "humanoid_winged_tailed",
+   "medium",
+   "lightgray",
+   [
+    "flies"
+   ],
+   "gargoyle"
+  ],
+  "471": [
+   "Gastronok",
+   "w",
+   "snail",
+   "giant",
+   "magenta",
+   [
+    "speaks",
+    "unique"
+   ],
+   "gastronok"
+  ],
+  "413": [
+   "Geryon",
+   "&",
+   "humanoid_winged",
+   "giant",
+   "green",
+   [
+    "flies",
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "geryon"
+  ],
+  "600": [
+   "ghost crab",
+   "t",
+   "quadruped",
+   "small",
+   "lightgray",
+   [],
+   "ghost_crab"
+  ],
+  "124": [
+   "ghost moth",
+   "y",
+   "insect_winged",
+   "large",
+   "magenta",
+   [
+    "flies"
+   ],
+   "ghost_moth"
+  ],
+  "374": [
+   "ghost",
+   "W",
+   "humanoid",
+   "medium",
+   "white",
+   [
+    "flies"
+   ],
+   "ghost"
+  ],
+  "364": [
+   "ghoul",
+   "U",
+   "humanoid",
+   "medium",
+   "red",
+   [],
+   "ghoul"
+  ],
+  "522": [
+   "giant lizard",
+   "l",
+   "misc",
+   "medium",
+   "lightgray",
+   [
+    "cant_spawn"
+   ],
+   "giant_lizard"
+  ],
+  "254": [
+   "giant",
+   "C",
+   "misc",
+   "medium",
+   "lightgray",
+   [
+    "cant_spawn"
+   ],
+   "giant"
+  ],
+  "84": [
+   "glass eye",
+   "G",
+   "orb",
+   "medium",
+   "white",
+   [
+    "flies"
+   ],
+   "glass_eye"
+  ],
+  "738": [
+   "globe of annihilation",
+   "*",
+   "orb",
+   "little",
+   "lightred",
+   [
+    "flies",
+    "no_threat"
+   ],
+   "globe_of_annihilation"
+  ],
+  "423": [
+   "Gloorx Vloq",
+   "&",
+   "humanoid",
+   "large",
+   "lightgray",
+   [
+    "flies",
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "gloorx_vloq"
+  ],
+  "89": [
+   "glowing orange brain",
+   "G",
+   "orb",
+   "medium",
+   "lightred",
+   [
+    "flies"
+   ],
+   "glowing_orange_brain"
+  ],
+  "270": [
+   "glowing shapeshifter",
+   "i",
+   "humanoid",
+   "medium",
+   "lightgreen",
+   [],
+   "glowing_shapeshifter"
+  ],
+  "803": [
+   "glowmurk ghast",
+   "W",
+   "humanoid",
+   "medium",
+   "lightmagenta",
+   [
+    "flies",
+    "speaks"
+   ],
+   "glowmurk_ghast"
+  ],
+  "184": [
+   "gnoll bouda",
+   "g",
+   "humanoid",
+   "medium",
+   "white",
+   [
+    "speaks"
+   ],
+   "gnoll_bouda"
+  ],
+  "185": [
+   "gnoll sergeant",
+   "g",
+   "humanoid",
+   "medium",
+   "cyan",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "gnoll_sergeant"
+  ],
+  "183": [
+   "gnoll",
+   "g",
+   "humanoid",
+   "medium",
+   "yellow",
+   [
+    "speaks"
+   ],
+   "gnoll"
+  ],
+  "766": [
+   "goblin rider",
+   "g",
+   "humanoid",
+   "large",
+   "green",
+   [
+    "flies",
+    "fighter",
+    "speaks"
+   ],
+   "goblin_rider"
+  ],
+  "181": [
+   "goblin",
+   "g",
+   "humanoid",
+   "small",
+   "lightgray",
+   [
+    "speaks"
+   ],
+   "goblin"
+  ],
+  "734": [
+   "god wrath avatar",
+   "X",
+   "misc",
+   "giant",
+   "white",
+   [
+    "stationary",
+    "no_threat"
+   ],
+   "god_wrath_avatar"
+  ],
+  "804": [
+   "Goji",
+   "g",
+   "humanoid",
+   "large",
+   "lightblue",
+   [
+    "flies",
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "goji"
+  ],
+  "805": [
+   "Goji",
+   "g",
+   "humanoid",
+   "small",
+   "lightblue",
+   [
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "goji_unmounted"
+  ],
+  "73": [
+   "golden dragon",
+   "D",
+   "quadruped_winged",
+   "giant",
+   "yellow",
+   [
+    "flies"
+   ],
+   "golden_dragon"
+  ],
+  "157": [
+   "golden eye",
+   "G",
+   "orb",
+   "tiny",
+   "etc_gold",
+   [
+    "flies"
+   ],
+   "golden_eye"
+  ],
+  "144": [
+   "golem",
+   "8",
+   "misc",
+   "medium",
+   "lightgray",
+   [
+    "cant_spawn"
+   ],
+   "golem"
+  ],
+  "649": [
+   "goliath frog",
+   "F",
+   "quadruped_tailless",
+   "little",
+   "lightgray",
+   [],
+   "goliath_frog"
+  ],
+  "88": [
+   "great orb of eyes",
+   "G",
+   "orb",
+   "large",
+   "lightgreen",
+   [
+    "flies"
+   ],
+   "great_orb_of_eyes"
+  ],
+  "334": [
+   "green death",
+   "2",
+   "humanoid",
+   "large",
+   "green",
+   [],
+   "green_death"
+  ],
+  "275": [
+   "green draconian",
+   "d",
+   "humanoid_tailed",
+   "medium",
+   "green",
+   [
+    "speaks"
+   ],
+   "green_draconian"
+  ],
+  "279": [
+   "grey draconian",
+   "d",
+   "humanoid_tailed",
+   "medium",
+   "lightgray",
+   [
+    "speaks"
+   ],
+   "grey_draconian"
+  ],
+  "481": [
+   "Grinder",
+   "5",
+   "humanoid",
+   "little",
+   "blue",
+   [
+    "speaks",
+    "unique"
+   ],
+   "grinder"
+  ],
+  "466": [
+   "Grum",
+   "g",
+   "humanoid",
+   "medium",
+   "lightred",
+   [
+    "speaks",
+    "unique"
+   ],
+   "grum"
+  ],
+  "698": [
+   "Grunn",
+   "g",
+   "humanoid",
+   "medium",
+   "lightgreen",
+   [
+    "speaks",
+    "unique"
+   ],
+   "grunn"
+  ],
+  "368": [
+   "guardian mummy",
+   "M",
+   "humanoid",
+   "large",
+   "yellow",
+   [
+    "fighter"
+   ],
+   "guardian_mummy"
+  ],
+  "235": [
+   "guardian serpent",
+   "S",
+   "snake",
+   "large",
+   "white",
+   [
+    "speaks"
+   ],
+   "guardian_serpent"
+  ],
+  "142": [
+   "guardian sphinx",
+   "H",
+   "quadruped_winged",
+   "giant",
+   "lightgray",
+   [
+    "flies",
+    "speaks"
+   ],
+   "guardian_sphinx"
+  ],
+  "637": [
+   "halazid warlock",
+   "L",
+   "humanoid",
+   "medium",
+   "green",
+   [
+    "speaks"
+   ],
+   "halazid_warlock"
+  ],
+  "130": [
+   "halfling",
+   "p",
+   "humanoid",
+   "small",
+   "lightgray",
+   [
+    "speaks"
+   ],
+   "halfling"
+  ],
+  "439": [
+   "Harold",
+   "@",
+   "humanoid",
+   "medium",
+   "lightgreen",
+   [
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "harold"
+  ],
+  "91": [
+   "harpy",
+   "Q",
+   "humanoid_winged",
+   "medium",
+   "green",
+   [
+    "flies"
+   ],
+   "harpy"
+  ],
+  "759": [
+   "haunted armour",
+   "[",
+   "misc",
+   "tiny",
+   "lightgreen",
+   [
+    "flies",
+    "fighter"
+   ],
+   "haunted_armour"
+  ],
+  "674": [
+   "Head Instructor",
+   "@",
+   "humanoid",
+   "medium",
+   "etc_iron",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "headmaster"
+  ],
+  "28": [
+   "hell hog",
+   "a",
+   "quadruped",
+   "medium",
+   "lightred",
+   [],
+   "hell_hog"
+  ],
+  "26": [
+   "hell hound",
+   "h",
+   "quadruped",
+   "medium",
+   "cyan",
+   [],
+   "hell_hound"
+  ],
+  "264": [
+   "hell knight",
+   "p",
+   "humanoid",
+   "medium",
+   "red",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "hell_knight"
+  ],
+  "494": [
+   "hell lord",
+   "&",
+   "misc",
+   "medium",
+   "colour_undef",
+   [
+    "cant_spawn"
+   ],
+   "hell_lord"
+  ],
+  "17": [
+   "hell rat",
+   "r",
+   "quadruped",
+   "little",
+   "lightred",
+   [],
+   "hell_rat"
+  ],
+  "340": [
+   "Hell Sentinel",
+   "1",
+   "humanoid",
+   "large",
+   "brown",
+   [],
+   "hell_sentinel"
+  ],
+  "507": [
+   "Hellbinder",
+   "@",
+   "humanoid",
+   "medium",
+   "etc_fire",
+   [
+    "speaks"
+   ],
+   "hellbinder"
+  ],
+  "44": [
+   "hellephant",
+   "Y",
+   "quadruped",
+   "giant",
+   "lightred",
+   [],
+   "hellephant"
+  ],
+  "733": [
+   "hellfire mortar",
+   "I",
+   "misc",
+   "giant",
+   "lightred",
+   [
+    "speaks",
+    "stationary"
+   ],
+   "hellfire_mortar"
+  ],
+  "324": [
+   "hellion",
+   "2",
+   "humanoid",
+   "medium",
+   "lightred",
+   [],
+   "hellion"
+  ],
+  "317": [
+   "hellwing",
+   "4",
+   "humanoid_winged",
+   "large",
+   "lightgray",
+   [
+    "flies"
+   ],
+   "hellwing"
+  ],
+  "806": [
+   "herald of the Abyss",
+   "p",
+   "humanoid",
+   "medium",
+   "yellow",
+   [
+    "speaks"
+   ],
+   "herald_of_the_abyss"
+  ],
+  "46": [
+   "hippogriff",
+   "H",
+   "quadruped_winged",
+   "large",
+   "yellow",
+   [
+    "flies"
+   ],
+   "hippogriff"
+  ],
+  "727": [
+   "hoarfrost cannon",
+   "I",
+   "misc",
+   "large",
+   "lightblue",
+   [
+    "speaks",
+    "stationary"
+   ],
+   "hoarfrost_cannon"
+  ],
+  "182": [
+   "hobgoblin",
+   "g",
+   "humanoid",
+   "medium",
+   "brown",
+   [
+    "speaks"
+   ],
+   "hobgoblin"
+  ],
+  "27": [
+   "hog",
+   "a",
+   "quadruped",
+   "small",
+   "lightmagenta",
+   [],
+   "hog"
+  ],
+  "29": [
+   "holy swine",
+   "a",
+   "quadruped",
+   "small",
+   "yellow",
+   [
+    "flies"
+   ],
+   "holy_swine"
+  ],
+  "106": [
+   "hornet",
+   "y",
+   "insect_winged",
+   "tiny",
+   "yellow",
+   [
+    "flies"
+   ],
+   "hornet"
+  ],
+  "22": [
+   "hound",
+   "h",
+   "quadruped",
+   "small",
+   "yellow",
+   [],
+   "hound"
+  ],
+  "624": [
+   "howler monkey",
+   "a",
+   "humanoid_tailed",
+   "small",
+   "lightgreen",
+   [],
+   "howler_monkey"
+  ],
+  "262": [
+   "human",
+   "p",
+   "humanoid",
+   "medium",
+   "lightgray",
+   [
+    "speaks"
+   ],
+   "human"
+  ],
+  "37": [
+   "hydra",
+   "D",
+   "quadruped",
+   "giant",
+   "lightgreen",
+   [],
+   "hydra"
+  ],
+  "812": [
+   "hypnotail",
+   "l",
+   "misc",
+   "tiny",
+   "etc_shimmer_blue",
+   [
+    "no_threat"
+   ],
+   "hypnotail"
+  ],
+  "140": [
+   "ice beast",
+   "Y",
+   "quadruped",
+   "large",
+   "lightblue",
+   [],
+   "ice_beast"
+  ],
+  "329": [
+   "ice devil",
+   "4",
+   "humanoid",
+   "medium",
+   "white",
+   [],
+   "ice_devil"
+  ],
+  "67": [
+   "ice dragon",
+   "D",
+   "quadruped_winged",
+   "giant",
+   "white",
+   [
+    "flies"
+   ],
+   "ice_dragon"
+  ],
+  "342": [
+   "Ice Fiend",
+   "1",
+   "humanoid_winged",
+   "large",
+   "white",
+   [
+    "flies"
+   ],
+   "ice_fiend"
+  ],
+  "304": [
+   "ice statue",
+   "I",
+   "humanoid",
+   "large",
+   "lightblue",
+   [
+    "speaks",
+    "stationary"
+   ],
+   "ice_statue"
+  ],
+  "483": [
+   "Ignacio",
+   "1",
+   "humanoid",
+   "large",
+   "lightmagenta",
+   [
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "ignacio"
+  ],
+  "3": [
+   "iguana",
+   "l",
+   "quadruped",
+   "small",
+   "blue",
+   [],
+   "iguana"
+  ],
+  "425": [
+   "Ijyb",
+   "g",
+   "humanoid",
+   "small",
+   "blue",
+   [
+    "speaks",
+    "unique"
+   ],
+   "ijyb"
+  ],
+  "458": [
+   "Ilsuiw",
+   "m",
+   "humanoid",
+   "medium",
+   "lightgreen",
+   [
+    "speaks",
+    "unique"
+   ],
+   "ilsuiw"
+  ],
+  "633": [
+   "imperial myrmidon",
+   "p",
+   "humanoid",
+   "medium",
+   "lightcyan",
+   [
+    "speaks"
+   ],
+   "imperial_myrmidon"
+  ],
+  "712": [
+   "inugami",
+   "h",
+   "quadruped",
+   "small",
+   "red",
+   [],
+   "inugami"
+  ],
+  "72": [
+   "iron dragon",
+   "D",
+   "quadruped",
+   "giant",
+   "cyan",
+   [],
+   "iron_dragon"
+  ],
+  "488": [
+   "iron elemental",
+   "E",
+   "misc",
+   "large",
+   "etc_iron",
+   [],
+   "iron_elemental"
+  ],
+  "486": [
+   "iron giant",
+   "C",
+   "humanoid",
+   "giant",
+   "cyan",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "iron_giant"
+  ],
+  "148": [
+   "iron golem",
+   "8",
+   "humanoid",
+   "large",
+   "cyan",
+   [],
+   "iron_golem"
+  ],
+  "313": [
+   "iron imp",
+   "5",
+   "humanoid",
+   "small",
+   "cyan",
+   [
+    "speaks"
+   ],
+   "iron_imp"
+  ],
+  "252": [
+   "iron troll",
+   "T",
+   "humanoid",
+   "large",
+   "cyan",
+   [
+    "speaks"
+   ],
+   "iron_troll"
+  ],
+  "661": [
+   "ironbound beastmaster",
+   "p",
+   "humanoid",
+   "medium",
+   "brown",
+   [
+    "speaks"
+   ],
+   "ironbound_beastmaster"
+  ],
+  "530": [
+   "ironbound convoker",
+   "p",
+   "humanoid",
+   "medium",
+   "yellow",
+   [
+    "speaks"
+   ],
+   "ironbound_convoker"
+  ],
+  "659": [
+   "ironbound frostheart",
+   "p",
+   "humanoid",
+   "medium",
+   "blue",
+   [
+    "speaks"
+   ],
+   "ironbound_frostheart"
+  ],
+  "767": [
+   "ironbound mechanist",
+   "g",
+   "humanoid",
+   "medium",
+   "cyan",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "ironbound_mechanist"
+  ],
+  "531": [
+   "ironbound preserver",
+   "p",
+   "humanoid",
+   "medium",
+   "lightgreen",
+   [
+    "speaks"
+   ],
+   "ironbound_preserver"
+  ],
+  "660": [
+   "ironbound thunderhulk",
+   "O",
+   "humanoid",
+   "large",
+   "lightcyan",
+   [
+    "speaks"
+   ],
+   "ironbound_thunderhulk"
+  ],
+  "21": [
+   "jackal",
+   "h",
+   "quadruped",
+   "small",
+   "brown",
+   [],
+   "jackal"
+  ],
+  "808": [
+   "airy jade",
+   "*",
+   "misc",
+   "little",
+   "lightcyan",
+   [
+    "flies"
+   ],
+   "jade_crystal_air"
+  ],
+  "809": [
+   "earthen jade",
+   "*",
+   "misc",
+   "little",
+   "brown",
+   [
+    "flies"
+   ],
+   "jade_crystal_earth"
+  ],
+  "810": [
+   "fiery jade",
+   "*",
+   "misc",
+   "little",
+   "lightred",
+   [
+    "flies"
+   ],
+   "jade_crystal_fire"
+  ],
+  "811": [
+   "icy jade",
+   "*",
+   "misc",
+   "little",
+   "lightblue",
+   [
+    "flies"
+   ],
+   "jade_crystal_ice"
+  ],
+  "76": [
+   "jelly",
+   "j",
+   "blob",
+   "small",
+   "lightred",
+   [],
+   "jelly"
+  ],
+  "706": [
+   "Jeremiah",
+   "F",
+   "humanoid",
+   "medium",
+   "magenta",
+   [
+    "speaks",
+    "unique"
+   ],
+   "jeremiah"
+  ],
+  "426": [
+   "Jessica",
+   "@",
+   "humanoid",
+   "medium",
+   "lightgray",
+   [
+    "speaks",
+    "unique"
+   ],
+   "jessica"
+  ],
+  "538": [
+   "jiangshi",
+   "V",
+   "humanoid",
+   "medium",
+   "yellow",
+   [
+    "fighter"
+   ],
+   "jiangshi"
+  ],
+  "518": [
+   "Jorgrun",
+   "g",
+   "humanoid",
+   "medium",
+   "lightmagenta",
+   [
+    "speaks",
+    "unique"
+   ],
+   "jorgrun"
+  ],
+  "686": [
+   "jorogumo",
+   "H",
+   "arachnid",
+   "medium",
+   "blue",
+   [
+    "speaks"
+   ],
+   "jorogumo"
+  ],
+  "482": [
+   "Jory",
+   "V",
+   "humanoid",
+   "medium",
+   "lightred",
+   [
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "jory"
+  ],
+  "435": [
+   "Joseph",
+   "@",
+   "humanoid",
+   "medium",
+   "cyan",
+   [
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "joseph"
+  ],
+  "692": [
+   "Josephina",
+   "L",
+   "humanoid",
+   "medium",
+   "lightblue",
+   [
+    "speaks",
+    "unique"
+   ],
+   "josephina"
+  ],
+  "438": [
+   "Josephine",
+   "@",
+   "humanoid",
+   "medium",
+   "white",
+   [
+    "speaks",
+    "unique"
+   ],
+   "josephine"
+  ],
+  "616": [
+   "juggernaut",
+   "C",
+   "humanoid",
+   "giant",
+   "lightgreen",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "juggernaut"
+  ],
+  "116": [
+   "jumping spider",
+   "s",
+   "arachnid",
+   "small",
+   "lightblue",
+   [],
+   "jumping_spider"
+  ],
+  "473": [
+   "Khufu",
+   "M",
+   "humanoid",
+   "medium",
+   "lightred",
+   [
+    "speaks",
+    "unique"
+   ],
+   "khufu"
+  ],
+  "101": [
+   "killer bee",
+   "y",
+   "insect_winged",
+   "tiny",
+   "brown",
+   [
+    "flies"
+   ],
+   "killer_bee"
+  ],
+  "268": [
+   "Killer Klown",
+   "p",
+   "humanoid",
+   "medium",
+   "etc_random",
+   [
+    "speaks"
+   ],
+   "killer_klown"
+  ],
+  "465": [
+   "Kirke",
+   "@",
+   "humanoid",
+   "medium",
+   "lightblue",
+   [
+    "speaks",
+    "unique"
+   ],
+   "kirke"
+  ],
+  "711": [
+   "kobold blastminer",
+   "K",
+   "humanoid",
+   "small",
+   "cyan",
+   [
+    "speaks"
+   ],
+   "kobold_blastminer"
+  ],
+  "188": [
+   "kobold brigand",
+   "K",
+   "humanoid",
+   "medium",
+   "yellow",
+   [
+    "speaks"
+   ],
+   "kobold_brigand"
+  ],
+  "189": [
+   "kobold demonologist",
+   "K",
+   "humanoid",
+   "small",
+   "magenta",
+   [
+    "speaks"
+   ],
+   "kobold_demonologist"
+  ],
+  "772": [
+   "kobold fleshcrafter",
+   "K",
+   "humanoid",
+   "small",
+   "lightmagenta",
+   [
+    "speaks"
+   ],
+   "kobold_fleshcrafter"
+  ],
+  "784": [
+   "kobold geomancer",
+   "K",
+   "humanoid",
+   "small",
+   "green",
+   [
+    "speaks"
+   ],
+   "kobold_geomancer"
+  ],
+  "187": [
+   "kobold",
+   "K",
+   "humanoid",
+   "small",
+   "brown",
+   [
+    "speaks"
+   ],
+   "kobold"
+  ],
+  "4": [
+   "komodo dragon",
+   "l",
+   "quadruped",
+   "large",
+   "lightred",
+   [],
+   "komodo_dragon"
+  ],
+  "301": [
+   "tentacle segment",
+   "*",
+   "misc",
+   "large",
+   "lightmagenta",
+   [
+    "flies",
+    "stationary",
+    "no_threat"
+   ],
+   "kraken_tentacle_segment"
+  ],
+  "300": [
+   "tentacle",
+   "w",
+   "snake",
+   "large",
+   "lightmagenta",
+   [
+    "flies",
+    "stationary"
+   ],
+   "kraken_tentacle"
+  ],
+  "299": [
+   "kraken",
+   "X",
+   "misc",
+   "giant",
+   "lightmagenta",
+   [],
+   "kraken"
+  ],
+  "385": [
+   "laughing skull",
+   "z",
+   "misc",
+   "tiny",
+   "lightred",
+   [
+    "flies"
+   ],
+   "laughing_skull"
+  ],
+  "290": [
+   "lava snake",
+   "S",
+   "snake",
+   "small",
+   "yellow",
+   [],
+   "lava_snake"
+  ],
+  "311": [
+   "lemure",
+   "5",
+   "humanoid",
+   "medium",
+   "yellow",
+   [
+    "speaks"
+   ],
+   "lemure"
+  ],
+  "463": [
+   "Lernaean hydra",
+   "D",
+   "quadruped",
+   "giant",
+   "yellow",
+   [
+    "unique"
+   ],
+   "lernaean_hydra"
+  ],
+  "388": [
+   "lich",
+   "L",
+   "humanoid",
+   "medium",
+   "lightgray",
+   [
+    "speaks"
+   ],
+   "lich"
+  ],
+  "307": [
+   "lightning spire",
+   "I",
+   "misc",
+   "small",
+   "etc_electricity",
+   [
+    "stationary"
+   ],
+   "lightning_spire"
+  ],
+  "59": [
+   "lindwurm",
+   "k",
+   "quadruped",
+   "large",
+   "lightred",
+   [],
+   "lindwurm"
+  ],
+  "675": [
+   "living spell",
+   "*",
+   "orb",
+   "tiny",
+   "lightblue",
+   [
+    "flies"
+   ],
+   "living_spell"
+  ],
+  "694": [
+   "Lodul",
+   "O",
+   "humanoid",
+   "large",
+   "cyan",
+   [
+    "speaks",
+    "unique"
+   ],
+   "lodul"
+  ],
+  "421": [
+   "Lom Lobon",
+   "&",
+   "humanoid",
+   "large",
+   "lightblue",
+   [
+    "flies",
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "lom_lobon"
+  ],
+  "537": [
+   "lost soul",
+   "W",
+   "orb",
+   "small",
+   "lightgreen",
+   [
+    "flies"
+   ],
+   "lost_soul"
+  ],
+  "442": [
+   "Louise",
+   "@",
+   "humanoid",
+   "medium",
+   "lightmagenta",
+   [
+    "speaks",
+    "unique"
+   ],
+   "louise"
+  ],
+  "350": [
+   "lurking horror",
+   "*",
+   "orb",
+   "small",
+   "blue",
+   [
+    "flies"
+   ],
+   "lurking_horror"
+  ],
+  "644": [
+   "Maggie",
+   "@",
+   "humanoid",
+   "medium",
+   "lightred",
+   [
+    "speaks",
+    "unique"
+   ],
+   "maggie"
+  ],
+  "701": [
+   "malarious merfolk avatar",
+   "m",
+   "humanoid",
+   "medium",
+   "lightblue",
+   [
+    "speaks"
+   ],
+   "malarious_merfolk_avatar"
+  ],
+  "587": [
+   "mana viper",
+   "S",
+   "snake",
+   "medium",
+   "magenta",
+   [],
+   "mana_viper"
+  ],
+  "813": [
+   "mannequin",
+   "I",
+   "humanoid",
+   "medium",
+   "green",
+   [],
+   "mannequin"
+  ],
+  "45": [
+   "manticore",
+   "H",
+   "quadruped_winged",
+   "large",
+   "red",
+   [
+    "flies"
+   ],
+   "manticore"
+  ],
+  "479": [
+   "Mara",
+   "R",
+   "humanoid",
+   "medium",
+   "lightmagenta",
+   [
+    "speaks",
+    "unique"
+   ],
+   "mara"
+  ],
+  "449": [
+   "Margery",
+   "@",
+   "humanoid",
+   "medium",
+   "lightred",
+   [
+    "speaks",
+    "unique"
+   ],
+   "margery"
+  ],
+  "730": [
+   "marrowcuda",
+   "F",
+   "fish",
+   "small",
+   "lightblue",
+   [
+    "flies"
+   ],
+   "marrowcuda"
+  ],
+  "720": [
+   "martyred shade",
+   "W",
+   "humanoid",
+   "medium",
+   "yellow",
+   [
+    "flies",
+    "speaks"
+   ],
+   "martyred_shade"
+  ],
+  "472": [
+   "Maurice",
+   "f",
+   "humanoid",
+   "medium",
+   "lightgreen",
+   [
+    "speaks",
+    "unique"
+   ],
+   "maurice"
+  ],
+  "629": [
+   "meliai",
+   "y",
+   "insect_winged",
+   "small",
+   "green",
+   [
+    "flies"
+   ],
+   "meliai"
+  ],
+  "468": [
+   "Menkaure",
+   "M",
+   "humanoid",
+   "medium",
+   "magenta",
+   [
+    "speaks",
+    "unique"
+   ],
+   "menkaure"
+  ],
+  "478": [
+   "Mennas",
+   "A",
+   "humanoid_winged",
+   "medium",
+   "lightcyan",
+   [
+    "flies",
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "mennas"
+  ],
+  "241": [
+   "merfolk aquamancer",
+   "m",
+   "humanoid",
+   "medium",
+   "green",
+   [
+    "speaks"
+   ],
+   "merfolk_aquamancer"
+  ],
+  "239": [
+   "merfolk avatar",
+   "m",
+   "humanoid",
+   "medium",
+   "lightcyan",
+   [
+    "speaks"
+   ],
+   "merfolk_avatar"
+  ],
+  "240": [
+   "merfolk impaler",
+   "m",
+   "humanoid",
+   "medium",
+   "yellow",
+   [
+    "speaks"
+   ],
+   "merfolk_impaler"
+  ],
+  "242": [
+   "merfolk javelineer",
+   "m",
+   "humanoid",
+   "medium",
+   "white",
+   [
+    "speaks"
+   ],
+   "merfolk_javelineer"
+  ],
+  "238": [
+   "merfolk siren",
+   "m",
+   "humanoid",
+   "medium",
+   "cyan",
+   [
+    "speaks"
+   ],
+   "merfolk_siren"
+  ],
+  "237": [
+   "merfolk",
+   "m",
+   "humanoid",
+   "medium",
+   "lightred",
+   [
+    "speaks"
+   ],
+   "merfolk"
+  ],
+  "697": [
+   "meteoran",
+   "p",
+   "humanoid",
+   "medium",
+   "yellow",
+   [
+    "speaks"
+   ],
+   "meteoran"
+  ],
+  "230": [
+   "minotaur",
+   "H",
+   "humanoid",
+   "medium",
+   "lightred",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "minotaur"
+  ],
+  "663": [
+   "Mlioglotl",
+   "X",
+   "misc",
+   "giant",
+   "brown",
+   [
+    "speaks",
+    "unique"
+   ],
+   "mlioglotl"
+  ],
+  "420": [
+   "Mnoleg",
+   "&",
+   "humanoid",
+   "large",
+   "lightgreen",
+   [
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "mnoleg"
+  ],
+  "137": [
+   "molten gargoyle",
+   "9",
+   "humanoid_winged_tailed",
+   "medium",
+   "lightred",
+   [
+    "flies"
+   ],
+   "molten_gargoyle"
+  ],
+  "746": [
+   "monarch bomb",
+   "8",
+   "orb",
+   "medium",
+   "lightred",
+   [
+    "flies"
+   ],
+   "monarch_bomb"
+  ],
+  "796": [
+   "mongrel wurm",
+   "k",
+   "snake",
+   "large",
+   "green",
+   [],
+   "mongrel_wurm"
+  ],
+  "614": [
+   "moon troll",
+   "T",
+   "humanoid",
+   "large",
+   "lightcyan",
+   [
+    "speaks"
+   ],
+   "moon_troll"
+  ],
+  "788": [
+   "morphogenic ooze",
+   "J",
+   "blob",
+   "large",
+   "etc_mutagenic",
+   [],
+   "morphogenic_ooze"
+  ],
+  "125": [
+   "moth of wrath",
+   "y",
+   "insect_winged",
+   "small",
+   "lightred",
+   [
+    "flies"
+   ],
+   "moth_of_wrath"
+  ],
+  "122": [
+   "moth",
+   "y",
+   "misc",
+   "medium",
+   "white",
+   [
+    "cant_spawn"
+   ],
+   "moth"
+  ],
+  "785": [
+   "mountainshell",
+   "t",
+   "quadruped_tailless",
+   "large",
+   "yellow",
+   [],
+   "mountainshell"
+  ],
+  "370": [
+   "mummy priest",
+   "M",
+   "humanoid",
+   "medium",
+   "red",
+   [
+    "speaks"
+   ],
+   "mummy_priest"
+  ],
+  "366": [
+   "mummy",
+   "M",
+   "humanoid",
+   "medium",
+   "lightgray",
+   [],
+   "mummy"
+  ],
+  "452": [
+   "Murray",
+   "z",
+   "misc",
+   "tiny",
+   "magenta",
+   [
+    "speaks",
+    "unique"
+   ],
+   "murray"
+  ],
+  "615": [
+   "mutant beast",
+   "H",
+   "quadruped",
+   "medium",
+   "magenta",
+   [],
+   "mutant_beast"
+  ],
+  "233": [
+   "naga mage",
+   "N",
+   "naga",
+   "large",
+   "magenta",
+   [
+    "speaks"
+   ],
+   "naga_mage"
+  ],
+  "588": [
+   "naga ritualist",
+   "N",
+   "naga",
+   "large",
+   "brown",
+   [
+    "speaks"
+   ],
+   "naga_ritualist"
+  ],
+  "589": [
+   "naga sharpshooter",
+   "N",
+   "naga",
+   "large",
+   "lightgray",
+   [
+    "speaks"
+   ],
+   "naga_sharpshooter"
+  ],
+  "232": [
+   "naga warrior",
+   "N",
+   "naga",
+   "large",
+   "blue",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "naga_warrior"
+  ],
+  "231": [
+   "naga",
+   "N",
+   "naga",
+   "large",
+   "green",
+   [
+    "speaks"
+   ],
+   "naga"
+  ],
+  "234": [
+   "nagaraja",
+   "N",
+   "naga",
+   "large",
+   "lightmagenta",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "nagaraja"
+  ],
+  "645": [
+   "nameless horror",
+   "X",
+   "misc",
+   "giant",
+   "cyan",
+   [],
+   "nameless"
+  ],
+  "673": [
+   "nargun",
+   "9",
+   "blob",
+   "medium",
+   "blue",
+   [
+    "fighter"
+   ],
+   "nargun"
+  ],
+  "792": [
+   "nascent plasmodium",
+   "j",
+   "blob",
+   "small",
+   "blue",
+   [],
+   "nascent_plasmodium"
+  ],
+  "593": [
+   "Natasha",
+   "a",
+   "quadruped",
+   "little",
+   "magenta",
+   [
+    "speaks",
+    "unique"
+   ],
+   "natasha"
+  ],
+  "265": [
+   "necromancer",
+   "p",
+   "humanoid",
+   "medium",
+   "white",
+   [
+    "speaks"
+   ],
+   "necromancer"
+  ],
+  "363": [
+   "necrophage",
+   "U",
+   "humanoid",
+   "medium",
+   "lightgray",
+   [],
+   "necrophage"
+  ],
+  "740": [
+   "nekomata",
+   "R",
+   "humanoid",
+   "medium",
+   "white",
+   [
+    "flies",
+    "fighter",
+    "speaks"
+   ],
+   "nekomata"
+  ],
+  "487": [
+   "Nellie",
+   "Y",
+   "quadruped",
+   "giant",
+   "lightmagenta",
+   [
+    "speaks",
+    "unique"
+   ],
+   "nellie"
+  ],
+  "319": [
+   "neqoxec",
+   "3",
+   "humanoid",
+   "medium",
+   "lightmagenta",
+   [
+    "flies"
+   ],
+   "neqoxec"
+  ],
+  "460": [
+   "Nergalle",
+   "o",
+   "humanoid",
+   "medium",
+   "white",
+   [
+    "speaks",
+    "unique"
+   ],
+   "nergalle"
+  ],
+  "462": [
+   "Nessos",
+   "c",
+   "centaur",
+   "large",
+   "magenta",
+   [
+    "speaks",
+    "unique"
+   ],
+   "nessos"
+  ],
+  "474": [
+   "Nikola",
+   "@",
+   "humanoid",
+   "medium",
+   "lightcyan",
+   [
+    "speaks",
+    "unique"
+   ],
+   "nikola"
+  ],
+  "763": [
+   "Nobody",
+   "z",
+   "humanoid",
+   "medium",
+   "white",
+   [
+    "speaks",
+    "unique"
+   ],
+   "nameless_revenant"
+  ],
+  "447": [
+   "Norris",
+   "@",
+   "humanoid",
+   "medium",
+   "brown",
+   [
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "norris"
+  ],
+  "618": [
+   "oblivion hound",
+   "h",
+   "quadruped",
+   "medium",
+   "green",
+   [],
+   "oblivion_hound"
+  ],
+  "724": [
+   "obsidian bat",
+   "b",
+   "bat",
+   "tiny",
+   "lightmagenta",
+   [
+    "flies",
+    "speaks"
+   ],
+   "obsidian_bat"
+  ],
+  "303": [
+   "obsidian statue",
+   "I",
+   "humanoid",
+   "large",
+   "magenta",
+   [
+    "speaks",
+    "stationary"
+   ],
+   "obsidian_statue"
+  ],
+  "266": [
+   "occultist",
+   "p",
+   "humanoid",
+   "medium",
+   "magenta",
+   [
+    "speaks"
+   ],
+   "occultist"
+  ],
+  "236": [
+   "octopode",
+   "x",
+   "misc",
+   "medium",
+   "lightcyan",
+   [
+    "speaks"
+   ],
+   "octopode"
+  ],
+  "249": [
+   "ogre mage",
+   "O",
+   "humanoid",
+   "large",
+   "magenta",
+   [
+    "speaks"
+   ],
+   "ogre_mage"
+  ],
+  "247": [
+   "ogre",
+   "O",
+   "humanoid",
+   "large",
+   "brown",
+   [
+    "speaks"
+   ],
+   "ogre"
+  ],
+  "175": [
+   "oklob plant",
+   "P",
+   "plant",
+   "small",
+   "lightgreen",
+   [
+    "stationary"
+   ],
+   "oklob_plant"
+  ],
+  "174": [
+   "oklob sapling",
+   "P",
+   "plant",
+   "small",
+   "lightcyan",
+   [
+    "stationary"
+   ],
+   "oklob_sapling"
+  ],
+  "755": [
+   "oni incarcerator",
+   "O",
+   "humanoid",
+   "large",
+   "lightmagenta",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "oni_incarcerator"
+  ],
+  "715": [
+   "oni",
+   "O",
+   "humanoid",
+   "large",
+   "lightblue",
+   [
+    "speaks"
+   ],
+   "oni"
+  ],
+  "409": [
+   "ophan",
+   "G",
+   "orb",
+   "medium",
+   "red",
+   [
+    "flies"
+   ],
+   "ophan"
+  ],
+  "320": [
+   "orange demon",
+   "4",
+   "humanoid_tailed",
+   "medium",
+   "lightred",
+   [],
+   "orange_demon"
+  ],
+  "302": [
+   "orange crystal statue",
+   "I",
+   "humanoid",
+   "large",
+   "lightred",
+   [
+    "speaks",
+    "stationary"
+   ],
+   "orange_statue"
+  ],
+  "143": [
+   "Orb Guardian",
+   "X",
+   "misc",
+   "giant",
+   "magenta",
+   [
+    "fighter"
+   ],
+   "orb_guardian"
+  ],
+  "492": [
+   "orb of destruction",
+   "*",
+   "orb",
+   "little",
+   "white",
+   [
+    "flies",
+    "no_threat"
+   ],
+   "orb_of_destruction"
+  ],
+  "776": [
+   "orb of entropy",
+   "*",
+   "orb",
+   "little",
+   "yellow",
+   [
+    "flies"
+   ],
+   "orb_of_entropy"
+  ],
+  "152": [
+   "orb of fire",
+   "*",
+   "orb",
+   "little",
+   "red",
+   [
+    "flies"
+   ],
+   "orb_of_fire"
+  ],
+  "777": [
+   "orb of winter",
+   "*",
+   "orb",
+   "little",
+   "lightblue",
+   [
+    "flies"
+   ],
+   "orb_of_winter"
+  ],
+  "117": [
+   "orb spider",
+   "s",
+   "arachnid",
+   "small",
+   "magenta",
+   [],
+   "orb_spider"
+  ],
+  "721": [
+   "orc apostle",
+   "o",
+   "humanoid",
+   "medium",
+   "colour_undef",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "orc_apostle"
+  ],
+  "193": [
+   "orc high priest",
+   "o",
+   "humanoid",
+   "medium",
+   "lightgreen",
+   [
+    "speaks"
+   ],
+   "orc_high_priest"
+  ],
+  "195": [
+   "orc knight",
+   "o",
+   "humanoid",
+   "medium",
+   "cyan",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "orc_knight"
+  ],
+  "192": [
+   "orc priest",
+   "o",
+   "humanoid",
+   "medium",
+   "green",
+   [
+    "speaks"
+   ],
+   "orc_priest"
+  ],
+  "196": [
+   "orc sorcerer",
+   "o",
+   "humanoid",
+   "medium",
+   "lightmagenta",
+   [
+    "speaks"
+   ],
+   "orc_sorcerer"
+  ],
+  "197": [
+   "orc warlord",
+   "o",
+   "humanoid",
+   "medium",
+   "lightcyan",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "orc_warlord"
+  ],
+  "191": [
+   "orc warrior",
+   "o",
+   "humanoid",
+   "medium",
+   "yellow",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "orc_warrior"
+  ],
+  "194": [
+   "orc wizard",
+   "o",
+   "humanoid",
+   "medium",
+   "magenta",
+   [
+    "speaks"
+   ],
+   "orc_wizard"
+  ],
+  "190": [
+   "orc",
+   "o",
+   "humanoid",
+   "medium",
+   "lightred",
+   [
+    "speaks"
+   ],
+   "orc"
+  ],
+  "280": [
+   "pale draconian",
+   "d",
+   "humanoid_tailed",
+   "medium",
+   "cyan",
+   [
+    "speaks"
+   ],
+   "pale_draconian"
+  ],
+  "344": [
+   "pandemonium lord",
+   "&",
+   "humanoid",
+   "large",
+   "colour_undef",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "pandemonium_lord"
+  ],
+  "691": [
+   "Parghit",
+   "T",
+   "humanoid",
+   "large",
+   "green",
+   [
+    "speaks",
+    "unique"
+   ],
+   "parghit"
+  ],
+  "467": [
+   "Pargi",
+   "T",
+   "humanoid",
+   "large",
+   "green",
+   [
+    "speaks",
+    "unique"
+   ],
+   "pargi"
+  ],
+  "635": [
+   "peacekeeper",
+   "9",
+   "quadruped_tailless",
+   "medium",
+   "yellow",
+   [],
+   "peacekeeper"
+  ],
+  "74": [
+   "pearl dragon",
+   "D",
+   "quadruped_winged",
+   "giant",
+   "etc_holy",
+   [
+    "flies"
+   ],
+   "pearl_dragon"
+  ],
+  "764": [
+   "petrified flower",
+   "P",
+   "misc",
+   "large",
+   "lightgrey",
+   [
+    "stationary",
+    "no_threat"
+   ],
+   "petrified_flower"
+  ],
+  "751": [
+   "phalanx beetle",
+   "B",
+   "insect",
+   "small",
+   "cyan",
+   [],
+   "phalanx_beetle"
+  ],
+  "387": [
+   "phantasmal warrior",
+   "W",
+   "humanoid",
+   "medium",
+   "lightgreen",
+   [
+    "flies",
+    "fighter"
+   ],
+   "phantasmal_warrior"
+  ],
+  "375": [
+   "phantom",
+   "W",
+   "humanoid",
+   "medium",
+   "blue",
+   [
+    "flies"
+   ],
+   "phantom"
+  ],
+  "684": [
+   "pharaoh ant",
+   "B",
+   "insect",
+   "medium",
+   "yellow",
+   [],
+   "pharaoh_ant"
+  ],
+  "476": [
+   "Pikel",
+   "K",
+   "humanoid",
+   "medium",
+   "blue",
+   [
+    "speaks",
+    "unique"
+   ],
+   "pikel"
+  ],
+  "725": [
+   "pile of debris",
+   "I",
+   "misc",
+   "large",
+   "brown",
+   [
+    "stationary",
+    "no_threat"
+   ],
+   "pile_of_debris"
+  ],
+  "773": [
+   "pile of flesh",
+   "P",
+   "misc",
+   "large",
+   "magenta",
+   [
+    "stationary",
+    "no_threat"
+   ],
+   "pile_of_flesh"
+  ],
+  "726": [
+   "pillar of rime",
+   "I",
+   "misc",
+   "medium",
+   "etc_ice",
+   [
+    "stationary",
+    "no_threat"
+   ],
+   "pillar_of_rime"
+  ],
+  "493": [
+   "pillar of salt",
+   "I",
+   "misc",
+   "medium",
+   "white",
+   [
+    "stationary",
+    "no_threat"
+   ],
+   "pillar_of_salt"
+  ],
+  "173": [
+   "plant",
+   "P",
+   "plant",
+   "small",
+   "green",
+   [
+    "stationary",
+    "no_threat"
+   ],
+   "plant"
+  ],
+  "744": [
+   "platinum paragon",
+   "8",
+   "humanoid",
+   "large",
+   "white",
+   [],
+   "platinum_paragon"
+  ],
+  "490": [
+   "player ghost",
+   "Z",
+   "humanoid",
+   "medium",
+   "lightmagenta",
+   [
+    "flies",
+    "fighter",
+    "speaks"
+   ],
+   "player_ghost"
+  ],
+  "489": [
+   "player illusion",
+   "@",
+   "humanoid",
+   "medium",
+   "white",
+   [
+    "flies",
+    "fighter",
+    "speaks"
+   ],
+   "player_illusion"
+  ],
+  "524": [
+   "shadow",
+   "@",
+   "humanoid",
+   "medium",
+   "magenta",
+   [
+    "flies"
+   ],
+   "player_shadow"
+  ],
+  "502": [
+   "player",
+   "@",
+   "misc",
+   "medium",
+   "lightgray",
+   [
+    "cant_spawn"
+   ],
+   "player"
+  ],
+  "52": [
+   "polar bear",
+   "a",
+   "quadruped_tailless",
+   "large",
+   "lightblue",
+   [],
+   "polar_bear"
+  ],
+  "760": [
+   "poltergeist",
+   "v",
+   "misc",
+   "medium",
+   "lightgreen",
+   [
+    "flies"
+   ],
+   "poltergeist"
+  ],
+  "729": [
+   "polterguardian",
+   "v",
+   "misc",
+   "medium",
+   "lightgreen",
+   [
+    "flies"
+   ],
+   "polterguardian"
+  ],
+  "451": [
+   "Polyphemus",
+   "C",
+   "humanoid",
+   "giant",
+   "blue",
+   [
+    "speaks",
+    "unique"
+   ],
+   "polyphemus"
+  ],
+  "459": [
+   "Prince Ribbit",
+   "F",
+   "quadruped_tailless",
+   "medium",
+   "lightcyan",
+   [
+    "speaks",
+    "unique"
+   ],
+   "prince_ribbit"
+  ],
+  "393": [
+   "profane servitor",
+   "A",
+   "humanoid_winged",
+   "medium",
+   "red",
+   [
+    "flies",
+    "fighter",
+    "speaks"
+   ],
+   "profane_servitor"
+  ],
+  "0": [
+   "program bug",
+   "B",
+   "misc",
+   "giant",
+   "lightred",
+   [
+    "cant_spawn",
+    "no_threat"
+   ],
+   "program_bug"
+  ],
+  "713": [
+   "protean progenitor",
+   "C",
+   "humanoid",
+   "giant",
+   "etc_random",
+   [
+    "speaks"
+   ],
+   "protean_progenitor"
+  ],
+  "276": [
+   "purple draconian",
+   "d",
+   "humanoid_tailed",
+   "medium",
+   "magenta",
+   [
+    "speaks"
+   ],
+   "purple_draconian"
+  ],
+  "670": [
+   "putrid mouth",
+   "W",
+   "misc",
+   "medium",
+   "lightred",
+   [
+    "flies"
+   ],
+   "putrid_mouth"
+  ],
+  "102": [
+   "queen bee",
+   "y",
+   "insect_winged",
+   "little",
+   "lightmagenta",
+   [
+    "flies"
+   ],
+   "queen_bee"
+  ],
+  "71": [
+   "quicksilver dragon",
+   "D",
+   "quadruped_winged",
+   "giant",
+   "lightcyan",
+   [
+    "flies"
+   ],
+   "quicksilver_dragon"
+  ],
+  "668": [
+   "quicksilver elemental",
+   "E",
+   "misc",
+   "large",
+   "lightcyan",
+   [],
+   "quicksilver_elemental"
+  ],
+  "19": [
+   "quokka",
+   "r",
+   "quadruped",
+   "little",
+   "white",
+   [],
+   "quokka"
+  ],
+  "690": [
+   "radroach",
+   "B",
+   "insect",
+   "little",
+   "lightred",
+   [],
+   "radroach"
+  ],
+  "636": [
+   "ragged hierophant",
+   "p",
+   "humanoid",
+   "medium",
+   "lightmagenta",
+   [
+    "speaks"
+   ],
+   "ragged_hierophant"
+  ],
+  "569": [
+   "raiju",
+   "h",
+   "quadruped",
+   "medium",
+   "lightcyan",
+   [],
+   "raiju"
+  ],
+  "346": [
+   "rakshasa",
+   "R",
+   "humanoid",
+   "medium",
+   "yellow",
+   [],
+   "rakshasa"
+  ],
+  "14": [
+   "rat",
+   "r",
+   "quadruped",
+   "tiny",
+   "brown",
+   [],
+   "rat"
+  ],
+  "92": [
+   "raven",
+   "b",
+   "bird",
+   "tiny",
+   "blue",
+   [
+    "flies",
+    "speaks"
+   ],
+   "raven"
+  ],
+  "327": [
+   "reaper",
+   "2",
+   "humanoid",
+   "medium",
+   "lightgray",
+   [
+    "flies",
+    "fighter",
+    "speaks"
+   ],
+   "reaper"
+  ],
+  "315": [
+   "red devil",
+   "4",
+   "humanoid_winged",
+   "medium",
+   "red",
+   [
+    "flies",
+    "fighter"
+   ],
+   "red_devil"
+  ],
+  "277": [
+   "red draconian",
+   "d",
+   "humanoid_tailed",
+   "medium",
+   "lightred",
+   [
+    "speaks"
+   ],
+   "red_draconian"
+  ],
+  "119": [
+   "redback",
+   "s",
+   "arachnid",
+   "tiny",
+   "lightred",
+   [],
+   "redback"
+  ],
+  "752": [
+   "rending blade",
+   "(",
+   "misc",
+   "medium",
+   "lightmagenta",
+   [
+    "flies"
+   ],
+   "rending_blade"
+  ],
+  "536": [
+   "revenant soulmonger",
+   "z",
+   "humanoid",
+   "medium",
+   "magenta",
+   [
+    "speaks"
+   ],
+   "revenant_soulmonger"
+  ],
+  "762": [
+   "revenant",
+   "z",
+   "humanoid",
+   "medium",
+   "magenta",
+   [
+    "speaks"
+   ],
+   "revenant"
+  ],
+  "54": [
+   "ribbon worm",
+   "w",
+   "snake",
+   "small",
+   "lightred",
+   [],
+   "ribbon_worm"
+  ],
+  "60": [
+   "rime drake",
+   "k",
+   "quadruped_winged",
+   "large",
+   "blue",
+   [
+    "flies"
+   ],
+   "rime_drake"
+  ],
+  "16": [
+   "river rat",
+   "r",
+   "quadruped",
+   "tiny",
+   "lightgreen",
+   [],
+   "river_rat"
+  ],
+  "799": [
+   "roaming sludgefish",
+   "F",
+   "fish",
+   "large",
+   "lightmagenta",
+   [],
+   "roaming_sludgefish"
+  ],
+  "609": [
+   "Robin",
+   "g",
+   "humanoid",
+   "medium",
+   "lightcyan",
+   [
+    "speaks",
+    "unique"
+   ],
+   "robin"
+  ],
+  "782": [
+   "rock fish",
+   "F",
+   "fish",
+   "small",
+   "brown",
+   [],
+   "rock_fish"
+  ],
+  "657": [
+   "rockslime",
+   "J",
+   "blob",
+   "giant",
+   "brown",
+   [],
+   "rockslime"
+  ],
+  "454": [
+   "Roxanne",
+   "I",
+   "humanoid",
+   "large",
+   "blue",
+   [
+    "speaks",
+    "stationary",
+    "unique"
+   ],
+   "roxanne"
+  ],
+  "418": [
+   "Royal Jelly",
+   "J",
+   "blob",
+   "large",
+   "yellow",
+   [
+    "unique"
+   ],
+   "royal_jelly"
+  ],
+  "369": [
+   "royal mummy",
+   "M",
+   "humanoid",
+   "medium",
+   "white",
+   [
+    "speaks"
+   ],
+   "royal_mummy"
+  ],
+  "444": [
+   "Rupert",
+   "@",
+   "humanoid",
+   "medium",
+   "lightred",
+   [
+    "speaks",
+    "unique"
+   ],
+   "rupert"
+  ],
+  "332": [
+   "rust devil",
+   "4",
+   "humanoid",
+   "medium",
+   "brown",
+   [],
+   "rust_devil"
+  ],
+  "797": [
+   "rusted inspector",
+   "9",
+   "snake",
+   "medium",
+   "brown",
+   [],
+   "rusted_inspector"
+  ],
+  "722": [
+   "sacred lotus",
+   "P",
+   "plant",
+   "medium",
+   "white",
+   [
+    "stationary",
+    "no_threat"
+   ],
+   "sacred_lotus"
+  ],
+  "461": [
+   "Saint Roka",
+   "o",
+   "humanoid",
+   "medium",
+   "lightblue",
+   [
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "saint_roka"
+  ],
+  "591": [
+   "salamander mystic",
+   "N",
+   "naga",
+   "medium",
+   "yellow",
+   [],
+   "salamander_mystic"
+  ],
+  "662": [
+   "salamander tyrant",
+   "N",
+   "naga",
+   "medium",
+   "red",
+   [],
+   "salamander_tyrant"
+  ],
+  "291": [
+   "salamander",
+   "N",
+   "naga",
+   "medium",
+   "lightred",
+   [
+    "fighter"
+   ],
+   "salamander"
+  ],
+  "632": [
+   "saltling",
+   "9",
+   "humanoid",
+   "small",
+   "white",
+   [],
+   "saltling"
+  ],
+  "544": [
+   "satyr",
+   "c",
+   "humanoid_tailed",
+   "medium",
+   "lightgreen",
+   [
+    "speaks"
+   ],
+   "satyr"
+  ],
+  "120": [
+   "scorpion",
+   "s",
+   "arachnid",
+   "small",
+   "yellow",
+   [],
+   "scorpion"
+  ],
+  "802": [
+   "scrapshell chimera",
+   "H",
+   "misc",
+   "giant",
+   "cyan",
+   [],
+   "scrapshell_chimera"
+  ],
+  "778": [
+   "screaming refraction",
+   "x",
+   "misc",
+   "medium",
+   "lightgreen",
+   [
+    "flies"
+   ],
+   "screaming_refraction"
+  ],
+  "177": [
+   "scrub nettle",
+   "P",
+   "plant",
+   "medium",
+   "lightred",
+   [
+    "stationary"
+   ],
+   "scrub_nettle"
+  ],
+  "13": [
+   "sea snake",
+   "S",
+   "snake",
+   "medium",
+   "lightred",
+   [],
+   "sea_snake"
+  ],
+  "666": [
+   "searing wretch",
+   "U",
+   "humanoid",
+   "medium",
+   "etc_fire",
+   [],
+   "searing_wretch"
+  ],
+  "750": [
+   "seismosaurus egg",
+   "P",
+   "orb",
+   "medium",
+   "lightcyan",
+   [
+    "stationary"
+   ],
+   "seismosaurus_egg"
+  ],
+  "749": [
+   "seismosaurus",
+   "l",
+   "quadruped",
+   "large",
+   "lightcyan",
+   [],
+   "seismosaurus"
+  ],
+  "498": [
+   "easy sensed monster",
+   "{",
+   "misc",
+   "medium",
+   "lightgray",
+   [
+    "cant_spawn"
+   ],
+   "sensed_easy"
+  ],
+  "501": [
+   "friendly sensed monster",
+   "{",
+   "misc",
+   "medium",
+   "green",
+   [
+    "cant_spawn"
+   ],
+   "sensed_friendly"
+  ],
+  "500": [
+   "nasty sensed monster",
+   "{",
+   "misc",
+   "medium",
+   "lightred",
+   [
+    "cant_spawn"
+   ],
+   "sensed_nasty"
+  ],
+  "499": [
+   "tough sensed monster",
+   "{",
+   "misc",
+   "medium",
+   "yellow",
+   [
+    "cant_spawn"
+   ],
+   "sensed_tough"
+  ],
+  "497": [
+   "trivial sensed monster",
+   "{",
+   "misc",
+   "medium",
+   "blue",
+   [
+    "cant_spawn"
+   ],
+   "sensed_trivial"
+  ],
+  "496": [
+   "sensed monster",
+   "{",
+   "misc",
+   "medium",
+   "red",
+   [
+    "cant_spawn"
+   ],
+   "sensed"
+  ],
+  "404": [
+   "seraph",
+   "A",
+   "humanoid_winged",
+   "medium",
+   "lightmagenta",
+   [
+    "flies",
+    "fighter",
+    "speaks"
+   ],
+   "seraph"
+  ],
+  "504": [
+   "Serpent of Hell",
+   "D",
+   "quadruped_winged",
+   "giant",
+   "etc_ice",
+   [
+    "flies",
+    "unique"
+   ],
+   "serpent_of_hell_cocytus"
+  ],
+  "505": [
+   "Serpent of Hell",
+   "D",
+   "quadruped_winged",
+   "giant",
+   "etc_iron",
+   [
+    "unique"
+   ],
+   "serpent_of_hell_dis"
+  ],
+  "506": [
+   "Serpent of Hell",
+   "D",
+   "quadruped_winged",
+   "giant",
+   "etc_death",
+   [
+    "flies",
+    "unique"
+   ],
+   "serpent_of_hell_tartarus"
+  ],
+  "424": [
+   "Serpent of Hell",
+   "D",
+   "quadruped_winged",
+   "giant",
+   "etc_fire",
+   [
+    "flies",
+    "unique"
+   ],
+   "serpent_of_hell"
+  ],
+  "634": [
+   "servant of whispers",
+   "p",
+   "humanoid",
+   "medium",
+   "lightcyan",
+   [
+    "speaks"
+   ],
+   "servant_of_whispers"
+  ],
+  "801": [
+   "sewage sovereign",
+   "a",
+   "quadruped",
+   "large",
+   "etc_earth",
+   [],
+   "sewage_sovereign"
+  ],
+  "339": [
+   "shadow demon",
+   "2",
+   "humanoid",
+   "small",
+   "magenta",
+   [],
+   "shadow_demon"
+  ],
+  "68": [
+   "shadow dragon",
+   "D",
+   "quadruped_winged",
+   "giant",
+   "magenta",
+   [
+    "flies"
+   ],
+   "shadow_dragon"
+  ],
+  "314": [
+   "shadow imp",
+   "5",
+   "humanoid",
+   "little",
+   "magenta",
+   [
+    "speaks"
+   ],
+   "shadow_imp"
+  ],
+  "736": [
+   "shadow prism",
+   "*",
+   "orb",
+   "little",
+   "etc_dithmenos",
+   [
+    "flies",
+    "stationary"
+   ],
+   "shadow_prism"
+  ],
+  "735": [
+   "shadow puppet",
+   "E",
+   "misc",
+   "medium",
+   "magenta",
+   [
+    "flies",
+    "fighter"
+   ],
+   "shadow_puppet"
+  ],
+  "753": [
+   "shadow turret",
+   "I",
+   "misc",
+   "medium",
+   "magenta",
+   [
+    "stationary"
+   ],
+   "shadow_turret"
+  ],
+  "382": [
+   "shadow wraith",
+   "W",
+   "humanoid",
+   "medium",
+   "lightmagenta",
+   [
+    "flies"
+   ],
+   "shadow_wraith"
+  ],
+  "376": [
+   "shadowghast",
+   "W",
+   "humanoid",
+   "small",
+   "magenta",
+   [
+    "flies"
+   ],
+   "shadowghast"
+  ],
+  "559": [
+   "shambling mangrove",
+   "f",
+   "plant",
+   "giant",
+   "lightred",
+   [],
+   "shambling_mangrove"
+  ],
+  "269": [
+   "shapeshifter",
+   "i",
+   "humanoid",
+   "medium",
+   "lightgreen",
+   [],
+   "shapeshifter"
+  ],
+  "610": [
+   "shard shrike",
+   "b",
+   "bird",
+   "tiny",
+   "lightblue",
+   [
+    "flies"
+   ],
+   "shard_shrike"
+  ],
+  "86": [
+   "shining eye",
+   "G",
+   "orb",
+   "medium",
+   "lightmagenta",
+   [
+    "flies"
+   ],
+   "shining_eye"
+  ],
+  "586": [
+   "shock serpent",
+   "S",
+   "snake",
+   "medium",
+   "lightblue",
+   [],
+   "shock_serpent"
+  ],
+  "779": [
+   "shooting star",
+   "*",
+   "orb",
+   "little",
+   "lightmagenta",
+   [
+    "flies",
+    "no_threat"
+   ],
+   "shooting_star"
+  ],
+  "700": [
+   "sickly merfolk siren",
+   "m",
+   "humanoid",
+   "medium",
+   "blue",
+   [
+    "speaks"
+   ],
+   "sickly_merfolk_siren"
+  ],
+  "427": [
+   "Sigmund",
+   "@",
+   "humanoid",
+   "medium",
+   "yellow",
+   [
+    "speaks",
+    "unique"
+   ],
+   "sigmund"
+  ],
+  "383": [
+   "silent spectre",
+   "W",
+   "humanoid",
+   "medium",
+   "cyan",
+   [
+    "flies",
+    "speaks"
+   ],
+   "silent_spectre"
+  ],
+  "534": [
+   "simulacrum",
+   "Z",
+   "misc",
+   "small",
+   "lightblue",
+   [],
+   "simulacrum"
+  ],
+  "331": [
+   "sin beast",
+   "2",
+   "humanoid",
+   "large",
+   "cyan",
+   [
+    "fighter"
+   ],
+   "sin_beast"
+  ],
+  "318": [
+   "sixfirhy",
+   "3",
+   "humanoid",
+   "little",
+   "lightblue",
+   [],
+   "sixfirhy"
+  ],
+  "386": [
+   "skeletal warrior",
+   "z",
+   "humanoid",
+   "medium",
+   "cyan",
+   [
+    "fighter"
+   ],
+   "skeletal_warrior"
+  ],
+  "141": [
+   "sky beast",
+   "F",
+   "fish",
+   "large",
+   "cyan",
+   [
+    "flies"
+   ],
+   "sky_beast"
+  ],
+  "702": [
+   "skyshark",
+   "F",
+   "fish",
+   "large",
+   "white",
+   [
+    "flies"
+   ],
+   "skyshark"
+  ],
+  "703": [
+   "sleepcap",
+   "f",
+   "fungus",
+   "tiny",
+   "blue",
+   [],
+   "sleepcap"
+  ],
+  "82": [
+   "slime creature",
+   "j",
+   "blob",
+   "small",
+   "green",
+   [],
+   "slime_creature"
+  ],
+  "789": [
+   "slymdra",
+   "J",
+   "blob",
+   "giant",
+   "magenta",
+   [],
+   "slymdra"
+  ],
+  "321": [
+   "smoke demon",
+   "3",
+   "humanoid",
+   "medium",
+   "lightgray",
+   [
+    "flies"
+   ],
+   "smoke_demon"
+  ],
+  "571": [
+   "snake",
+   "S",
+   "misc",
+   "medium",
+   "lightgreen",
+   [
+    "cant_spawn"
+   ],
+   "snake"
+  ],
+  "553": [
+   "snaplasher vine segment",
+   "*",
+   "misc",
+   "large",
+   "lightgreen",
+   [
+    "stationary",
+    "no_threat"
+   ],
+   "snaplasher_vine_segment"
+  ],
+  "552": [
+   "snaplasher vine",
+   "w",
+   "snake",
+   "large",
+   "lightgreen",
+   [
+    "stationary"
+   ],
+   "snaplasher_vine"
+  ],
+  "127": [
+   "snapping turtle",
+   "t",
+   "quadruped_tailless",
+   "medium",
+   "green",
+   [],
+   "snapping_turtle"
+  ],
+  "436": [
+   "Snorg",
+   "T",
+   "humanoid",
+   "large",
+   "lightgreen",
+   [
+    "speaks",
+    "unique"
+   ],
+   "snorg"
+  ],
+  "550": [
+   "Sojobo",
+   "Q",
+   "humanoid",
+   "medium",
+   "lightgreen",
+   [
+    "flies",
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "sojobo"
+  ],
+  "765": [
+   "solar ember",
+   "*",
+   "orb",
+   "little",
+   "red",
+   [
+    "flies"
+   ],
+   "solar_ember"
+  ],
+  "455": [
+   "Sonja",
+   "K",
+   "humanoid",
+   "small",
+   "red",
+   [
+    "speaks",
+    "unique"
+   ],
+   "sonja"
+  ],
+  "328": [
+   "soul eater",
+   "3",
+   "humanoid",
+   "medium",
+   "magenta",
+   [
+    "flies"
+   ],
+   "soul_eater"
+  ],
+  "737": [
+   "soul wisp",
+   "W",
+   "orb",
+   "small",
+   "yellow",
+   [
+    "flies"
+   ],
+   "soul_wisp"
+  ],
+  "617": [
+   "spark wasp",
+   "y",
+   "insect_winged",
+   "tiny",
+   "lightcyan",
+   [
+    "flies"
+   ],
+   "spark_wasp"
+  ],
+  "516": [
+   "spatial maelstrom",
+   "v",
+   "misc",
+   "giant",
+   "yellow",
+   [
+    "flies"
+   ],
+   "spatial_maelstrom"
+  ],
+  "159": [
+   "spatial vortex",
+   "v",
+   "misc",
+   "large",
+   "etc_random",
+   [
+    "flies"
+   ],
+   "spatial_vortex"
+  ],
+  "682": [
+   "spectator",
+   "p",
+   "humanoid",
+   "medium",
+   "lightgray",
+   [
+    "speaks",
+    "no_threat"
+   ],
+   "spectator"
+  ],
+  "398": [
+   "spectral thing",
+   "Z",
+   "misc",
+   "medium",
+   "green",
+   [
+    "flies"
+   ],
+   "spectral_thing"
+  ],
+  "561": [
+   "spectral weapon",
+   "(",
+   "misc",
+   "medium",
+   "green",
+   [
+    "flies"
+   ],
+   "spectral_weapon"
+  ],
+  "597": [
+   "spellspark servitor",
+   "8",
+   "humanoid",
+   "medium",
+   "lightmagenta",
+   [
+    "flies"
+   ],
+   "spellspark_servitor"
+  ],
+  "758": [
+   "sphinx marauder",
+   "H",
+   "quadruped_winged",
+   "large",
+   "lightgreen",
+   [
+    "flies",
+    "fighter",
+    "speaks"
+   ],
+   "sphinx_marauder"
+  ],
+  "757": [
+   "sphinx",
+   "H",
+   "quadruped_winged",
+   "giant",
+   "lightgrey",
+   [
+    "cant_spawn"
+   ],
+   "sphinx"
+  ],
+  "113": [
+   "spider",
+   "s",
+   "misc",
+   "medium",
+   "cyan",
+   [
+    "cant_spawn"
+   ],
+   "spider"
+  ],
+  "748": [
+   "splinterfrost barricade",
+   "I",
+   "misc",
+   "large",
+   "lightcyan",
+   [
+    "stationary",
+    "no_threat"
+   ],
+   "splinterfrost_barricade"
+  ],
+  "227": [
+   "spriggan air mage",
+   "i",
+   "humanoid",
+   "little",
+   "lightcyan",
+   [
+    "flies",
+    "speaks"
+   ],
+   "spriggan_air_mage"
+  ],
+  "225": [
+   "spriggan berserker",
+   "i",
+   "humanoid",
+   "little",
+   "lightred",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "spriggan_berserker"
+  ],
+  "226": [
+   "spriggan defender",
+   "i",
+   "humanoid",
+   "little",
+   "yellow",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "spriggan_defender"
+  ],
+  "222": [
+   "spriggan druid",
+   "i",
+   "humanoid",
+   "little",
+   "green",
+   [
+    "speaks"
+   ],
+   "spriggan_druid"
+  ],
+  "224": [
+   "spriggan rider",
+   "i",
+   "humanoid",
+   "small",
+   "lightblue",
+   [
+    "flies",
+    "fighter",
+    "speaks"
+   ],
+   "spriggan_rider"
+  ],
+  "221": [
+   "spriggan",
+   "i",
+   "humanoid",
+   "little",
+   "lightgray",
+   [
+    "speaks"
+   ],
+   "spriggan"
+  ],
+  "768": [
+   "Sprozz",
+   "g",
+   "humanoid",
+   "medium",
+   "cyan",
+   [
+    "speaks",
+    "unique"
+   ],
+   "sprozz"
+  ],
+  "795": [
+   "stack of scrap",
+   "I",
+   "misc",
+   "giant",
+   "yellow",
+   [
+    "stationary",
+    "no_threat"
+   ],
+   "stack_of_scrap"
+  ],
+  "793": [
+   "star jelly",
+   "J",
+   "blob",
+   "small",
+   "etc_magic",
+   [],
+   "star_jelly"
+  ],
+  "352": [
+   "starcursed mass",
+   "X",
+   "blob",
+   "giant",
+   "blue",
+   [],
+   "starcursed_mass"
+  ],
+  "699": [
+   "starflower",
+   "P",
+   "plant",
+   "medium",
+   "lightmagenta",
+   [
+    "stationary"
+   ],
+   "starflower"
+  ],
+  "515": [
+   "starspawn tentacle segment",
+   "*",
+   "misc",
+   "large",
+   "lightcyan",
+   [
+    "flies",
+    "stationary",
+    "no_threat"
+   ],
+   "starspawn_tentacle_segment"
+  ],
+  "514": [
+   "starspawn tentacle",
+   "w",
+   "snake",
+   "large",
+   "lightcyan",
+   [
+    "flies",
+    "stationary"
+   ],
+   "starspawn_tentacle"
+  ],
+  "305": [
+   "statue",
+   "I",
+   "humanoid",
+   "large",
+   "lightgray",
+   [
+    "speaks",
+    "stationary"
+   ],
+   "statue"
+  ],
+  "63": [
+   "steam dragon",
+   "D",
+   "quadruped_winged",
+   "large",
+   "blue",
+   [
+    "flies"
+   ],
+   "steam_dragon"
+  ],
+  "685": [
+   "steelbarb worm",
+   "w",
+   "snake",
+   "small",
+   "lightgray",
+   [],
+   "steelbarb_worm"
+  ],
+  "667": [
+   "stoker",
+   "L",
+   "humanoid",
+   "medium",
+   "etc_fire",
+   [],
+   "stoker"
+  ],
+  "258": [
+   "stone giant",
+   "C",
+   "humanoid",
+   "giant",
+   "lightgray",
+   [
+    "speaks"
+   ],
+   "stone_giant"
+  ],
+  "69": [
+   "storm dragon",
+   "D",
+   "quadruped_winged",
+   "giant",
+   "lightblue",
+   [
+    "flies"
+   ],
+   "storm_dragon"
+  ],
+  "681": [
+   "strange machine",
+   "I",
+   "misc",
+   "small",
+   "etc_silver",
+   [
+    "stationary"
+   ],
+   "strange_machine"
+  ],
+  "338": [
+   "sun demon",
+   "3",
+   "orb",
+   "medium",
+   "yellow",
+   [
+    "flies"
+   ],
+   "sun_demon"
+  ],
+  "689": [
+   "sun moth",
+   "y",
+   "insect_winged",
+   "small",
+   "etc_gold",
+   [
+    "flies"
+   ],
+   "sun_moth"
+  ],
+  "65": [
+   "swamp dragon",
+   "D",
+   "quadruped_winged",
+   "giant",
+   "brown",
+   [
+    "flies"
+   ],
+   "swamp_dragon"
+  ],
+  "61": [
+   "swamp drake",
+   "k",
+   "quadruped_winged",
+   "large",
+   "brown",
+   [
+    "flies"
+   ],
+   "swamp_drake"
+  ],
+  "297": [
+   "swamp worm",
+   "w",
+   "snake",
+   "medium",
+   "brown",
+   [],
+   "swamp_worm"
+  ],
+  "671": [
+   "tainted leviathan",
+   "C",
+   "humanoid",
+   "giant",
+   "magenta",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "tainted_leviathan"
+  ],
+  "118": [
+   "tarantella",
+   "s",
+   "arachnid",
+   "small",
+   "lightmagenta",
+   [],
+   "tarantella"
+  ],
+  "800": [
+   "telencephalon",
+   "G",
+   "orb",
+   "medium",
+   "lightcyan",
+   [
+    "flies"
+   ],
+   "telencephalon"
+  ],
+  "547": [
+   "tengu conjurer",
+   "Q",
+   "humanoid",
+   "medium",
+   "blue",
+   [
+    "flies",
+    "speaks"
+   ],
+   "tengu_conjurer"
+  ],
+  "548": [
+   "tengu reaver",
+   "Q",
+   "humanoid",
+   "medium",
+   "lightmagenta",
+   [
+    "flies",
+    "fighter",
+    "speaks"
+   ],
+   "tengu_reaver"
+  ],
+  "546": [
+   "tengu warrior",
+   "Q",
+   "humanoid",
+   "medium",
+   "cyan",
+   [
+    "flies",
+    "fighter",
+    "speaks"
+   ],
+   "tengu_warrior"
+  ],
+  "229": [
+   "tengu",
+   "Q",
+   "humanoid",
+   "medium",
+   "lightblue",
+   [
+    "flies",
+    "speaks"
+   ],
+   "tengu"
+  ],
+  "357": [
+   "tentacled monstrosity",
+   "X",
+   "misc",
+   "giant",
+   "green",
+   [],
+   "tentacled_monstrosity"
+  ],
+  "349": [
+   "tentacled starspawn",
+   "X",
+   "misc",
+   "giant",
+   "lightcyan",
+   [],
+   "tentacled_starspawn"
+  ],
+  "428": [
+   "Terence",
+   "@",
+   "humanoid",
+   "medium",
+   "lightcyan",
+   [
+    "speaks",
+    "unique"
+   ],
+   "terence"
+  ],
+  "723": [
+   "thermic dynamo",
+   "v",
+   "misc",
+   "medium",
+   "etc_vehumet",
+   [
+    "flies",
+    "speaks"
+   ],
+   "thermic_dynamo"
+  ],
+  "554": [
+   "thorn hunter",
+   "f",
+   "plant",
+   "large",
+   "white",
+   [],
+   "thorn_hunter"
+  ],
+  "351": [
+   "thrashing horror",
+   "X",
+   "misc",
+   "large",
+   "yellow",
+   [],
+   "thrashing_horror"
+  ],
+  "453": [
+   "Tiamat",
+   "d",
+   "humanoid_winged_tailed",
+   "large",
+   "colour_undef",
+   [
+    "flies",
+    "speaks",
+    "unique"
+   ],
+   "tiamat"
+  ],
+  "261": [
+   "titan",
+   "C",
+   "humanoid",
+   "giant",
+   "lightcyan",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "titan"
+  ],
+  "170": [
+   "toadstool",
+   "P",
+   "fungus",
+   "tiny",
+   "colour_undef",
+   [
+    "stationary",
+    "no_threat"
+   ],
+   "toadstool"
+  ],
+  "150": [
+   "toenail golem",
+   "9",
+   "humanoid",
+   "large",
+   "red",
+   [],
+   "toenail_golem"
+  ],
+  "326": [
+   "tormentor",
+   "2",
+   "humanoid",
+   "medium",
+   "lightmagenta",
+   [
+    "speaks"
+   ],
+   "tormentor"
+  ],
+  "601": [
+   "torpor snail",
+   "w",
+   "snail",
+   "large",
+   "green",
+   [],
+   "torpor_snail"
+  ],
+  "306": [
+   "training dummy",
+   "I",
+   "humanoid",
+   "large",
+   "lightgray",
+   [
+    "stationary"
+   ],
+   "training_dummy"
+  ],
+  "250": [
+   "troll",
+   "T",
+   "humanoid",
+   "large",
+   "brown",
+   [
+    "speaks"
+   ],
+   "troll"
+  ],
+  "156": [
+   "twister",
+   "v",
+   "misc",
+   "large",
+   "etc_air",
+   [
+    "flies"
+   ],
+   "twister"
+  ],
+  "248": [
+   "two-headed ogre",
+   "O",
+   "humanoid",
+   "large",
+   "lightred",
+   [
+    "speaks"
+   ],
+   "two_headed_ogre"
+  ],
+  "33": [
+   "tyrant leech",
+   "w",
+   "snake",
+   "large",
+   "red",
+   [],
+   "tyrant_leech"
+  ],
+  "343": [
+   "Tzitzimitl",
+   "1",
+   "humanoid",
+   "large",
+   "magenta",
+   [
+    "flies"
+   ],
+   "tzitzimitl"
+  ],
+  "312": [
+   "ufetubus",
+   "5",
+   "bird",
+   "small",
+   "lightcyan",
+   [],
+   "ufetubus"
+  ],
+  "138": [
+   "ugly thing",
+   "u",
+   "misc",
+   "medium",
+   "colour_undef",
+   [],
+   "ugly_thing"
+  ],
+  "786": [
+   "undertaker",
+   "8",
+   "misc",
+   "giant",
+   "etc_bone",
+   [],
+   "undertaker"
+  ],
+  "731": [
+   "undying armoury",
+   "v",
+   "misc",
+   "medium",
+   "lightmagenta",
+   [
+    "flies",
+    "fighter"
+   ],
+   "undying_armoury"
+  ],
+  "348": [
+   "unseen horror",
+   "x",
+   "misc",
+   "medium",
+   "magenta",
+   [],
+   "unseen_horror"
+  ],
+  "434": [
+   "Urug",
+   "o",
+   "humanoid",
+   "medium",
+   "red",
+   [
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "urug"
+  ],
+  "605": [
+   "ushabti",
+   "9",
+   "misc",
+   "little",
+   "cyan",
+   [
+    "fighter"
+   ],
+   "ushabti"
+  ],
+  "132": [
+   "vampire bat",
+   "b",
+   "bat",
+   "tiny",
+   "magenta",
+   [
+    "flies"
+   ],
+   "vampire_bat"
+  ],
+  "761": [
+   "vampire bloodprince",
+   "V",
+   "humanoid",
+   "medium",
+   "lightred",
+   [
+    "fighter",
+    "speaks",
+    "flies"
+   ],
+   "vampire_bloodprince"
+  ],
+  "372": [
+   "vampire knight",
+   "V",
+   "humanoid",
+   "medium",
+   "cyan",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "vampire_knight"
+  ],
+  "373": [
+   "vampire mage",
+   "V",
+   "humanoid",
+   "medium",
+   "magenta",
+   [
+    "flies",
+    "speaks"
+   ],
+   "vampire_mage"
+  ],
+  "103": [
+   "vampire mosquito",
+   "y",
+   "insect_winged",
+   "little",
+   "lightgray",
+   [
+    "flies"
+   ],
+   "vampire_mosquito"
+  ],
+  "371": [
+   "vampire",
+   "V",
+   "humanoid",
+   "medium",
+   "red",
+   [
+    "speaks"
+   ],
+   "vampire"
+  ],
+  "594": [
+   "Vashnia",
+   "N",
+   "naga",
+   "large",
+   "lightcyan",
+   [
+    "speaks",
+    "unique"
+   ],
+   "vashnia"
+  ],
+  "267": [
+   "vault guard",
+   "p",
+   "humanoid",
+   "medium",
+   "cyan",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "vault_guard"
+  ],
+  "528": [
+   "vault sentinel",
+   "p",
+   "humanoid",
+   "medium",
+   "lightblue",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "vault_sentinel"
+  ],
+  "529": [
+   "vault warden",
+   "p",
+   "humanoid",
+   "medium",
+   "lightred",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "vault_warden"
+  ],
+  "139": [
+   "very ugly thing",
+   "u",
+   "misc",
+   "large",
+   "colour_undef",
+   [],
+   "very_ugly_thing"
+  ],
+  "584": [
+   "vine stalker",
+   "f",
+   "humanoid",
+   "medium",
+   "green",
+   [
+    "speaks"
+   ],
+   "vine_stalker"
+  ],
+  "658": [
+   "void ooze",
+   "J",
+   "blob",
+   "medium",
+   "cyan",
+   [],
+   "void_ooze"
+  ],
+  "695": [
+   "Vv",
+   "9",
+   "humanoid",
+   "medium",
+   "magenta",
+   [
+    "unique"
+   ],
+   "vv"
+  ],
+  "745": [
+   "walking alembic",
+   "9",
+   "humanoid",
+   "large",
+   "green",
+   [
+    "fighter"
+   ],
+   "walking_alembic"
+  ],
+  "676": [
+   "walking tome",
+   ";",
+   "misc",
+   "medium",
+   "brown",
+   [
+    "cant_spawn"
+   ],
+   "walking_tome"
+  ],
+  "172": [
+   "wandering mushroom",
+   "f",
+   "fungus",
+   "tiny",
+   "brown",
+   [],
+   "wandering_mushroom"
+  ],
+  "136": [
+   "war gargoyle",
+   "9",
+   "humanoid_winged_tailed",
+   "medium",
+   "lightcyan",
+   [
+    "flies",
+    "fighter"
+   ],
+   "war_gargoyle"
+  ],
+  "25": [
+   "warg",
+   "h",
+   "quadruped",
+   "large",
+   "white",
+   [],
+   "warg"
+  ],
+  "296": [
+   "water elemental",
+   "E",
+   "misc",
+   "large",
+   "blue",
+   [],
+   "water_elemental"
+  ],
+  "10": [
+   "water moccasin",
+   "S",
+   "snake",
+   "small",
+   "brown",
+   [],
+   "water_moccasin"
+  ],
+  "558": [
+   "water nymph",
+   "n",
+   "humanoid",
+   "medium",
+   "magenta",
+   [
+    "speaks"
+   ],
+   "water_nymph"
+  ],
+  "717": [
+   "weeping skull",
+   "z",
+   "misc",
+   "tiny",
+   "lightblue",
+   [
+    "flies"
+   ],
+   "weeping_skull"
+  ],
+  "672": [
+   "wendigo",
+   "R",
+   "humanoid",
+   "medium",
+   "blue",
+   [],
+   "wendigo"
+  ],
+  "278": [
+   "white draconian",
+   "d",
+   "humanoid_tailed",
+   "medium",
+   "white",
+   [
+    "speaks"
+   ],
+   "white_draconian"
+  ],
+  "310": [
+   "white imp",
+   "5",
+   "humanoid_winged",
+   "little",
+   "white",
+   [
+    "flies",
+    "speaks"
+   ],
+   "white_imp"
+  ],
+  "379": [
+   "wight",
+   "U",
+   "humanoid",
+   "medium",
+   "brown",
+   [],
+   "wight"
+  ],
+  "445": [
+   "Wiglaf",
+   "g",
+   "humanoid",
+   "medium",
+   "lightgreen",
+   [
+    "fighter",
+    "speaks",
+    "unique"
+   ],
+   "wiglaf"
+  ],
+  "652": [
+   "will-o-the-wisp",
+   "v",
+   "misc",
+   "tiny",
+   "green",
+   [
+    "flies"
+   ],
+   "will_o_the_wisp"
+  ],
+  "542": [
+   "wind drake",
+   "k",
+   "quadruped_winged",
+   "large",
+   "white",
+   [
+    "flies"
+   ],
+   "wind_drake"
+  ],
+  "622": [
+   "withered plant",
+   "P",
+   "plant",
+   "small",
+   "darkgray",
+   [
+    "stationary",
+    "no_threat"
+   ],
+   "withered_plant"
+  ],
+  "114": [
+   "wolf spider",
+   "s",
+   "arachnid",
+   "medium",
+   "white",
+   [],
+   "wolf_spider"
+  ],
+  "24": [
+   "wolf",
+   "h",
+   "quadruped",
+   "medium",
+   "lightgray",
+   [],
+   "wolf"
+  ],
+  "582": [
+   "worldbinder",
+   "x",
+   "misc",
+   "small",
+   "cyan",
+   [
+    "flies"
+   ],
+   "worldbinder"
+  ],
+  "380": [
+   "wraith",
+   "W",
+   "humanoid",
+   "medium",
+   "lightgray",
+   [
+    "flies"
+   ],
+   "wraith"
+  ],
+  "354": [
+   "wretched star",
+   "*",
+   "orb",
+   "little",
+   "magenta",
+   [
+    "flies"
+   ],
+   "wretched_star"
+  ],
+  "756": [
+   "wyrmhole",
+   "k",
+   "quadruped",
+   "small",
+   "lightmagenta",
+   [
+    "flies"
+   ],
+   "wyrmhole"
+  ],
+  "58": [
+   "wyvern",
+   "k",
+   "quadruped_winged",
+   "large",
+   "lightgreen",
+   [
+    "flies"
+   ],
+   "wyvern"
+  ],
+  "732": [
+   "Xak'krixis",
+   "B",
+   "humanoid",
+   "medium",
+   "lightgreen",
+   [
+    "speaks",
+    "unique"
+   ],
+   "xakkrixis"
+  ],
+  "446": [
+   "Xtahua",
+   "D",
+   "quadruped_winged",
+   "giant",
+   "red",
+   [
+    "flies",
+    "speaks",
+    "unique"
+   ],
+   "xtahua"
+  ],
+  "39": [
+   "yak",
+   "Y",
+   "quadruped",
+   "large",
+   "brown",
+   [],
+   "yak"
+  ],
+  "246": [
+   "yaktaur captain",
+   "c",
+   "centaur",
+   "large",
+   "lightred",
+   [
+    "fighter",
+    "speaks"
+   ],
+   "yaktaur_captain"
+  ],
+  "245": [
+   "yaktaur",
+   "c",
+   "centaur",
+   "large",
+   "red",
+   [
+    "speaks"
+   ],
+   "yaktaur"
+  ],
+  "274": [
+   "yellow draconian",
+   "d",
+   "humanoid_tailed",
+   "medium",
+   "yellow",
+   [
+    "speaks"
+   ],
+   "yellow_draconian"
+  ],
+  "322": [
+   "ynoxinul",
+   "3",
+   "humanoid_winged",
+   "medium",
+   "lightcyan",
+   [
+    "flies"
+   ],
+   "ynoxinul"
+  ],
+  "696": [
+   "Zenata",
+   "@",
+   "humanoid",
+   "medium",
+   "lightgray",
+   [
+    "speaks",
+    "unique"
+   ],
+   "zenata"
+  ],
+  "532": [
+   "zombie",
+   "Z",
+   "misc",
+   "small",
+   "brown",
+   [],
+   "zombie"
+  ],
+  "774": [
+   "zykzyl",
+   "2",
+   "humanoid",
+   "large",
+   "lightcyan",
+   [],
+   "zykzyl"
+  ]
+ },
+ "items": [
+  "buckler",
+  "rapier",
+  "scale mail",
+  "acid dragon scales",
+  "amulet of chemistry",
+  "amulet of dissipation",
+  "amulet of faith",
+  "amulet of guardian spirit",
+  "amulet of magic regeneration",
+  "amulet of nothing",
+  "amulet of reflection",
+  "amulet of regeneration",
+  "amulet of the acrobat",
+  "amulet of wildshape",
+  "animal skin",
+  "arbalest",
+  "assassin centipede",
+  "athame",
+  "azure gem",
+  "baked corpse",
+  "bardiche",
+  "barding",
+  "battleaxe",
+  "blade talisman",
+  "book of air",
+  "book of annihilations",
+  "book of armaments",
+  "book of battle",
+  "book of beasts",
+  "book of blasting",
+  "book of blood",
+  "book of burglary",
+  "book of callings",
+  "book of cantrips",
+  "book of chaos",
+  "book of conjurations",
+  "book of contraptions",
+  "book of cryoformation",
+  "book of dangerous friends",
+  "book of death",
+  "book of debilitation",
+  "book of decay",
+  "book of displacement",
+  "book of dreams",
+  "book of duality",
+  "book of fire",
+  "book of fixed level",
+  "book of fixed theme",
+  "book of flames",
+  "book of frost",
+  "book of the fortress",
+  "book of geomancy",
+  "book of the grave",
+  "book of hexes",
+  "book of ice",
+  "book of iron",
+  "book of lightning",
+  "book of maladies",
+  "book of metalworking",
+  "book of minor magic",
+  "book of misfortune",
+  "book of movement",
+  "book of necromancy",
+  "book of party tricks",
+  "book of power",
+  "book of scorching",
+  "book of sloth",
+  "book of spatial translocations",
+  "book of spectacle",
+  "book of spontaneous combustion",
+  "book of the spheres",
+  "book of storms",
+  "book of the dragon",
+  "book of the wilderness",
+  "book of the earth",
+  "book of the hunter",
+  "book of the moon",
+  "book of the senses",
+  "book of transmutation",
+  "book of the tundra",
+  "book of the warp",
+  "book of touch",
+  "book of unlife",
+  "book of vapours",
+  "book of weapons",
+  "book of wicked creation",
+  "book of winter",
+  "boomerang",
+  "box of beasts",
+  "broad axe",
+  "centipede bauble",
+  "chain mail",
+  "cloak",
+  "club",
+  "codex of conductivity",
+  "compendium of siegecraft",
+  "condenser vane",
+  "corpse",
+  "crystal plate armour",
+  "dagger",
+  "dart",
+  "decaying skeleton",
+  "deck of destruction",
+  "deck of escape",
+  "deck of punishment",
+  "deck of summoning",
+  "demon blade",
+  "demon trident",
+  "demon whip",
+  "dire flail",
+  "double sword",
+  "dragon-coil talisman",
+  "earthy gem",
+  "eel talisman",
+  "eggplant",
+  "eudemon blade",
+  "eveningstar",
+  "everburning encyclopedia",
+  "executioner's axe",
+  "falchion",
+  "fen folio",
+  "figurine of a ziggurat",
+  "fire dragon scales",
+  "flail",
+  "flux bauble",
+  "fortress talisman",
+  "gell's gravitambourine",
+  "gecko talisman",
+  "gem",
+  "giant club",
+  "giant spiked club",
+  "glaive",
+  "golden dragon scales",
+  "gold piece",
+  "granite talisman",
+  "grand grimoire",
+  "great mace",
+  "great sword",
+  "great wizards, vol. ii",
+  "great wizards, vol. vii",
+  "halberd",
+  "hammer",
+  "hand axe",
+  "hand cannon",
+  "handbook of applied construction",
+  "hat",
+  "helmet",
+  "hive talisman",
+  "horn of Geryon",
+  "sling",
+  "ice dragon scales",
+  "inkwell talisman",
+  "ivory gem",
+  "jade gem",
+  "jade talisman",
+  "javelin",
+  "kite shield",
+  "lajatang",
+  "large rock",
+  "leather armour",
+  "lightning rod",
+  "long sword",
+  "longbow",
+  "lupine talisman",
+  "mace",
+  "manual",
+  "maxwell's memoranda",
+  "maw talisman",
+  "medusa talisman",
+  "midnight gem",
+  "milky-white gem",
+  "mist talisman",
+  "morningstar",
+  "mossy gem",
+  "my sojourns in swampland",
+  "necronomicon",
+  "orb",
+  "orb of zot",
+  "orcbow",
+  "pair of boots",
+  "pair of gloves",
+  "parchment",
+  "partisan",
+  "pearl dragon scales",
+  "phantom mirror",
+  "phial of floods",
+  "plate armour",
+  "potion of ambrosia",
+  "potion of berserk rage",
+  "potion of berserk sage",
+  "potion of blood",
+  "potion of brilliance",
+  "potion of cancellation",
+  "potion of curing",
+  "potion of enlightenment",
+  "potion of expedience",
+  "potion of experience",
+  "potion of haste",
+  "potion of heal wounds",
+  "potion of invisibility",
+  "player invis desc",
+  "potion of lignification",
+  "potion of magic",
+  "potion of might",
+  "potion of mist",
+  "potion of moonshine",
+  "potion of mutation",
+  "potion of resistance",
+  "potion of attraction",
+  "prismatic gem",
+  "protean talisman",
+  "quad damage",
+  "quarterstaff",
+  "quicksilver dragon scales",
+  "quick blade",
+  "quill talisman",
+  "riddle talisman",
+  "rimehorn talisman",
+  "ring mail",
+  "ring of dexterity",
+  "ring of evasion",
+  "ring of flight",
+  "ring of intelligence",
+  "ring of resist corrosion",
+  "ring of magical power",
+  "ring of poison resistance",
+  "ring of positive energy",
+  "ring of protection",
+  "ring of protection from cold",
+  "ring of protection from fire",
+  "ring of willpower",
+  "ring of see invisible",
+  "ring of slaying",
+  "ring of strength",
+  "ring of wizardry",
+  "robe",
+  "rune of zot",
+  "sack of spiders",
+  "sacred scourge",
+  "sanguine talisman",
+  "sanguine gem",
+  "scarab talisman",
+  "scarf",
+  "scimitar",
+  "scroll of acquirement",
+  "scroll of amnesia",
+  "scroll of blinking",
+  "scroll of brand weapon",
+  "scroll of butterflies",
+  "scroll of enchant armour",
+  "scroll of enchant weapon",
+  "scroll of fear",
+  "scroll of fog",
+  "scroll of frog",
+  "scroll of identify",
+  "scroll of immolation",
+  "scroll of noise",
+  "scroll of plinking",
+  "scroll of poison",
+  "scroll of revelation",
+  "scroll of silence",
+  "scroll of summoning",
+  "scroll of teleportation",
+  "scroll of torment",
+  "scroll of vulnerability",
+  "scythe",
+  "serpent talisman",
+  "shining gem",
+  "shimmering gem",
+  "shop voucher",
+  "shortbow",
+  "short sword",
+  "smoky gem",
+  "spear",
+  "spider talisman",
+  "spore talisman",
+  "staff of air",
+  "staff of alchemy",
+  "staff of cold",
+  "staff of conjuration",
+  "staff of necromancy",
+  "staff of earth",
+  "staff of fire",
+  "starry gem",
+  "steam dragon scales",
+  "stone",
+  "shadow dragon scales",
+  "storm dragon scales",
+  "storm talisman",
+  "swamp dragon scales",
+  "talisman of death",
+  "there-and-back book",
+  "throwing net",
+  "tower shield",
+  "tin of tremorstones",
+  "treatise on traps",
+  "trident",
+  "trismegistus codex",
+  "triple crossbow",
+  "triple sword",
+  "trishula",
+  "troll leather armour",
+  "the unrestrained analects",
+  "vision talisman",
+  "wand of acid",
+  "wand of charming",
+  "wand of digging",
+  "wand of flame",
+  "wand of iceblast",
+  "wand of light",
+  "wand of mindburst",
+  "wand of paralysis",
+  "wand of polymorph",
+  "wand of quicksilver",
+  "wand of roots",
+  "wand of warping",
+  "war axe",
+  "wellspring talisman",
+  "whip",
+  "young poisoner's handbook",
+  "detected item",
+  "Singing Sword",
+  "Sulking Sword",
+  "Screaming Sword",
+  "Wrath of Trog",
+  "mace of Variability",
+  "partisan of Prune",
+  "staff of Olgreb",
+  "crystal ball of Wucad Mu",
+  "Vampire's Tooth",
+  "scythe of Curses",
+  "sceptre of Torment",
+  "sword of Cerebov",
+  "orb of Dispater",
+  "sceptre of Asmodeus",
+  "faerie dragon scales",
+  "demon blade \"Bloodbane\"",
+  "scimitar of Flaming Death",
+  "eveningstar \"Brilliance\"",
+  "demon blade \"Leech\"",
+  "dagger of Chilly Death",
+  "dagger \"Morg\"",
+  "scythe \"Finisher\"",
+  "greatsling \"Punk\"",
+  "longbow \"Zephyr\"",
+  "giant club \"Skullcrusher\"",
+  "glaive of the Guard",
+  "zealot's sword",
+  "arbalest \"Damnation\"",
+  "sword of the Dread Knight",
+  "morningstar \"Eos\"",
+  "spear of the Botono",
+  "trident of the Octopus King",
+  "mithril axe \"Arga\"",
+  "Elemental Staff",
+  "heavy crossbow \"Sniper\"",
+  "longbow \"Piercer\"",
+  "blowgun of the Assassin",
+  "lance \"Wyrmbane\"",
+  "Spriggan's Knife",
+  "plutonium sword",
+  "great mace \"Undeadhunter\"",
+  "whip \"Snakebite\"",
+  "knife of Accuracy",
+  "Lehudib's crystal spear",
+  "captain's cutlass",
+  "storm bow",
+  "tower shield of Ignorance",
+  "robe of Augmentation",
+  "cloak of the Thief",
+  "tower shield \"Bullseye\"",
+  "crown of Dyrovepreva",
+  "hat of the Bear Spirit",
+  "robe of Misfortune",
+  "cloak of Flash",
+  "hood of the Assassin",
+  "Lear's hauberk",
+  "skin of Zhor",
+  "salamander hide armour",
+  "gauntlets of War",
+  "shield of Resistance",
+  "robe of Folly",
+  "Maxwell's patent armour",
+  "mask of the Dragon",
+  "robe of Night",
+  "scales of the Dragon King",
+  "hat of the Alchemist",
+  "fencer's gloves",
+  "cloak of Starlight",
+  "ratskin cloak",
+  "shield of the Gong",
+  "amulet of the Air",
+  "ring of Shadows",
+  "amulet of Cekugob",
+  "amulet of Tranquillity",
+  "necklace of Bloodlust",
+  "ring of the Hare",
+  "ring of the Tortoise",
+  "ring of the Mage",
+  "brooch of Shielding",
+  "robe of Clouds",
+  "hat of Pondering",
+  "obsidian axe",
+  "consecrated labrys",
+  "lightning scales",
+  "Black Knight's barding",
+  "amulet of Vitality",
+  "autumn katana",
+  "shillelagh \"Devastator\"",
+  "dragonskin cloak",
+  "ring of the Octopus King",
+  "Axe of Woe",
+  "moon troll leather armour",
+  "macabre finger necklace",
+  "boots of the spider",
+  "dark maul",
+  "hat of the High Council",
+  "arc blade",
+  "demon whip \"Spellbinder\"",
+  "lajatang of Order",
+  "great mace \"Firestarter\"",
+  "orange crystal plate armour",
+  "Majin-Bo",
+  "pair of quick blades \"Gyre\" and \"Gimble\"",
+  "Maxwell's etheric cage",
+  "crown of Eternal Torment",
+  "robe of Vines",
+  "Kryia's mail coat",
+  "frozen axe \"Frostbite\"",
+  "armour of Talos",
+  "warlock's mirror",
+  "amulet of invisibility",
+  "scarf of invisibility",
+  "Maxwell's thermic engine",
+  "demon trident \"Rift\"",
+  "sphere of Battle",
+  "Cigotuvi's embrace",
+  "seven-league boots",
+  "Mad Mage's Maulers",
+  "dreamdust necklace",
+  "dreamshard necklace",
+  "Delatra's gloves",
+  "woodcutter's axe",
+  "Throatcutter",
+  "staff of the Meek",
+  "trishula \"Condemnation\"",
+  "amulet of Elemental Vulnerability",
+  "mountain boots",
+  "Lochaber axe",
+  "Hermit's pendant",
+  "slick slippers",
+  "Force Lance",
+  "toga \"Victory\"",
+  "Storm Queen's Shield",
+  "hand cannon \"Mule\"",
+  "gloves of the gadgeteer",
+  "Charlatan's Orb",
+  "justicar's regalia",
+  "skull of Zonguldrok",
+  "fungal fisticloak",
+  "crown of vainglory",
+  "ghost crab claws",
+  "swamp witch's dragon scales",
+  "athame \"Fimbulwinter\"",
+  "fire dragon occultist's scales",
+  "ice dragon arcanist's scales",
+  "giant spiked club \"Carina at Dusk\"",
+  "coolibah bardiche",
+  "staff of Five Virtues",
+  "Stagehand's Sword",
+  "Hana's Scimitar",
+  "arcane splint mail",
+  "bone dragon armour",
+  "Forgewarden's cuirass",
+  "boreal bulwark"
+ ],
+ "features": [
+  "granite_statue",
+  "metal_statue",
+  "orcish_idol",
+  "zot_statue",
+  "rock_wall",
+  "floor",
+  "permarock_wall",
+  "metal_wall",
+  "stone_wall",
+  "slimy_wall",
+  "deep_water",
+  "mangrove",
+  "shallow_water",
+  "open_sea",
+  "crystal_wall",
+  "lava",
+  "tree",
+  "endless_salt",
+  "closed_door",
+  "endless_lava",
+  "clear_stone_wall",
+  "clear_permarock_wall",
+  "web",
+  "decorative_floor",
+  "clear_rock_wall",
+  "runed_clear_door",
+  "stone_stairs_down_i",
+  "iron_grate",
+  "trap_teleport",
+  "trap_dispersal",
+  "trap_alarm",
+  "trap_zot",
+  "exit_ziggurat",
+  "trap_net",
+  "stone_stairs_down_ii",
+  "stone_stairs_down_iii",
+  "stone_stairs_up_i",
+  "stone_stairs_up_ii",
+  "stone_stairs_up_iii",
+  "stone_arch",
+  "demonic_tree",
+  "enter_shop",
+  "runelight",
+  "escape_hatch_down",
+  "escape_hatch_up",
+  "abyssal_stair",
+  "altar_lugonu",
+  "fountain_blue",
+  "dry_fountain",
+  "trap_tyrant",
+  "exit_abyss",
+  "fountain_sparkling",
+  "transporter",
+  "transporter_landing",
+  "petrified_tree",
+  "shaft",
+  "cache_of_fruit",
+  "closed_clear_door",
+  "fountain_blood",
+  "trap_teleport_permanent",
+  "exit_cocytus",
+  "exit_dis",
+  "exit_gehenna",
+  "exit_tartarus",
+  "altar_jiyva",
+  "altar_xom",
+  "exit_ossuary",
+  "mould_patch",
+  "abandoned_shop",
+  "altar_ashenzari",
+  "altar_kikubaaqudgha",
+  "enter_hell",
+  "exit_gulch",
+  "transit_pandemonium",
+  "trap_archmage",
+  "altar_cheibriados",
+  "altar_makhleb",
+  "altar_trog",
+  "cache_of_baked_goods",
+  "enter_abyss",
+  "exit_gauntlet",
+  "trap_harlequin",
+  "altar_beogh",
+  "altar_dithmenos",
+  "altar_elyvilon",
+  "altar_fedhas",
+  "altar_qazlal",
+  "altar_the_shining_one",
+  "altar_yredelemnul",
+  "altar_zin",
+  "broken_door",
+  "enter_trove",
+  "exit_necropolis",
+  "exit_trove",
+  "exit_volcano",
+  "exit_xom_arena",
+  "trap_pressure_plate",
+  "altar_gozag",
+  "altar_hepliaklqana",
+  "altar_nemelex_xobeh",
+  "altar_okawaru",
+  "altar_ru",
+  "altar_sif_muna",
+  "altar_uskayaw",
+  "altar_vehumet",
+  "altar_wu_jian",
+  "enter_bazaar",
+  "enter_cocytus",
+  "enter_crypt",
+  "enter_depths",
+  "enter_dis",
+  "enter_elven_halls",
+  "enter_gehenna",
+  "enter_ice_cave",
+  "enter_lair",
+  "enter_orcish_mines",
+  "enter_pandemonium",
+  "enter_shoals",
+  "enter_slime_pits",
+  "enter_spider_nest",
+  "enter_tartarus",
+  "enter_temple",
+  "enter_tomb",
+  "enter_vaults",
+  "enter_ziggurat",
+  "enter_zot",
+  "exit_arena",
+  "exit_bailey",
+  "exit_bazaar",
+  "exit_crypt",
+  "exit_depths",
+  "exit_desolation",
+  "exit_dungeon",
+  "exit_elven_halls",
+  "exit_hell",
+  "exit_ice_cave",
+  "exit_lair",
+  "exit_orcish_mines",
+  "exit_sewer",
+  "exit_shoals",
+  "exit_slime_pits",
+  "exit_snake_pit",
+  "exit_spider_nest",
+  "exit_swamp",
+  "exit_temple",
+  "exit_tomb",
+  "exit_vaults",
+  "exit_wizlab",
+  "exit_zot",
+  "orb dais",
+  "purified_mutation_catalyst",
+  "altar_ecumenical",
+  "altar_ignis",
+  "altar_pakellas",
+  "badly_sealed_door",
+  "binding_sigil",
+  "broken_clear_door",
+  "cache_of_meat",
+  "dragon_vein_air",
+  "dragon_vein_earth",
+  "dragon_vein_fire",
+  "dragon_vein_ice",
+  "enter_arena",
+  "enter_bailey",
+  "enter_crucible",
+  "enter_desolation",
+  "enter_dwarven_hall",
+  "enter_forest",
+  "enter_gauntlet",
+  "enter_gulch",
+  "enter_hall_of_blades",
+  "enter_labyrinth",
+  "enter_necropolis",
+  "enter_ossuary",
+  "enter_portal_vault",
+  "enter_sewer",
+  "enter_snake_pit",
+  "enter_swamp",
+  "enter_volcano",
+  "enter_wizlab",
+  "enter_xom_arena",
+  "exit_crucible",
+  "exit_dwarven_hall",
+  "exit_forest",
+  "exit_hall_of_blades",
+  "exit_labyrinth",
+  "exit_pandemonium",
+  "exit_portal_vault",
+  "exit_through_abyss",
+  "expired_portal",
+  "explore_horizon",
+  "fountain_eyes",
+  "frigid wall",
+  "ice_thorns",
+  "malign_gateway",
+  "mud",
+  "non-fountain_blood",
+  "non-fountain_blue",
+  "non-fountain_sparkling",
+  "open_clear_door",
+  "open_door",
+  "passage of golubria",
+  "runed_door",
+  "sealed_clear_door",
+  "sealed_door",
+  "sealed_stair_down",
+  "sealed_stair_up",
+  "spike_launcher",
+  "teleporter",
+  "toxic_bog",
+  "trap_devourer",
+  "trap_dispersal_inactive",
+  "trap_mechanical",
+  "trap_shadow",
+  "trap_shadow_dormant",
+  "travel_trail",
+  "undiscovered_trap",
+  "unknown_altar",
+  "unknown_portal",
+  "unseen"
+ ],
+ "artefacts": {
+  "singing sword": "obj_weapons/wpn_double_sword",
+  "wrath of trog": "obj_weapons/wpn_battleaxe",
+  "mace of variability": "obj_weapons/wpn_great_mace",
+  "partisan of prune": "obj_weapons/wpn_partisan",
+  "sword of power": "obj_weapons/wpn_great_sword",
+  "staff of olgreb": "obj_weapons/wpn_staff",
+  "crystal ball of wucad mu": "obj_armour/arm_orb",
+  "vampire's tooth": "obj_weapons/wpn_quick_blade",
+  "scythe of curses": "obj_weapons/wpn_halberd",
+  "sceptre of torment": "obj_weapons/wpn_eveningstar",
+  "sword of zonguldrok": "obj_weapons/wpn_double_sword",
+  "sword of cerebov": "obj_weapons/wpn_great_sword",
+  "orb of dispater": "obj_armour/arm_orb",
+  "sceptre of asmodeus": "obj_weapons/wpn_eveningstar",
+  "faerie dragon scales": "obj_armour/arm_acid_dragon_armour",
+  "demon blade \"bloodbane\"": "obj_weapons/wpn_demon_blade",
+  "scimitar of flaming death": "obj_weapons/wpn_scimitar",
+  "eveningstar \"brilliance\"": "obj_weapons/wpn_eveningstar",
+  "demon blade \"leech\"": "obj_weapons/wpn_demon_blade",
+  "dagger of chilly death": "obj_weapons/wpn_dagger",
+  "dagger \"morg\"": "obj_weapons/wpn_dagger",
+  "scythe \"finisher\"": "obj_weapons/wpn_halberd",
+  "greatsling \"punk\"": "obj_weapons/wpn_sling",
+  "longbow \"zephyr\"": "obj_weapons/wpn_longbow",
+  "giant club \"skullcrusher\"": "obj_weapons/wpn_giant_club",
+  "glaive of the guard": "obj_weapons/wpn_glaive",
+  "zealot's sword": "obj_weapons/wpn_eudemon_blade",
+  "arbalest \"damnation\"": "obj_weapons/wpn_arbalest",
+  "sword of the dread knight": "obj_weapons/wpn_great_sword",
+  "morningstar \"eos\"": "obj_weapons/wpn_morningstar",
+  "spear of the botono": "obj_weapons/wpn_spear",
+  "trident of the octopus king": "obj_weapons/wpn_trident",
+  "mithril axe \"arga\"": "obj_weapons/wpn_broad_axe",
+  "elemental staff": "obj_weapons/wpn_staff",
+  "heavy crossbow \"sniper\"": "obj_weapons/wpn_triple_crossbow",
+  "longbow \"piercer\"": "obj_weapons/wpn_longbow",
+  "blowgun of the assassin": "obj_weapons/wpn_blowgun",
+  "lance \"wyrmbane\"": "obj_weapons/wpn_spear",
+  "spriggan's knife": "obj_weapons/wpn_dagger",
+  "plutonium sword": "obj_weapons/wpn_triple_sword",
+  "great mace \"undeadhunter\"": "obj_weapons/wpn_great_mace",
+  "whip \"snakebite\"": "obj_weapons/wpn_whip",
+  "knife of accuracy": "obj_weapons/wpn_dagger",
+  "lehudib's crystal spear": "obj_weapons/wpn_spear",
+  "captain's cutlass": "obj_weapons/wpn_rapier",
+  "storm bow": "obj_weapons/wpn_longbow",
+  "tower shield of ignorance": "obj_armour/arm_tower_shield",
+  "robe of augmentation": "obj_armour/arm_robe",
+  "cloak of the thief": "obj_armour/arm_cloak",
+  "tower shield \"bullseye\"": "obj_armour/arm_tower_shield",
+  "crown of dyrovepreva": "obj_armour/arm_hat",
+  "hat of the bear spirit": "obj_armour/arm_hat",
+  "robe of misfortune": "obj_armour/arm_robe",
+  "cloak of flash": "obj_armour/arm_cloak",
+  "hood of the assassin": "obj_armour/arm_hat",
+  "lear's hauberk": "obj_armour/arm_chain_mail",
+  "skin of zhor": "obj_armour/arm_animal_skin",
+  "salamander hide armour": "obj_armour/arm_leather_armour",
+  "gauntlets of war": "obj_armour/arm_gloves",
+  "shield of resistance": "obj_armour/arm_kite_shield",
+  "robe of folly": "obj_armour/arm_robe",
+  "maxwell's patent armour": "obj_armour/arm_plate_armour",
+  "mask of the dragon": "obj_armour/arm_hat",
+  "robe of night": "obj_armour/arm_robe",
+  "scales of the dragon king": "obj_armour/arm_golden_dragon_armour",
+  "hat of the alchemist": "obj_armour/arm_hat",
+  "fencer's gloves": "obj_armour/arm_gloves",
+  "cloak of starlight": "obj_armour/arm_cloak",
+  "ratskin cloak": "obj_armour/arm_cloak",
+  "shield of the gong": "obj_armour/arm_kite_shield",
+  "amulet of the air": "obj_jewellery/amu_nothing",
+  "ring of shadows": "obj_jewellery/ring_stealth",
+  "amulet of cekugob": "obj_jewellery/amu_acrobat",
+  "amulet of tranquillity": "obj_jewellery/amu_nothing",
+  "necklace of bloodlust": "obj_jewellery/amu_nothing",
+  "ring of the hare": "obj_jewellery/ring_evasion",
+  "ring of the tortoise": "obj_jewellery/ring_protection",
+  "ring of the mage": "obj_jewellery/ring_wizardry",
+  "brooch of shielding": "obj_jewellery/amu_guardian_spirit",
+  "robe of clouds": "obj_armour/arm_robe",
+  "hat of pondering": "obj_armour/arm_hat",
+  "obsidian axe": "obj_weapons/wpn_broad_axe",
+  "lightning scales": "obj_armour/arm_barding",
+  "black knight's barding": "obj_armour/arm_barding",
+  "amulet of vitality": "obj_jewellery/amu_nothing",
+  "autumn katana": "obj_weapons/wpn_long_sword",
+  "shillelagh \"devastator\"": "obj_weapons/wpn_club",
+  "dragonskin cloak": "obj_armour/arm_cloak",
+  "ring of the octopus king": "obj_jewellery/ring_first_ring",
+  "axe of woe": "obj_weapons/wpn_executioners_axe",
+  "moon troll leather armour": "obj_armour/arm_troll_leather_armour",
+  "macabre finger necklace": "obj_jewellery/amu_nothing",
+  "boots of the spider": "obj_armour/arm_boots",
+  "dark maul": "obj_weapons/wpn_great_mace",
+  "hat of the high council": "obj_armour/arm_hat",
+  "arc blade": "obj_weapons/wpn_rapier",
+  "demon whip \"spellbinder\"": "obj_weapons/wpn_demon_whip",
+  "lajatang of order": "obj_weapons/wpn_lajatang",
+  "great mace \"firestarter\"": "obj_weapons/wpn_great_mace",
+  "orange crystal plate armour": "obj_armour/arm_crystal_plate_armour",
+  "majin-bo": "obj_weapons/wpn_staff",
+  "pair of quick blades \"gyre\" and \"gimble\"": "obj_weapons/wpn_quick_blade",
+  "maxwell's etheric cage": "obj_armour/arm_helmet",
+  "crown of eternal torment": "obj_armour/arm_hat",
+  "robe of vines": "obj_armour/arm_robe",
+  "kryia's mail coat": "obj_armour/arm_scale_mail",
+  "frozen axe \"frostbite\"": "obj_weapons/wpn_executioners_axe",
+  "armour of talos": "obj_armour/arm_plate_armour",
+  "warlock's mirror": "obj_armour/arm_buckler",
+  "amulet of invisibility": "obj_jewellery/amu_nothing",
+  "maxwell's thermic engine": "obj_weapons/wpn_double_sword",
+  "demon trident \"rift\"": "obj_weapons/wpn_demon_trident",
+  "sphere of battle": "obj_armour/arm_orb",
+  "cigotuvi's embrace": "obj_armour/arm_leather_armour",
+  "seven-league boots": "obj_armour/arm_boots",
+  "mad mage's maulers": "obj_armour/arm_gloves",
+  "dreamshard necklace": "obj_jewellery/amu_acrobat",
+  "delatra's gloves": "obj_armour/arm_gloves",
+  "woodcutter's axe": "obj_weapons/wpn_battleaxe",
+  "throatcutter": "obj_weapons/wpn_long_sword",
+  "staff of the meek": "obj_weapons/wpn_quarterstaff",
+  "trishula \"condemnation\"": "obj_weapons/wpn_trishula",
+  "amulet of elemental vulnerability": "obj_jewellery/amu_nothing",
+  "mountain boots": "obj_armour/arm_boots",
+  "lochaber axe": "obj_weapons/wpn_bardiche",
+  "hermit's pendant": "obj_jewellery/amu_faith",
+  "slick slippers": "obj_armour/arm_boots",
+  "force lance": "obj_weapons/wpn_spear",
+  "consecrated labrys": "obj_weapons/wpn_broad_axe",
+  "toga \"victory\"": "obj_armour/arm_robe",
+  "storm queen's shield": "obj_armour/arm_kite_shield",
+  "dreamdust necklace": "obj_jewellery/amu_acrobat",
+  "hand cannon \"mule\"": "obj_weapons/wpn_hand_cannon",
+  "gloves of the gadgeteer": "obj_armour/arm_gloves",
+  "charlatan's orb": "obj_armour/arm_orb",
+  "justicar's regalia": "obj_armour/arm_scale_mail",
+  "skull of zonguldrok": "obj_armour/arm_orb",
+  "fungal fisticloak": "obj_armour/arm_cloak",
+  "crown of vainglory": "obj_armour/arm_hat",
+  "scarf of invisibility": "obj_armour/arm_scarf",
+  "swamp witch's dragon scales": "obj_armour/arm_swamp_dragon_armour",
+  "athame \"fimbulwinter\"": "obj_weapons/wpn_athame",
+  "fire dragon occultist's scales": "obj_armour/arm_fire_dragon_armour",
+  "ice dragon arcanist's scales": "obj_armour/arm_ice_dragon_armour",
+  "giant spiked club \"carina at dusk\"": "obj_weapons/wpn_giant_spiked_club",
+  "coolibah bardiche": "obj_weapons/wpn_bardiche",
+  "staff of five virtues": "obj_weapons/wpn_lajatang",
+  "stagehand's sword": "obj_weapons/wpn_short_sword",
+  "hana's scimitar": "obj_weapons/wpn_scimitar",
+  "arcane splint mail": "obj_armour/arm_chain_mail",
+  "bone dragon armour": "obj_armour/arm_pearl_dragon_armour",
+  "forgewarden's cuirass": "obj_armour/arm_plate_armour",
+  "ghost crab claws": "obj_armour/arm_gloves",
+  "boreal bulwark": "obj_armour/arm_tower_shield"
+ },
+ "clouds": [
+  "?",
+  "flame",
+  "noxious fumes",
+  "freezing vapour",
+  "poison gas",
+  "black smoke",
+  "grey smoke",
+  "blue smoke",
+  "purple smoke",
+  "translocational energy",
+  "spreading flames",
+  "steam",
+  "gloom",
+  "ink",
+  "calcifying dust",
+  "blessed fire",
+  "foul pestilence",
+  "thin mist",
+  "seething chaos",
+  "rain",
+  "mutagenic fog",
+  "magical condensation",
+  "whirling frost",
+  "sparse dust",
+  "spectral mist",
+  "acidic fog",
+  "thunder",
+  "excruciating misery",
+  "white fluffiness",
+  "magical condensation",
+  "salt",
+  "golden dust",
+  "smouldering embers",
+  "wisps of flame",
+  "alcoholic mist",
+  "blastmotes",
+  "sparks",
+  "faint pestilence",
+  "magnetised fragments",
+  "bats",
+  "rust",
+  "glimmer",
+  "faint frost",
+  "blinding haze"
+ ],
+ "source": "DCSS 0.35.0 (GPL-2.0) dat/mons, monster-type.h, mon-util.cc, art-data.txt, cloud.cc, dat/descript. See stone_soup-console-0.35/LICENSE"
+}
