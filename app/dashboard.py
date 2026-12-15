@@ -32,7 +32,7 @@ EMPTY={'I':'尚未学会法术。可在法术库查看能学习的法术。',
        'i':'背包里没有物品。','e':'没有可用的装备。','}':'尚未取得符文。','\x18':'视野内没有可列出的目标。'}
 RES={'rFire':'火焰','rCold':'寒冷','rNeg':'负能量','rPois':'毒素','rElec':'电击','rCorr':'腐蚀',
      'SInv':'侦测隐形','Will':'意志','Stlth':'潜行','HPRegen':'生命恢复','MPRegen':'魔力恢复'}
-SLOTS={'no helmet':'头部','no cloak':'披风','no gloves':'手部','no boots':'足部','no amulet':'项链',
+SLOTS={'no offhand':'副手','no helmet':'头部','no cloak':'披风','no gloves':'手部','no boots':'足部','no amulet':'项链',
        'no ring':'戒指','no shield':'副手','no armour':'护甲','no body armour':'护甲','no weapon':'主手'}
 CAPTIONS={
  'You have a pair of horns on your head.':'头上长着一对角。',
@@ -92,12 +92,13 @@ class Dashboard:
         self.category=0
         self.native_category=None
         self.inv_offset=None
+        self.history_offset=0
         self.map_lines={}
         self.first=''
         self.hits.clear()
     @property
     def command(self):
-        return GROUPS[self.group][1][self.tab][1] if self.group else None
+        return GROUPS[self.group][1][self.tab][1] if self.group in GROUPS else None
     def point(self,x,y):
         before=self.hit()
         self.pointer=(x,y)
@@ -138,17 +139,20 @@ class Dashboard:
     def dock(self,x,y,width):
         self.hits.clear()
         buttons=[(k,v[0]) for k,v in GROUPS.items()]+[('Z','施法'),(',','拾取'),('F1','帮助')]
-        if width<65:buttons=buttons[:5]
+
         out=[]
         pitch=min(width//len(buttons),19)
         for i,(key,name) in enumerate(buttons):
             if self.english:
                 name=english.text(name)
-                if len(name)+4>=pitch:name={'Character':'Hero','Inventory':'Bag','Pick up':'Get'}.get(name,name)
-                if len(name)+4>=pitch:
-                    out.append(self.button(x+i*pitch,y,pitch-1,key,name))
-                    continue
-            out.append(self.button(x+i*pitch,y,pitch-1,key,name+' ('+key+')'))
+                if name=='Magic' and pitch<7:name='Mag'
+                if wcswidth(name)+len(key)+3>=pitch:
+                    name={'Character':'Hero','Inventory':'Bag','Pick up':'Get'}.get(name,name)
+            labels=(f'{name} ({key})',f'{name} {key}',f'{name}{key}',name,key)
+            size=width-i*pitch if i==len(buttons)-1 else pitch-1
+            size=min(19,size)
+            label=next(t for t in labels if wcswidth(t)<=size)
+            out.append(self.button(x+i*pitch,y,size,key,label))
         return ''.join(out)+'\033[0m'
     def open(self,group,tab):
         self.reset()
@@ -174,6 +178,16 @@ class Dashboard:
             # Never send tab actions through a detail screen or a prompt.
             first=display[0].strip()
             self.root=first==self.first or (self.group=='B' and menu_zh.is_list(first)) or (self.command=="X" and "Press ? for help" in first) or (self.command=='i' and inventory_index(first) is not None)
+        if not self.empty:
+            head=display[0].strip()
+            if self.command=='e' and head.startswith(('Equip or unequip which','Unequip which','Wield or unwield which','Wear or take off which','Put on or remove which')):
+                self.root=True
+            if self.command=='\x18' and head.startswith('Visible ') and 'select to ' in head:
+                self.root=True
+            if self.command=='\\' and head.startswith(('Recognised items.', 'Items not yet recognised:')):
+                self.root=True
+        if self.command=='}' and display[0].strip().startswith(('Gems (','Runes of Zot')):
+            self.root=True
         if self.command=='^' and any('Overview|Powers|Wrath' in row for row in display):
             self.root=True
         if self.command=='m':
@@ -225,6 +239,12 @@ class Dashboard:
             if k in DIRECT:return True,self.open(*DIRECT[k])
             return False,k
         target=None
+        if self.group=='L' and self.tab==0:
+            shift={'\x1b[5~':1,'\x1b[6~':-1,'\x1b[A':1,'\x1b[B':-1}.get(k)
+            if shift:
+                self.history_offset=max(0,self.history_offset+shift)
+                return True,''
+            if k not in ('\x1b','\t','1','2') and not k.startswith(('nav:','tab:')) and k not in GROUPS:return True,''
         if self.root:
             tabs=GROUPS[self.group][1]
             if self.command=='%' and k=='manage-gear':
@@ -330,7 +350,19 @@ class Dashboard:
             screen=g.screen
             lines=screen.display
             head=lines[0].strip()
-            if self.root and self.command=='i' and (self.empty or self.native_category is not None):
+            if self.command=='\x10':
+                # Never render the interpreter's scrollback, including in compact mode and English.
+                history=[line for msg in g.history for line in item_zh.wrap(msg[int(self.english)],w-4)]
+                if not history:history=['No messages yet.' if self.english else '暂时没有新消息。']
+                count=h-7
+                pages=(len(history)+count-1)//count
+                self.history_offset=min(self.history_offset,pages-1)
+                end=len(history)-count*self.history_offset
+                for j,line in enumerate(history[max(0,end-count):end]):put(2,4+j,line)
+                button(2,h-2,24,'\x1b[5~','Older (PgUp)' if self.english else '更早消息 (PgUp)')
+                button(28,h-2,24,'\x1b[6~','Newer (PgDn)' if self.english else '更新消息 (PgDn)')
+                put(55,h-2,f'{pages-self.history_offset} / {pages}',MUTED)
+            elif self.root and self.command=='i' and (self.empty or self.native_category is not None):
                 self.inventory(screen,lines,w,h,put,button)
             elif self.empty:
                 put(5,9,GROUPS[self.group][1][self.tab][0],GOLD)
@@ -365,66 +397,76 @@ class Dashboard:
                     button(w-18,2,17,'!','切换数据 (!)')
                 if self.root and self.command=='a':
                     button(w-18,2,17,'?','使用/描述 (?)')
+                if self.root and self.command=='\x18' and '[!]' in head:
+                    button(w-18,2,17,'!','Examine / Go (!)' if self.english else ('查看详情 (!)' if 'to target' in head else '瞄准或前往 (!)'))
                 if self.root and self.command=='e':
+                    if '[!]' in ''.join(lines[-3:]):
+                        button(w-36,2,17,'!','Mode (!)' if self.english else '切换类别 (!)')
                     button(w-18,2,17,'\t','穿脱 (Tab)')
-                if self.command=='\x10' and self.root:
-                    lines=[r for r in lines if not r.strip(' _').startswith(('ZVIEW','ZOBJ','ZVIT','> vz3(','> function vz3(','MAP0','DEF.'))]
-                    lines=english.paragraphs([r.strip(' _') for r in lines]) if self.english else event_zh.joined(lines)
-                    for j,r in enumerate(lines[-available:]):put(2,4+j,r if self.english else zh.message(r.strip(' _'),g.hero),PALE)
-                else:
-                    indexes=list(range(len(lines)))
-                    if len(indexes)>available:
-                        blanks=[j for j in indexes if not (details or {}).get(j,lines[j]).strip()]
-                        for j in reversed(blanks):
-                            if len(indexes)<=available:break
-                            indexes.remove(j)
-                    if len(indexes)>available:
-                        # Keep all 32 original rows at the minimum terminal height.
-                        return self.compact(g,screen,cols,rows)
-                    for j,index in enumerate(indexes):
-                        row=lines[index].rstrip()
-                        if not row and not (details or {}).get(index):continue
-                        cy=y+4+j;cx=x+(w-90)//2
-                        if self.command=='X' and self.root and index:
-                            self.map_row(cx,cy,index,row)
-                            out.append(f'\033[{cy+1};{cx+1}H'+zh.row(screen.buffer[index],False))
-                            continue
-                        if details and index in details:
-                            text=zh.clip(details[index],90)
-                            if self.group=='B' and self.root and re.match(r'^\s*[A-Za-z] [*+\-] ',row):
-                                self.hits.append((cx,cy,90,'item:'+row.strip()[0]))
-                                hot=cx<=self.pointer[0]<cx+90 and self.pointer[1]==cy
-                                out.append(at(cx,cy,text,PALE if hot else AQUA,HOT if hot else RAIL,90))
-                                continue
-                            out.append(at(cx,cy,text,GOLD if index==0 else PALE))
-                            for m in re.finditer(r'\[(.)\] [^[]+',text) if self.group=='i' or text.startswith('[m]') else ():
-                                self.hits.append((cx+wcswidth(text[:m.start()]),cy,wcswidth(m[0].rstrip()),m[1]))
-                            continue
-                        if self.root and self.command in ('i','e') and re.match(r'^\s*[a-zA-Z] [+\-*] ',row):
-                            item=row.strip()
-                            label=f'  ({item[0]})   '+tr_text(item[4:])
+                indexes=list(range(len(lines)))
+                if len(indexes)>available:
+                    blanks=[j for j in indexes if not (details or {}).get(j,lines[j]).strip()]
+                    for j in reversed(blanks):
+                        if len(indexes)<=available:break
+                        indexes.remove(j)
+                if len(indexes)>available:
+                    # Keep all 32 original rows at the minimum terminal height.
+                    return self.compact(g,screen,cols,rows)
+                for j,index in enumerate(indexes):
+                    row=lines[index].rstrip()
+                    if not row and not (details or {}).get(index):continue
+                    cy=y+4+j;cx=x+(w-90)//2
+                    if self.command=='}' and '[!/^]' in row:
+                        button((w-90)//2,4+j,90,'!',(details or {}).get(index,row.strip()))
+                        continue
+                    if self.command=='X' and self.root and index:
+                        self.map_row(cx,cy,index,row)
+                        out.append(f'\033[{cy+1};{cx+1}H'+zh.row(screen.buffer[index],False))
+                        continue
+                    choice=re.match(r'^\s*([a-zA-Z-]) [+\-*] ',row)
+                    if choice and self.root and self.command in ('\x18','\\','e'):
+                        text=(details or {}).get(index,tr_text(row.strip()))
+                        button((w-90)//2,4+j,90,'item:'+choice[1],text,screen.buffer[index][1].bg=='brightblack')
+                        continue
+                    if self.command=='\x18' and not self.root and 'Description|' in row:
+                        button((w-90)//2,4+j,90,'!',(details or {}).get(index,row.strip()))
+                        continue
+                    if details and index in details:
+                        text=zh.clip(details[index],90)
+                        if self.group=='B' and self.root and re.match(r'^\s*[A-Za-z] [*+\-] ',row):
+                            self.hits.append((cx,cy,90,'item:'+row.strip()[0]))
                             hot=cx<=self.pointer[0]<cx+90 and self.pointer[1]==cy
-                            self.hits.append((cx,cy,90,'item:'+item[0]))
-                            out.append(at(cx,cy,label,PALE if hot else AQUA,HOT if hot else RAIL,90))
+                            out.append(at(cx,cy,text,PALE if hot else AQUA,HOT if hot else RAIL,90))
                             continue
-                        if row.strip() in CAPTIONS:
-                            out.append(at(cx,cy,tr_text(row),AQUA))
-                            continue
-                        if self.command=='A' and self.root and row[5:].strip() in CAPTIONS:
-                            out.append(at(cx,cy,row[:5]+tr_text(row[5:])))
-                        else:
-                            out.append(f'\033[{cy+1};{cx+1}H'+zh.row(screen.buffer[index],not self.english,hero=g.hero))
-                        if self.english and not self.root and self.group=='i' and ('(=)adjust' in row or '(i)nscribe' in row):
-                            for m in re.finditer(r'\(([a-zA-Z=])\)\w+',row):self.hits.append((cx+m.start(),cy,len(m[0]),m[1]))
-                        if not self.root or self.command in ('X','\x0f','^'):continue
-                        for m in re.finditer(r'(?<!\S)([A-Za-z-]) [+\-*] ',row):
-                            start=cx+m.start()
-                            length=min(37 if self.command=='m' else 89, cx+90-start)
-                            self.hits.append((start,cy,length,"item:"+m[1]))
-                            if self.hit()=="item:"+m[1]:out.append(at(start,cy,m[1],INK,GOLD))
-                    cur=screen.cursor
-                    if not cur.hidden and cur.y in indexes:
-                        out.append(f'\033[{y+5+indexes.index(cur.y)};{x+(w-90)//2+cur.x+1}H\033[?25h')
+                        out.append(at(cx,cy,text,GOLD if index==0 else PALE))
+                        for m in re.finditer(r'\[(.)\] [^[]+',text) if self.group=='i' or text.startswith('[m]') else ():
+                            self.hits.append((cx+wcswidth(text[:m.start()]),cy,wcswidth(m[0].rstrip()),m[1]))
+                        continue
+                    if self.root and self.command in ('i','e') and re.match(r'^\s*[a-zA-Z] [+\-*] ',row):
+                        item=row.strip()
+                        label=f'  ({item[0]})   '+tr_text(item[4:])
+                        hot=cx<=self.pointer[0]<cx+90 and self.pointer[1]==cy
+                        self.hits.append((cx,cy,90,'item:'+item[0]))
+                        out.append(at(cx,cy,label,PALE if hot else AQUA,HOT if hot else RAIL,90))
+                        continue
+                    if row.strip() in CAPTIONS:
+                        out.append(at(cx,cy,tr_text(row),AQUA))
+                        continue
+                    if self.command=='A' and self.root and row[5:].strip() in CAPTIONS:
+                        out.append(at(cx,cy,row[:5]+tr_text(row[5:])))
+                    else:
+                        out.append(f'\033[{cy+1};{cx+1}H'+zh.row(screen.buffer[index],not self.english,hero=g.hero))
+                    if self.english and not self.root and self.group=='i' and ('(=)adjust' in row or '(i)nscribe' in row):
+                        for m in re.finditer(r'\(([a-zA-Z=])\)\w+',row):self.hits.append((cx+m.start(),cy,len(m[0]),m[1]))
+                    if not self.root or self.command in ('X','\x0f','^'):continue
+                    for m in re.finditer(r'(?<!\S)([A-Za-z-]) [+\-*] ',row):
+                        start=cx+m.start()
+                        length=min(37 if self.command=='m' else 89, cx+90-start)
+                        self.hits.append((start,cy,length,"item:"+m[1]))
+                        if self.hit()=="item:"+m[1]:out.append(at(start,cy,m[1],INK,GOLD))
+                cur=screen.cursor
+                if not cur.hidden and cur.y in indexes:
+                    out.append(f'\033[{y+5+indexes.index(cur.y)};{x+(w-90)//2+cur.x+1}H\033[?25h')
         return ''.join(out)+'\033[0m'
 
     def inventory(self,screen,lines,w,h,put,button):
@@ -463,6 +505,41 @@ class Dashboard:
         out=['\033[0m\033[?25l\033[2J']
         details=None if self.english else item_zh.detail_rows(screen.display,zh.translate) or {}
         lines=screen.display
+        if self.group==',' or self.root and self.command in ('\x18','\\','e','M','I','a'):
+            # Keep the engine's letters and row identity, even when headings change.
+            x=(cols-90)//2
+            def btn(a,b,n,k,cn,en):
+                out.append(self.button(x+a,b,n,k,en if self.english else cn))
+            if self.group!=',':
+                for i,(k,(name,_)) in enumerate(GROUPS.items()):
+                    btn(12*i,0,11,'nav:'+k,name,english.text(name))
+            else:btn(0,0,26,'\r','确认拾取 (Enter)','Pick up (Enter)')
+            btn(75,0,15,'\x1b','返回 (Esc)','Back (Esc)')
+            if self.command=='\x18':
+                btn(60,0,15,'!','查看 (!)' if 'to target' in lines[0] else '前往 (!)','Toggle (!)')
+            if self.command=='\\':btn(60,0,15,'-','切换已知 (-)','Known (-)')
+            if self.command in ('e','M','I','a'):
+                key={'e':'\t','M':'\t','I':'!','a':'?'}[self.command]
+                btn(60,0,15,key,'切换模式','Mode')
+            # The last two native rows may contain page instructions, never discard items.
+            items=[i for i in range(1,32) if lines[i].strip() and not lines[i].strip().startswith(('[Up|','[PgDn|','Letters toggle','[Esc]'))]
+            if len(items)>rows-2:
+                items=[i for i in items if 'select all with' not in lines[i]]
+            for j,index in enumerate(items,1):
+                raw=lines[index].strip()
+                text=(details or {}).get(index,raw if self.english else tr(raw))
+                match=re.match(r'^([a-zA-Z-]) [+*#-] ',raw)
+                if match:
+                    out.append(self.button(x,j,90,'item:'+match[1],text,screen.buffer[index][1].bg=='brightblack'))
+                else:out.append(at(x,j,text,MUTED,PAPER,90))
+            if len(items)<rows-1:
+                last=rows-1
+                if self.group!=',':
+                    for i,(name,_) in enumerate(GROUPS[self.group][1]):
+                        btn(i*17,last,16,'tab:'+str(i),name,english.text(name))
+                btn(55,last,17,'\x1b[5~','上页 (PgUp)','Prev (PgUp)')
+                btn(73,last,17,'\x1b[6~','下页 (PgDn)','Next (PgDn)')
+            return ''.join(out)+'\033[0m'
         for j in range(32):
             if j==0 and self.root and self.group=='X' and self.command=='X' and not self.empty:
                 # In the 32-row layout preserve map cells and the cursor coordinates.

@@ -238,6 +238,10 @@ def special(body,prompt,en=False):
         return '确认操作',body,[YES]
 
 def controls(body,more,en=False):
+    if any('Select layers to display:' in s for s in body):
+        keys='mpicwha'
+        labels=('Monsters','Player','Items','Clouds','Weapons','HP','All') if en else ('怪物','玩家','物品','云雾','武器','生命','全部')
+        return ('Layers' if en else '显示图层'),body,rows_of([(k,k+' '+v) for k,v in zip(keys,labels)],4)+[[CANCEL]]
     if more:return '事件',body,[[(' ','继续 (空格)')]]
     prompt=body[-1] if body else ''
     if pause_kind([prompt]) in ('exit','continue'):

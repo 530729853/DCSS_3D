@@ -3,7 +3,7 @@
 **取之于开源，亦馈之于开源。**<br>
 *Born of open source, given back in kind.*
 
-[下载正式版 · Download v1.0](https://github.com/530729853/DCSS_3D/releases/tag/v1.0) · [中文说明](说明.txt) · [English manual](README.txt)
+[下载完整包 · Download v1.1](https://github.com/530729853/DCSS_3D/releases/download/v1.1/DCSS_3D_v1.1.zip) · [更新日志 · Release notes](RELEASE_NOTES.md) · [中文说明](说明.txt) · [English manual](README.txt)
 
 ## 关于本项目 · About this project
 
@@ -13,9 +13,9 @@ An unofficial work by GDS, based on the console edition of Dungeon Crawl Stone S
 
 ## 适配新版 DCSS · Porting to future DCSS releases
 
-DCSS 3D 使用原版引擎运行游戏。DCSS 发布新版本后，开发者可以沿用现有的第一人称渲染、动画和音频系统，按新版的变化调整 Lua 接口、游戏数据和终端交互。v1.0 基于 DCSS 0.35.0。每次升级都需要重新测试，旧存档能否迁移取决于目标版本的支持情况。请先备份存档，只用副本测试。
+DCSS 3D 使用原版引擎运行游戏。DCSS 发布新版本后，开发者可以沿用现有的第一人称渲染、动画和音频系统，按新版的变化调整 Lua 接口、游戏数据和终端交互。v1.1 基于 DCSS 0.35.0。每次升级都需要重新测试，旧存档能否迁移取决于目标版本的支持情况。请先备份存档，只用副本测试。
 
-DCSS 3D runs on the original DCSS engine. Developers can port the first-person view, animations and audio to future releases by adapting the Lua integration, game data and terminal controls. Version 1.0 uses DCSS 0.35.0. Each port needs testing. Save compatibility depends on the target DCSS version, so back up your saves and test with copies.
+DCSS 3D runs on the original DCSS engine. Developers can port the first-person view, animations and audio to future releases by adapting the Lua integration, game data and terminal controls. Version 1.1 uses DCSS 0.35.0. Each port needs testing. Save compatibility depends on the target DCSS version, so back up your saves and test with copies.
 
 [引擎升级交接文档 · Engine upgrade guide (in Chinese)](ENGINE_UPGRADE.md)
 

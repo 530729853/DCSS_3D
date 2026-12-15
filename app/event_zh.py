@@ -1,6 +1,6 @@
 """DCSS selection controls, recruitment dialogue and combat messages."""
 import re
-import scroll_zh,action_zh
+import scroll_zh,action_zh,monster_events
 
 TEXT = {
     'Ouch! That really hurt!':'这一下伤得很重！',
@@ -171,6 +171,12 @@ TEXT = {
 }
 
 SPEECH = {
+    'Kneel, worm!':'跪下，虫子！','My army is invincible!':'我的大军所向无敌！',
+    'Feeling lonely?':'觉得孤单吗？','Duck!':'低头！',
+    'Bow before me, strongest of all the hobgoblins!':'向我俯首吧，我是最强的大哥布林！',
+    'My goblins will feast on your bones.':'我的哥布林会啃光你的骨头。',
+    "We wiped out the hill dwarves - you're next!":'我们灭了丘陵矮人，下一个就是你！',
+    "And that's why I'm the boss.":'这就是我能当老大的原因。',
     'Beogh offers mercy even to people such as you. Join us and be reborn!':'贝奥格连你也愿宽恕。加入我们，获得新生吧！',
     "The Pantheon deserves no one's loyalty. Let us show you the true path!":'众神不值得任何人效忠。让我们为你指明正道！',
     "Surrender to Beogh and we'll let you live!":'臣服于贝奥格，我们就饶你一命！',
@@ -291,7 +297,7 @@ def groups(lines):
         line=raw.strip(' _')
         if group:
             prev=' '.join(group)
-            continued=(scroll_zh.continues(prev,line) or action_zh.continues(prev,line)
+            continued=(monster_events.continues(prev,line) or scroll_zh.continues(prev,line) or action_zh.continues(prev,line)
                        or prev.count('"')%2 or prev.count('“')>prev.count('”')
                        or (not prev.endswith(('.','!','?',')')) and
                            re.match(r'^(?:Memorise |Forget |You add the spells? |The spell is |This spell is |Really |Are you sure |Do you (?:really )?want |You begin to imbue |You can memorise |If you enter this portal|You will be unable|The portal is |This portal |This trove |Could not pick up |You might |This transformation |You cannot see any |Warning: this is an encompass|You can.t see any |Leaving this form |Would you like |Spend multiple turns |Pick up how many )',prev))
@@ -331,6 +337,7 @@ def events(s):
     s=re.sub(r'This trove needs (.+?) to function\. Give it the items?\?',r'开启宝藏密室需要交出\1。要交出吗？',s)
     s=re.sub(r'This trove requires the presence of (.+?) to function\. Show it the items?\?',r'开启宝藏密室需要出示\1。要出示吗？',s)
     s=re.sub(r'Pick up how many of (.+?) \(; or enter for all\)\?',r'要拾取多少\1？直接回车拾取全部。',s)
+    s=re.sub(r'Spend multiple turns changing equipment while (?:an? |the )?(.+?) (?:is|are) nearby\?',r'附近有\1，更换装备需要多个回合。仍要继续吗？',s)
     s=re.sub(r'Spend multiple turns changing equipment while (.+?)\?',r'当前处于\1状态，仍要花多个回合更换装备吗？',s)
     s=re.sub(r'Shopping list: remove (.+?)\? \(Y/n\)',r'从购物清单移除\1吗？',s)
     s=re.sub(r'Shopping list: replace (\d+)gp (.+?) with cheaper one\? \(Y/n\)',r'将清单中价值\1金币的\2换成更便宜的吗？',s)

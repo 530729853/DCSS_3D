@@ -1,4 +1,7 @@
 """DCSS is the only turn engine. Synchronize on its ready() callback."""
+import feedback
+import math
+from collections import deque
 import json,sys,os,time,threading,re,shutil,hashlib
 from pathlib import Path
 import encounter as c
@@ -22,6 +25,8 @@ MAGIC_GUIDE='B 管理法术   大写 Z 施法   方向键瞄准   空格确认'
 TRAVEL_MS=125
 CONFIG=c.CONFIG+f"travel_delay = {TRAVEL_MS}\nexplore_delay = {TRAVEL_MS}\n"+"""
 default_autopickup = true
+dump_order -= messages
+dump_order += playerhistory
 travel_key_stop = true
 show_travel_trail = true
 feature += travel trail {96}
@@ -29,17 +34,60 @@ prompt_menu = true
 restart_after_game = false
 {
 """+ent.LUA+"""
+function playerhistory()
+ local ok,history=pcall(crawl.messages,300)
+ if not ok or type(history)~="string" then return "" end
+ local entries={}
+ local internal=false
+ for line in history:gmatch("[^\\n]+") do
+  local s=line:gsub("<[^>]+>","")
+  -- Wizard map reads start at the interpreter and end at the next ready marker.
+  if s:find("Enter Wizard Command") or s:find("exit interpreter") then internal=true end
+  if s:find("ZVIEW%d+") then internal=false end
+  if not internal and not (s:find("^%s*[%w+/=|]+%s*$")
+   or s:find("|END") or s:find("abc=") or s:find("code%[") or s:find("dgn%.")
+   or s:find(":=?@",1,true)
+   or s:find("ZOBJ") or s:find("ZVIEW") or s:find("ZVIT") or s:find("ZFAIL")
+   or s:find("^%s*>") or s:find("^MAP%d") or s:find("^DEF.|") or s:find("interpreter")
+   or s:find("crawl%.") or s:find("^function ") or s:find("^local ") or s:find("^a,b=")
+   or s:find("^or 0%)") or s:find("^%s*$")) then
+   table.insert(entries,s)
+   if #entries>20 then table.remove(entries,1) end
+  end
+ end
+ if #entries==0 then return "" end
+ return "Message History\\n\\n"..table.concat(entries,"\\n")
+end
 counter=0
+local attack_offset=""
+function dcss3d_attack(dx,dy)
+ attack_offset="|A"..dx..","..dy
+end
 function ready()
  counter=counter+1
  local ok,num=pcall(collect_scene)
- crawl.mpr("ZVIEW"..counter.."|"..you.where().."|"..view.feature_at(0,0).."|END|"..you.name().."|"..(ok and num or "ERR"))
+ crawl.mpr("ZVIEW"..counter.."|"..you.where().."|"..view.feature_at(0,0).."|END|"..you.name().."|"..(ok and num or "ERR")..attack_offset)
+ attack_offset=""
 end
 }
 """
 
+def read_meters(rows, hp='—', mp='—'):
+    """Use the visible turn, retaining the last value during partial console draws."""
+    health=re.search(r'\bHealth:\s*(-?\d+)\s*/\s*(\d+)(?!\d)',rows[2])
+    magic=re.search(r'\bMagic:\s*(\d+)\s*/\s*(\d+)(?!\d)',rows[3])
+    if health:hp='/'.join(health.groups())
+    if magic:mp='/'.join(magic.groups())
+    return hp,mp
+
+def map_hud(rows):
+    # A transformed player occupies the same cell but may be b, D, #, etc.
+    return ('Health:' in rows[2] and 'Time:' in rows[8]
+            and len(rows[10])>16 and not rows[10][16].isspace())
+
 def marker(rows):
-    if 'Health:' not in rows[2] or '@' not in rows[10][:33]:return None
+    # ready() is authoritative even if the centre glyph has not been drawn.
+    if 'Health:' not in rows[2]:return None
     last=next((v for v in reversed(rows[21:]) if v.strip()),'')
     return MARK.search(last)
 
@@ -100,11 +148,13 @@ class Game(c.Engine):
         self.gear=held.Gear()
         self.spell_fx=spell_fx.SpellFX()
         self.direction=6
+        self.auto_origin=None
         self.camera_file=self.work/'camera.json'
         self.saved_view={}
         self.stamp=0
         self.state=None
         self.travel_clock=''
+        self.visible_meters=None
         self.log=''
         self.hero=''
         self.mobs={}
@@ -112,6 +162,7 @@ class Game(c.Engine):
         self.asleep=set()
         self.loot={}
         self.doors={}
+        self.history=deque(maxlen=500)
         self.lastlog=[]
         self.reload=False
         self.notice=''
@@ -190,11 +241,18 @@ class Game(c.Engine):
     def travel_frame(self,rows):
         # During travel Crawl redraws the centred viewport without ready().
         # Never open X here: a single input would interrupt the native route.
-        if not self.state or 'Health:' not in rows[2] or rows[10][16]!='@':return False
+        if not self.state or not map_hud(rows):return False
+        # The trail survives the end of travel. A pending choice owns the keyboard.
+        tail=' '.join(rows[21:]).rsplit('ZVIEW',1)[-1].strip()
+        if re.search(r'Increase \([Ss]\)trength|Uppercase letters only|\([yYnN]/[yYnN]\)|\? *$|--more--',tail):
+            self.travel_clock=''
+            return False
         if rows[7].partition('Place:')[2]!=self.viewport[7].partition('Place:')[2]:return False
         clock=re.search(r'Time:\s*([\d.]+)',rows[8])
         if not clock or clock[1]==self.clock:return False
-        if clock[1]==self.travel_clock:return True
+        if clock[1]==self.travel_clock:
+            self.visible_meters=read_meters(rows,*(self.visible_meters or (self.hptext,self.mptext)))
+            return True
         # The previous square is marked by Crawl's travel trail (ASCII 96).
         # At bends or retraced paths, align earlier marks and static terrain
         # with the previous viewport. Opening a door can take a stationary turn.
@@ -207,7 +265,7 @@ class Game(c.Engine):
             for j in range(1,20):
                 for i in range(1,32):
                     a,b=self.viewport[j+dy][i+dx],rows[j][i]
-                    if a=='@' or b=='@':continue
+                    if (i,j)==(16,10) or (i+dx,j+dy)==(16,10):continue
                     if a=='`' or b=='`':score+=4 if a==b else -4
                     elif a in '#.7+<>' and b in '#.7+<>':score+=1 if a==b else -1
             candidates.append((score,trail,dx,dy))
@@ -215,6 +273,8 @@ class Game(c.Engine):
         _,_,dx,dy=max(candidates)
         self.viewport=rows
         self.travel_clock=clock[1]
+        # Keep the last committed turn for damage, sound and hit effects.
+        self.visible_meters=read_meters(rows,*(self.visible_meters or (self.hptext,self.mptext)))
         if dx or dy:
             self.x+=dx
             self.y+=dy
@@ -229,6 +289,9 @@ class Game(c.Engine):
     def synchronize(self,rows):
         incoming=marker(rows)
         if not incoming:return False
+        origin,self.auto_origin=self.auto_origin,None
+        aim=re.search(r'\|A(-?\d+),(-?\d+)',incoming.string) if origin else None
+        prior_pose=self.state
         self.hero=incoming[4]
         previous=self.world
         old_hp=getattr(self,'hptext','')
@@ -254,6 +317,7 @@ class Game(c.Engine):
             if msg:messages.insert(0,msg)
         if any(s.startswith(('Casting: ','Aiming: ')) for s in messages):
             messages=[s for s in messages if not s.startswith(('Casting: ','Aiming: ','Aim: ','Press: ? - help,','Confirm with . or Enter, or press ?','Cast which spell?'))]
+        messages=feedback.clean(messages)
         if messages:
             if self.coach and previous is not None:
                 compact=''.join(''.join(messages).split())
@@ -275,6 +339,16 @@ class Game(c.Engine):
             if any('shatters into small pieces.' in s or 'damaged grate falls apart.' in s for s in messages):
                 messages=[s for s in messages if not s.startswith(('Aiming: Dig','Press: ? - help, Shift-Dir'))]
             self.log=zh.message(' '.join(messages).replace('Trog says: Kill them all!','特罗格说：“杀光他们！”'),self.hero)
+            turn=(branch,re.search(r'Time:\s*([\d.]+)',rows[8]))
+            turn=(turn[0],turn[1][1] if turn[1] else None)
+            entry=self.log,self.log_en
+            if self.history and turn[1] and getattr(self,'last_entry',None)==(turn,entry):
+                self.repeats+=1
+                self.history[-1]=tuple(f'{v} ×{self.repeats}' for v in entry)
+            else:
+                self.last_entry=turn,entry
+                self.repeats=1
+                self.history.append(entry)
         if previous is None or previous.branch!=branch or self.reload:
             rows,(x,y)=self.snapshot(rows)
         else:
@@ -298,12 +372,14 @@ class Game(c.Engine):
         self.stamp=int(marker(rows)[1])
         self.x,self.y=x+1,y+1
         self.state=(self.x,self.y,self.direction)
-        self.hptext=rows[2].split('Health:')[-1].strip().split()[0]
-        magic=re.search(r'\bMagic:\s*(\d+)\s*/\s*(\d+)',rows[3])
-        self.mptext='/'.join(magic.groups()) if magic else '—'
+        self.hptext,self.mptext=read_meters(rows)
+        self.visible_meters=None
         self.clock=rows[8].split('Time:')[-1].strip().split()[0] if 'Time:' in rows[8] else '-'
         self.title_en=rows[0][37:].replace('*WIZARD*','').strip()
         self.title=zh.title(self.title_en)
+        if re.search(r'\bBat\b',rows[11][37:]):
+            self.title+=' · 蝙蝠形态'
+            self.title_en+=' · Bat form'
         self.mobs={};self.asleep=set();self.plants={}
         self.conditions={}
         self.defences={}
@@ -374,6 +450,21 @@ class Game(c.Engine):
         self.feature=marker(rows)[3]
         if previous is None or previous.branch!=branch:self.combat=combat_fx.Combat()
         advanced=bool(old_clock and old_clock!=self.clock)
+        if previous and previous.branch==branch:
+            # Preserve an exact ranged bearing on idle turns, but never
+            # override a manual turn or Space's choice of adjacent enemy.
+            if (prior_pose and prior_pose[:2]==self.state[:2]
+                    and round(prior_pose[2])%8==self.direction and not self.combat.target):
+                self.state=prior_pose
+            if origin and advanced:
+                if aim:
+                    target=(origin[0]+int(aim[1]),origin[1]+int(aim[2]))
+                    self.combat.target=target
+                    self.face(target[0]-self.x,target[1]-self.y)
+                else:
+                    # Approach turns follow the actual step, including detours.
+                    dx,dy=self.x-origin[0],self.y-origin[1]
+                    if (dx,dy) in e.DIRECTIONS:self.face(dx,dy)
         if advanced or previous is None or previous.branch!=branch or set(self.mobs)!=self.combat.vitals.keys():
             rows,vitals=combat_fx.sample(self,rows,marker)
             self.stamp=int(marker(rows)[1])
@@ -427,9 +518,17 @@ class Game(c.Engine):
             if n:return ahead+(n if self.english else ent.label(n)).replace('_',' ')
         return ''
 
+    def face(self,dx,dy):
+        if dx or dy:
+            angle=math.atan2(dy,dx)*4/math.pi%8
+            self.direction=round(angle)%8
+            self.state=self.x,self.y,angle
+
     def key_for(self,k):
         self.combat.target=None
-        if k=='Z':return 'z'
+        self.auto_origin=(self.x,self.y) if k=='\t' else None
+        if k=='Z':
+            return 'Z' if 'Use Z to cast anyway' in getattr(self,'log_en','') else 'z'
         if k in ('a','d'):
             self.direction=(self.direction+(1 if k=='d' else -1))%8
             self.state=self.x,self.y,self.direction
@@ -450,9 +549,6 @@ class Game(c.Engine):
         if len(k)==1 and k in 'lnjbhyku':
             u,v=e.DIRECTIONS['lnjbhyku'.index(k)]
             if (self.x+u,self.y+v) in self.mobs:self.combat.target=(self.x+u,self.y+v)
-        if k=='\t':
-            adjacent=[p for p in self.mobs if max(abs(p[0]-self.x),abs(p[1]-self.y))==1]
-            if len(adjacent)==1:self.combat.target=adjacent[0]
         if k=='e':
             up=self.feature.startswith(('stone_stairs_up','exit_','escape_hatch_up'))
             return '<' if up else '>'

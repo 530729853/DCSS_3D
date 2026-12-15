@@ -22,3 +22,5 @@ __pycache__/
 *.pyc
 *.lock
 *.db
+
+!/RELEASE_NOTES.md

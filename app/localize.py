@@ -1,5 +1,5 @@
 """Display-only Chinese names for DCSS 3D. Never translate engine input or map cells."""
-import re,json
+import re,json,feedback,encounter_zh,messages_zh
 from pathlib import Path
 from functools import lru_cache
 import front,entities as ent
@@ -145,12 +145,27 @@ terms.update({k.casefold():v for k,v in event_zh.TEXT.items()})
 terms.update({'of acid':'（酸液）','of concussion':'（震荡）','of distortion':'（扭曲）','of entropy':'（熵变）','of deviousness':'（诡诈）','of entangling':'（缠绕）','of foul flame':'（邪焰）','of pain':'（痛苦）','of penetration':'（穿透）','of reaping':'（收割）','of rebuke':'（反击）','of sundering':'（破裂）','of valour':'（英勇）','of vampirism':'（吸血）','partisan':'翼矛'})
 # Longest phrases before individual words. Only match complete English words.
 terms.update({k.casefold():v for k,v in action_zh.TERMS.items()})
+terms.update({k.casefold():v for k,v in feedback.TERMS.items()})
+_titles=encounter_zh.titles(terms)
+terms.update(_titles)
+_title_rx=re.compile(r'(?<![a-zA-Z])(?:'+'|'.join(map(re.escape,sorted(_titles,key=len,reverse=True)))+r')(?![a-zA-Z])',re.I|re.ASCII)
+
+def encounter_list(m):
+    # Translate whole titles before splitting lists (e.g. Fire and Steel).
+    body=_title_rx.sub(lambda t:_titles[t[0].casefold()],m[1])
+    body=re.sub(r',? and (?:an? |the )?', '和',body)
+    body=re.sub(r', (?=an? |the |\d|[一-龥])','、',body)
+    body=re.sub(r'(?<![a-zA-Z0-9+-])(\d+) (?=[a-zA-Z])',r'\1个',body)
+    return '你遇到了'+body
 rx=re.compile(r"(?<![a-zA-Z])(?:"+'|'.join(re.escape(k) for k in sorted(terms,key=len,reverse=True))+r")(?![a-zA-Z])",re.I|re.ASCII)
 @lru_cache(maxsize=8192)
 def translate(s):
     if not s or s.startswith(('(c) Copyright','http','www.')):return s
     if s in scroll_zh.TEXT:return scroll_zh.TEXT[s]
     if s.lower() in faith.names:return faith.name(s)
+    if 'You encounter ' in s:
+        s=re.sub(r'\bYou encounter ([^.!?\n]+)',encounter_list,s)
+    s=feedback.prepare(messages_zh.prepare(s))
     s=faith.translate(s)
     if s.casefold() in terms:return terms[s.casefold()]
     s,labels=scroll_zh.prepare(s)
@@ -172,7 +187,11 @@ def message(s,hero):
     return hero.join(translate(part) for part in re.split(r'(?<!\w)'+name+r'(?!\w)',s)) if len(hero)>1 else translate(s)
 def title(s):
     name,sep,role=s.partition(' the ')
-    return name+' · '+(action_zh.TITLES.get(role) or translate(role)) if sep else s
+    if not sep:return s
+    title,_,suffix=role.partition(' (')
+    label=action_zh.TITLES.get(title) or translate(title)
+    if title=='Covere':label='披甲者'
+    return name+' · '+label+(' ('+translate(suffix) if suffix else '')
 def clip(s,n):
     size=0
     for i,c in enumerate(s):

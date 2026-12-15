@@ -241,7 +241,7 @@ class Lobby:
             if top>=6:self.put(x,top+2,'─'*width,LINE)
         else:
             self.put(x,top,'地牢爬行：石头汤    /    3D  0.35',AQUA)
-            self.put(x+width-14,top,'V 1.0   /   EN' if self.english else 'V 1.0   /   CN',MUTED)
+            self.put(x+width-14,top,'V 1.1   /   EN' if self.english else 'V 1.1   /   CN',MUTED)
             self.put(x,top+1,'-'*width,LINE)
         if not art and not home:
             # A small moving constellation even when the art pane is collapsed.
@@ -263,7 +263,7 @@ class Lobby:
         save_text=(lambda s:s) if self.english else save_label
         title_text=(lambda s:s) if self.english else localize.title
         heading={'overwrite':'同名存档','home':'踏入地牢','species':'选择种族','job':'选择职业','gear':'选择初始武器','name':'为冒险者命名','roll':'随机角色'}[kind]
-        self.put(x,top+3,heading+'   /   第一人称  V 1.0' if home else heading,GOLD)
+        self.put(x,top+3,heading+'   /   第一人称  V 1.1' if home else heading,GOLD)
         progress={'home':'冒险大厅','overwrite':'存档保护','species':'种族','job':'职业','gear':'初始装备','name':'命名','roll':'随机组合'}[kind]
         if self.english:progress=english.text(progress)
         self.put(x+width-wcswidth(progress),top+3,progress,MUTED)

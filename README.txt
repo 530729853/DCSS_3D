@@ -1,4 +1,4 @@
-DCSS 3D v1.0
+DCSS 3D v1.1
 Portable edition for Windows and Linux x86-64
 ============================================================
 
@@ -15,7 +15,7 @@ Windows 10 or 11 (64-bit)
   folder and run .\DCSS_3D.cmd --estate
 
 Linux x86-64
-  Open a terminal in DCSS_3D_v1.0 and run one of these commands.
+  Open a terminal in DCSS_3D_v1.1 and run one of these commands.
 
   bash DCSS_3D.sh                    Open the lobby
   bash DCSS_3D.sh --estate           Start or resume EmberVale
@@ -118,7 +118,8 @@ The camera follows at about eight tiles per second. Esc stops travel.
 Crawl interrupts travel when it detects danger.
 
 Select a spell with Z, aim with the arrows, confirm with Space or cancel
-with Esc. Targeting uses the classic map. Moving or turning can interrupt
+with Esc. Targeting keeps the first-person view with a map inset.
+Moving or turning can interrupt
 the casting animation without adding a turn. FAIL means the spell failed.
 NO MP means you need more magic points.
 
@@ -188,6 +189,8 @@ in music-volume.txt and combat-volume.txt. Action and interface effects
 play independently. SSH sessions are silent. Linux uses paplay or aplay
 for local sound. If neither program is available, playback is disabled.
 
+Only one music track plays at a time. Event music takes over the same
+channel. When it ends, the current scene determines which track resumes.
 Lobby music continues through character creation. In play, music follows
 the dungeon branch, nearby threats, combat, critical health, rest and
 the escape with the Orb of Zot. Actions and game messages trigger sound
@@ -217,7 +220,7 @@ The backup remains under game/characters/deleted_saves. To restore it,
 close the game, put the .cs file back in game/characters/saves and put
 its camera JSON back in game/characters. Avoid overwriting a newer save.
 
-For migration, close the game and copy the entire DCSS_3D_v1.0 folder,
+For migration, close the game and copy the entire DCSS_3D_v1.1 folder,
 including game. Keep the launchers with the rest of the package.
 
 

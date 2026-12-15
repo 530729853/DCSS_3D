@@ -51,7 +51,8 @@ def overview(line):
     if s.startswith('Branches:'):return '分支    [G] 前往    [?/b] 查看分支介绍'
     if s.startswith('Altars:'):return '神坛    [_] 前往    [?/g] 查看神明介绍'
     if s.startswith(('Shops:','Portals:','Annotations:','Exclusions:','Transporters:')):
-        s=re.sub(r'\(press (.*?) to reach them.*?\)',r'按 \1 前往',s)
+        if s.startswith('Shops:'):return '商店    [$] 前往    黄色表示古董店'
+        line=re.sub(r'\(press (.*?) to reach them.*?\)',r'按 \1 前往',s)
     # Keep level codes and player annotations usable as travel destinations.
     if re.match(r'^[\w]+:\d+\b',s):return s
     result=''
@@ -65,6 +66,8 @@ def overview(line):
 def is_list(head):
     return head.startswith(('Your spells (','Spells (','Ability -','Abilities -','Cast which spell','Your abilities','Abilities (','Which spell to cast'))
 def menu_line(s):
+    if s.startswith('Select a spell to forget'):return '选择要遗忘的法术    [?] 帮助    [!] 切换法术数据    [Esc] 退出'
+    s=s.replace('Your spells (forget)','选择遗忘的法术')
     if s=='Invocations -':return '神授能力'
     if s.startswith('Select a spell to describe'):return '选择法术查看详情    [?] 帮助    [!]/[I] 切换法术数据'
     if 'Memorise|Describe' in s:return '[Tab] 记忆 / 描述 / 隐藏 / 显示   [Ctrl-F] 搜索   [?] 帮助   [Esc] 退出'
@@ -89,16 +92,28 @@ def columns(line,ability_list=False):
             result=parts[1]+' '*(62-wcswidth(parts[1]))+parts[2]+(' '*(9-len(parts[2])))+parts[3].strip()
     return result
 def spell_note(s):
+    if s.startswith('Resists:'):
+        res={'rF':'火焰抗性','rC':'寒冷抗性','rElec':'电抗','rPois':'毒抗','rNeg':'负能量抗性','rCorr':'腐蚀抗性'}
+        return re.sub(r'\b(rF|rC|rElec|rPois|rNeg|rCorr)\b',lambda m:res[m[1]],sub(s))
+    if s.startswith('Cooldown:'):return s.replace('Cooldown:','冷却：').replace('turns','回合').replace('max power','威力上限')
+    if s.startswith('Noise: A bit loud'):return s.replace('Noise: A bit loud','噪声：稍响')
     if s.startswith('Miscasting this spell causes magic contamination'):
         msg='施法失败会造成魔法污染'
         extra=s.partition(' and also ')[2].rstrip('.')
         if extra:
+            kinds={'irresistible':'无法抵抗','draining':'吸能','fire':'火焰','cold':'寒冷','electric':'电击','poison':'毒素','physical':'物理','acid':'酸蚀'}
+            extra=re.sub(r'deals up to (\d+) ([a-z]+) or ([a-z]+) damage',lambda m:f'造成至多 {m[1]} 点伤害（{kinds.get(m[2],m[2])}或{kinds.get(m[3],m[3])}）',extra)
             extra=re.sub(r'deals up to (\d+) irresistible damage',r'造成至多 \1 点无法抵抗的伤害',extra)
+            extra=re.sub(r'deals up to (\d+) (draining|fire|cold|electric|poison) damage',lambda m:'造成至多 '+m[1]+' 点'+{'draining':'汲取','fire':'火焰','cold':'寒冷','electric':'电击','poison':'毒素'}[m[2]]+'伤害',extra)
             for old,new in [('either ',''),('poisons you','使你中毒'),('anchors you in place','将你定在原地'),(' or ','或'),('slows you','使你减速'),('confuses you','使你混乱'),('drains you','汲取你的生命'),('freezes you','将你冻结'),('burns you','灼伤你')]:extra=extra.replace(old,new)
             msg+='，还可能'+extra
         return msg+'。'
     m=re.match(r'With your current stats and equipment, training (.+?) to ([\d.]+) would reduce your failure rate to (\d+%)\. This would take about ([\d.]+) XLs?\.',s)
-    if m:return f'按当前属性和装备，将{sub(m[1])}练至 {m[2]} 级可把失败率降至 {m[3]}，约需提升 {m[4]} 个角色等级。'
+    if m:
+        label='与'.join(sub(name.removesuffix(' Magic')) for name in m[1].split(' and '))
+        return f'按当前属性和装备，将{label}练至 {m[2]} 级可把失败率降至 {m[3]}，约需提升 {m[4]} 个角色等级。'
+    if m:=re.match(r'You cannot reach a failure rate of (\d+%) for this spell by training only its schools',s):
+        return f'仅训练所属学派无法将此法术的失败率降至 {m[1]}。'
     if s.startswith("You aren't experienced enough"):return '你的等级还不足以施放这个法术。'
     if s.startswith('This spell would have no effect right now because you can'):return '视野内没有可受影响的敌人，此时施放不会生效。'
     if '(m)emorise' in s:return '[m] 记忆此法术'
@@ -127,7 +142,7 @@ def rows(lines,tr):
             if s.startswith('______'):break
             if not s:i+=1;continue
             j=i+1
-            if s.startswith(('Miscasting','With your current','This spell would','You aren')):
+            if s.startswith(('Miscasting','With your current','You cannot reach','This spell would','You aren')):
                 while not s.endswith('.') and j<len(lines) and lines[j].strip() and not lines[j].startswith('____'):
                     s+=' '+lines[j].strip()
                     j+=1

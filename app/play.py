@@ -1,7 +1,7 @@
 """Portable console frontend for DCSS 0.35."""
 import os,sys,time,ctypes,math,re
-from session import ROOT,Game,profile,marker,c,e,w,MAGIC_GUIDE,TRAVEL_MS
-import passage,faith,english
+from session import ROOT,Game,profile,marker,map_hud,read_meters,c,e,w,MAGIC_GUIDE,TRAVEL_MS
+import passage,faith,english,shop,interaction,portal_zh
 from concurrent.futures import ThreadPoolExecutor
 import localize,item_zh,event_zh,event_controls
 from lobby import Lobby,page,save_identity
@@ -47,10 +47,10 @@ HELP='''地牢爬行：石头汤    /    操作指南                           
             英文句号等待，e 使用脚下楼梯，< 和 > 直接上行或下行。
             I 人物   i 背包   B 魔法   X 地图   L 记录   , 拾取
             点击怪物头顶 [i]、血条或下方名字查看详情，Esc 返回。
-            小写 x 移动光标查看怪物，v 打开原版详情。
-            大写 Z 施法，点选法术，方向键瞄准，空格确认，Esc 取消。
+            小写 x 移动光标，v 查看详情。f 射击，F 选投掷物，V 唤起。
+            大写 Z 施法，方向键瞄准，空格确认。无有效目标时再按 Z 可强制施法。
             底栏菜单用标签或数字切换，Esc 返回。原版 F2 下按 I 看法术。
-            Q 请求保存退出，出现确认时按大写 Y。
+            Q 保存退出。瞄准中 Q 选择备投动作。系统菜单 ~ 中 S 保存，Q 放弃角色。
 
 原版界面    F2 或反引号切换。方向、施法、装备等均用原版按键。
             小写 q 喝药，z 施法，w 持用，W 穿甲，大写 S 保存退出。
@@ -92,7 +92,7 @@ def raw(g,zh,cols,rows,manual,error,grid=None):
         opening=any('Enter your name:' in line for line in display[:6])
         used=max((j+top for j,line in enumerate(display) if line.strip()),default=0)
         if rows<32 and (not opening or used>=rows):return ''
-        mapview='Health:' in display[2] and '@' in display[10][:33]
+        mapview=map_hud(display)
         details=item_zh.detail_rows(display,localize.translate) if zh and not mapview else None
         wrapped={}
         if zh and mapview:
@@ -136,7 +136,8 @@ def hud_meters(g,x,y,pitch):
             fg='fff0ad'
             bg='a13947' if n else '56202f'
         out.append(at(col,row,text,fg,bg,n))
-    draw_meters(put,x,y,pitch,g.hptext,g.mptext,gap=3,en=getattr(g,'english',False))
+    hp,mp=getattr(g,'visible_meters',None) or (g.hptext,g.mptext)
+    draw_meters(put,x,y,pitch,hp,mp,gap=3,en=getattr(g,'english',False))
     return ''.join(out)+'\033[48;2;5;12;22m'
 
 def shortcut_row(x,y,room,keys,accent):
@@ -157,14 +158,20 @@ def shortcut_row(x,y,room,keys,accent):
 
 def panel(g,width,height,top,left,hint_zoom):
     en=getattr(g,'english',False)
-    x,y,d=g.state
+    x,y,d=g.x,g.y,g.direction
     e.reveal(x,y)
     span=min(37,width-53)
     out=['\033[48;2;5;12;22m']
     def put(j,i,s,color='193;212;228'):
         out.append(f'\033[{top+height+j};{left+i}H\033[38;2;{color}m'+s)
     for j in range(8):put(j,0,' '*width)
-    def line(j,s,color='193;212;228'):put(j,1,trim(english.text(s) if en else s,width-span-4),color)
+    def line(j,s,color='193;212;228'):
+        text=english.text(s) if en else s
+        n=width-span-4
+        if wcswidth(text)>n:
+            tail=('… [L]' if j==2 else '…')
+            text=trim(text,n-wcswidth(tail))+tail
+        put(j,1,text,color)
     gold='255;192;94';mint='104;225;203';dim='124;154;174'
     head=('东','东南','南','西南','西','西北','北','东北')[d]
     room=width-span-4
@@ -207,6 +214,8 @@ def panel(g,width,height,top,left,hint_zoom):
         extra=f'{hint_zoom}   {width}×{height}'
         if room>=100+wcswidth(extra):put(6,room-wcswidth(extra)+1,extra,dim)
     focus=g.focus()
+    if focus and not inline and wcswidth(focus+'   '+meta)>room:
+        meta=travelling or str(g.clock)
     line(7,(focus or 'DCSS 0.35   /   独立巫师存档 · 不计分') if inline else (focus+'   '+meta if focus else meta),dim)
     for j in range(8):
         for i in range(span):
@@ -227,7 +236,8 @@ def panel(g,width,height,top,left,hint_zoom):
 def event_lines(display):
     # Only the in-game message pane. Leave full-screen menus and targeting intact.
     if event_controls.death_prompt(display):return event_controls.active(display)
-    if 'Health:' not in display[2] or '@' not in display[10][:33]:return []
+    if 'Health:' not in display[2]:return []
+    if not map_hud(display) and event_controls.pause_kind(display) not in ('more','continue'):return []
     lines=event_controls.active(display)
     if event_controls.targeting(lines):return []
     return lines
@@ -253,6 +263,13 @@ def popup(lines,zh,width,height,top,left,dash=None,guide='',review=False,offset=
     elif review:
         title='教程回顾'
         controls=[[('\r','返回大厅 (任意键)')]]
+    elif guide=='notice' or (more and portal_zh.notice(body)):
+        timed=portal_zh.notice(body)
+        title=('限时入口' if zh else 'Timed entrance') if timed else ('地牢消息' if zh else 'Dungeon messages')
+        controls=[[(' ','继续 (空格)' if zh else 'Continue (Space)')]]
+        if timed:body=[' '.join(body)]
+        else:body=event_zh.joined(body)
+        if zh:body=[localize.translate(s) for s in body]
     elif guide:
         title=guide
         controls=[[(' ','继续 (空格)')]]
@@ -278,7 +295,7 @@ def popup(lines,zh,width,height,top,left,dash=None,guide='',review=False,offset=
         title=english.text(title)
         body=english.paragraphs(body)
     def message_text(s):
-        if religion or guide or review or not zh:return s
+        if religion or guide or review or not zh or title=='限时入口':return s
         if s=='Die?':return '是否确认死亡？'
         if s=='You die...':return '你死了。'
         if s=='Are you sure you want to leave the Dungeon?':return '确定要离开地牢吗？'
@@ -358,9 +375,12 @@ def cast_aim(game,dash,width,height,left,top,now):
     chars,rgb=scene((x,y,angle),width,height,now)
     _,view=e.paint(chars,rgb,None,True,top,left)
     info=next((s for s in reversed(lines) if s.startswith('Aiming: ')),'')
-    if hasattr(game,'spell_fx'):game.spell_fx.aim(info,dx,dy)
+    if game.spell_fx.pending:game.spell_fx.aim(info,dx,dy)
     spell=event_zh.spell_names(info[8:].split(' (')[0])
+    source=next((s for s in reversed(lines) if s.startswith(('Fire:','Throw:','Hit:','Blink to where','Aiming:'))),'')
+    looking=event_controls.targeting(lines)=='look'
     match=re.search(r'(\d+)% to hit',' '.join(lines))
+    chance=re.search(r'chance to affect: (\d+%)',' '.join(lines))
     accuracy='    命中率 '+match[1]+'%' if match else ''
     pos=x+dx,y+dy
     target=event_controls.entities.actor_label(game.actors[pos]) if pos in game.actors else ('自己' if not dx and not dy else '地格')
@@ -369,17 +389,29 @@ def cast_aim(game,dash,width,height,left,top,now):
         spell=info[8:].split(' (')[0]
         target=game.actor_name(game.actors[pos]) if pos in game.actors else ('self' if not dx and not dy else 'tile')
         accuracy='    Hit '+match[1]+'%' if match else ''
+    if chance:accuracy+=('    Effect ' if en else '    生效概率 ')+chance[1]
+    if looking:spell='Inspect' if en else '查看'
+    elif source.startswith('Blink to where'):spell='Blink' if en else '闪现落点'
+    elif source and not source.startswith('Aiming:'):
+        action,_,name=source.partition(':')
+        spell=source if en else {'Fire':'射击','Throw':'投掷','Hit':'近战'}[action]+' '+localize.translate(name)
+    elif info and not en:
+        name=info[8:].split(' (')[0]
+        spell={'Throw Flame':'投掷火焰','Charm':'魅惑','Thunderbolt':'雷霆','Phantom Mirror':'幻影镜'}.get(name,localize.translate(spell))
     from dashboard import at,GOLD,AQUA
     out=['\033[?25l',view,*inset,at(left+width-22,top-1,'  @ You    X Target' if en else '  @ 自己    X 目标',AQUA,width=21)]
     if dx or dy:
         out.append(f'\033[{top+round(.425*height)};{left+width//2-2}H\033[0;93m[ + ]')
     base=top+height-1
     for j in range(8):out.append(at(left-1,base+j,'',width=width))
-    out.append(at(left+1,base,f'Aim   {spell}    Target  {target}    Range {max(abs(dx),abs(dy))}'+accuracy if en else '施法瞄准    '+spell+'    目标  '+target+f'    距离 {max(abs(dx),abs(dy))} 格'+accuracy,GOLD,width=width-4))
+    out.append(at(left+1,base,f'Aim   {spell}    Target  {target}    Range {max(abs(dx),abs(dy))}'+accuracy if en else '瞄准    '+spell+'    目标  '+target+f'    距离 {max(abs(dx),abs(dy))} 格'+accuracy,GOLD,width=width-4))
     detail=game.monster_info(pos) if pos in game.mobs else '方向键移动目标，右上角显示瞄准范围和落点。确认后恢复原先朝向。'
     out.append(at(left+1,base+1,english.text(detail) if en else detail,AQUA,width=width-4))
     out.append(event_controls.buttons(dash,left+1,base+3,width-4,[('y','左上'),('k','上'),('u','右上'),('h','左'),('l','右'),('b','左下'),('j','下'),('n','右下')]))
-    out.append(event_controls.buttons(dash,left+1,base+5,width-4,[('\r','确认施放 (空格)'),('\x1b','取消 (Esc)')]))
+    actions=[('v','Inspect (v)' if en else '查看 (v)'),('.','Travel (.)' if en else '前往 (.)')] if looking else [('\r','Confirm (Space)' if en else '确认目标 (空格)')]
+    if any('Q - select action' in s for s in lines):actions.append(('Q','Action (Q)' if en else '选择动作 (Q)'))
+    actions.append(('\x1b','Cancel (Esc)' if en else '取消 (Esc)'))
+    out.append(event_controls.buttons(dash,left+1,base+5,width-4,actions))
     pitch=min(54,(width-4)//2)
     out.append(hud_meters(game,left-1+width//2-pitch,base+7,pitch))
     return ''.join(out)+'\033[0m'
@@ -414,7 +446,11 @@ def play_loop(game,grid,mouse,removed,music):
     religion=None
     option_page=0
     animate=0
-    manual=helping=False
+    manual=helping=dead=False
+    saved_menu=None
+    overlay=''
+    stats_open=False
+    focus=None
     zoom='使用当前终端的字号快捷键，字体越小，画面分辨率越高。'
     hint='终端调字号'
     if grid:
@@ -490,6 +526,10 @@ def play_loop(game,grid,mouse,removed,music):
             with game.lock:
                 display=game.screen.display
                 painted=game.seq
+                focus=next((i for i in range(1,32) if game.screen.buffer[i][1].bg=='brightblack'),None)
+                shop_focus=None
+                if display[0].strip().startswith('Welcome to '):
+                    shop_focus=next((i for i in range(1,30) if game.screen.buffer[i][1].bg=='brightblack'),None)
                 option_page=0
                 dash.text_offset=-1
                 target_kind=''
@@ -505,7 +545,9 @@ def play_loop(game,grid,mouse,removed,music):
                     dash.text_offset=0
                 dying=bool(game.state and not manual and not error and
                            (event_controls.death_prompt(display) or native and native[0]==[event_controls.DEATH]))
+                if pause=='more' and 'You die...' in ' '.join(event_controls.active(display)):dead=True
                 if dying:
+                    game.visible_meters=None
                     dash.reset()
                     guide=''
                     if not game.hptext.startswith('0/'):game.combat.hurt=now
@@ -545,6 +587,18 @@ def play_loop(game,grid,mouse,removed,music):
                 passage.show('exit',cols,rows,send)
                 last=None
                 lobby.invalidate()
+            # On resume Crawl may pause before the first ready() and before
+            # drawing @. Buffer only passive messages, never answer a choice.
+            if (not game.state and not kind and pause=='more' and 'Health:' in display[2]
+                    and not manual and not error and guide in ('','notice')):
+                pending=[s for s in event_controls.active(display) if not s.startswith('--more--')]
+                if pending and 'You die...' not in pending:
+                    guide='notice'
+                    guide_lines.extend(pending)
+                    mode='loading'
+                    game.pty.write(' ')
+                    sent_at=time.monotonic()
+                    continue
             if guide and not game.state and pause=='more' and not kind and 'Health:' in display[2] and not manual and not error:
                 # Some starts have a second page before ready() can supply the scene.
                 for msg in event_controls.active(display):
@@ -578,10 +632,18 @@ def play_loop(game,grid,mouse,removed,music):
                 dash.reset()
                 dash.group=','
                 dash.first=display[0].strip()
+            if dash.group=='i' and interaction.secondary(display):
+                # Use the same picker as the direct read command, including confirmations.
+                dash.reset()
             if dash.group:
                 dash.observe(display)
             build=None
             mark=marker(display)
+            # Wait for the initial ready() marker before accepting input on a partial HUD.
+            if not game.state and not mark and not manual and not error and not pause and not kind and map_hud(display) and now-game.changed<.75:
+                painted=-1
+                time.sleep(.015)
+                continue
             if manual or error:game.spell_fx.pending=False
             if casting and not mark and 'Health:' in display[2]:
                 prompt=' '.join(event_controls.active(display))
@@ -636,7 +698,11 @@ def play_loop(game,grid,mouse,removed,music):
                                 game.direction=e.DIRECTIONS.index(delta)
                                 game.state=game.x,game.y,game.direction
                         music.sync(game)
-                        if game.tips:
+                        if guide=='notice':
+                            original=' '.join(guide_lines)
+                            if not any(original in en for _,en in game.history):
+                                game.history.append((localize.translate(original),original))
+                        elif game.tips:
                             guide='探索指引'
                             guide_lines=game.tips
                         if guide and old is None:game.log_en='L Message history   F1 Controls';game.log='按 L 回看消息，按 F1 查看第一人称操作。'
@@ -649,12 +715,17 @@ def play_loop(game,grid,mouse,removed,music):
                         origin=game.state;began=-1.;last=None
                     if mode!='view':last=None
                     mode='event' if guide else 'view'
+                    overlay=''
                     if guide:lines=guide_lines
+                    if stats_open and not manual and not error and not guide:
+                        mode='stats'
+                    stats_open=False
                     if rows<32:continue
                 except (RuntimeError,ValueError,KeyError,IndexError,AttributeError) as ex:
                     manual=True;mode='raw';error=('同步暂停，F2 重试。' if zh else 'Sync paused. F2 to retry. ')+str(ex).splitlines()[0][:36]
                     game.reload=True
             else:
+                if game.state and not manual:game.travel_clock=''
                 lines=event_lines(display) if game.state and not manual and not error else []
                 if native:lines=native[0]
                 if religion:lines=religion[1]
@@ -669,18 +740,30 @@ def play_loop(game,grid,mouse,removed,music):
                         # Defer the refresh until the native targeting screen closes.
                         game.reload=True
                         if not manual:build=placement
-                mode='event' if lines else 'raw'
-                if casting and target_kind=='aim' and not lines:
-                    mode='castaim'
+                if any('Select layers to display:' in line for line in display[21:]) and not manual and not error:
+                    lines=event_controls.active(display)
+                    target_kind=''
+                store=shop.page(display,mode) if game.state and not manual and not error else None
+                kind=''
+                if not manual and not error and not dash.group and not store and not opening:
+                    if game.state:kind=interaction.classify(display,overlay or mode,dead)
+                    else:kind=interaction.before_game(display,overlay)
+                if kind!=overlay:dash.guide_section=0
+                overlay=kind
+                mode=store or ('overlay' if kind and not lines else 'event' if lines else 'raw')
+                if mode=='event' and game.state and not dying and 'Health:' in display[2]:
+                    game.visible_meters=read_meters(display,game.hptext,game.mptext)
+                if target_kind in ('aim','look') and not lines and not manual and not error:
+                    mode='castaim' if casting else 'aim'
                 last=None
             redraw=True
         custom=mode=='raw' and opening and not manual and not error
         loading=mode=='loading' or (mode=='raw' and not game.state and not any(r.strip() for r in display))
         music.observe(dash)
-        in_game=game.state and not manual and not error and (mode in ('view','event') or dash.group or build or target_kind)
+        in_game=game.state and not manual and not error and (mode in ('view','event','shop','shop_detail','shop_spell','overlay','aim','castaim','stats') or dash.group or build or target_kind)
         if not custom:
             if mouse:
-                if in_game or pause:mouse.enable()
+                if in_game or pause or mode=='overlay':mouse.enable()
                 else:mouse.close()
             if not loading:lobby.invalidate()
         hover=dash.dirty and not redraw
@@ -702,17 +785,37 @@ def play_loop(game,grid,mouse,removed,music):
                 if frame:send(frame)
                 redraw=False
                 animate=now+.125
+        elif mode in ('shop','shop_detail','shop_spell','overlay','stats'):
+            if redraw:
+                w0,h0=viewport(cols,rows,preset)
+                left,top=(cols-w0)//2+1,(rows-h0-8)//2+1
+                if game.state:
+                    a,b=scene(game.state,w0,h0+8,now)
+                    _,out=e.paint(a,b,None,True,top,left)
+                else:out='\033[0m\033[2J'
+                if mode=='stats':card=interaction.stats(dash,game,cols,rows)
+                elif mode=='overlay':card=interaction.draw(dash,display,overlay,cols,rows,focus)
+                else:card=shop.draw(dash,display,cols,rows,mode!='shop',shop_focus)
+                send('\033[?25l'+out+card)
+                redraw=False
+                last=None
         elif dash.group and not manual and not error and mode!='event':
             if redraw:
                 send(dash.draw(game,cols,rows,hover))
                 redraw=False
                 last=None
-        elif mode=='castaim':
+        elif mode in ('castaim','aim'):
             if redraw:
                 dash.hits.clear()
                 w0,h0=viewport(cols,rows,preset)
                 left,top=(cols-w0)//2+1,(rows-h0-8)//2+1
                 send(cast_aim(game,dash,w0,h0,left,top,now))
+                redraw=False
+        elif mode=='raw' and manual and saved_menu and saved_menu[0].command=='\x10' and display[0].strip()==saved_menu[1] and not map_hud(display):
+            if redraw:
+                history=saved_menu[0]
+                history.english=not zh
+                send(history.draw(game,cols,rows))
                 redraw=False
         elif mode=='raw':
             if redraw:
@@ -773,6 +876,18 @@ def play_loop(game,grid,mouse,removed,music):
         if k=='F3':
             switch_language()
             continue
+        if mode=='overlay' and zh and overlay in ('species_help','job_help'):
+            if k in ('\x1b[5~','\x1b[A','\x1b[6~','\x1b[B',' '):
+                delta=-1 if k in ('\x1b[5~','\x1b[A') else 1
+                dash.guide_section=max(0,min(2,dash.guide_section+delta))
+                redraw=True
+                continue
+        if mode=='overlay' and overlay=='acquire' and interaction.confirming(display):
+            if k not in ('y','Y','n','N','\x1b','\r'):continue
+            k='y' if k in ('y','Y') else 'n'
+        if mode=='stats':
+            mode='view';last=None;redraw=True
+            if k in ('\x1b','\r',' ','@'):continue
         if mode=='view' and game.travel_clock:
             # Ctrl-R only redraws if Crawl stops just before delivery.
             game.pty.write('\x12')
@@ -782,7 +897,8 @@ def play_loop(game,grid,mouse,removed,music):
             redraw=True
             if inspector.selected is None:last=None
             continue
-        if mode=='castaim' and k==' ':k='\r'
+        if mode in ('castaim','aim') and k==' ' and target_kind!='look':k='\r'
+        if mode=='view' and not dash.group and k=='?':k='F1'
         if mode=='event' and k in ('prev:options','next:options','prev:text','next:text'):
             music.cue('翻页')
             delta=1 if k.startswith('next:') else -1
@@ -797,7 +913,7 @@ def play_loop(game,grid,mouse,removed,music):
                 game.pty.write(k)
                 sent_at=time.monotonic()
             continue
-        if custom or dash.group or mode in ('event','castaim'):
+        if custom or dash.group or mode in ('event','castaim','aim','shop','shop_detail','shop_spell','overlay'):
             if k=='\r':music.cue('确认')
             elif k=='\x1b':music.cue('取消')
             elif k in ('\x1b[5~','\x1b[6~'):music.cue('翻页')
@@ -846,7 +962,17 @@ def play_loop(game,grid,mouse,removed,music):
                 last=None;redraw=True
             continue
         if k in ('F2','\x60'):
-            dash.reset()
+            if not manual:
+                saved_menu=(dash,display[0].strip(),overlay) if dash.group or overlay else None
+                dash=Dashboard()
+                dash.english=not zh
+            elif saved_menu:
+                previous,heading,old_overlay=saved_menu
+                if display[0].strip()==heading and not map_hud(display):
+                    dash=previous
+                    dash.english=not zh
+                    overlay=old_overlay
+                saved_menu=None
             manual=not manual;error='';painted=-1;last=None
             continue
         if k=='F4':
@@ -876,12 +1002,14 @@ def play_loop(game,grid,mouse,removed,music):
             # A preset only fills an empty input. Enter is a separate user action.
             if not lines or lines[-1]!=event_controls.TERRAIN or k not in event_controls.entities.features:continue
         if mode=='view':
+            if k=='\x1b':continue
             if k in ('q','Q','S'):
                 game.save_exit()
                 if game.pty.isalive():manual=True;painted=-1
                 continue
             k={'\x1b[A':'w','\x1b[B':'s','\x1b[D':'a','\x1b[C':'d'}.get(k,k)
             if k in ('a','d','w','s','z','c') and time.monotonic()-began<duration:continue
+            stats_open=k=='@'
             before=game.state
             if k=='Z':
                 casting='start'

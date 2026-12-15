@@ -3,7 +3,7 @@ import json,re
 from pathlib import Path
 from functools import lru_cache
 from wcwidth import wcswidth
-import front,menu_zh
+import front,menu_zh,equipment_zh,pages_zh
 
 @lru_cache(maxsize=1)
 def descriptions():
@@ -25,6 +25,13 @@ def descriptions():
         'It is cumbersome to wear, and slightly impedes the evasion, spellcasting ability, and attack speed of the wearer. These penalties are reduced by the wearer\'s Shields skill and Strength; mastering Shields eliminates penalties.':'装备后会略微降低闪避、施法能力和攻击速度。力量与盾牌技能可减轻这些惩罚，盾牌技能满级后可完全消除。',
         "Reading this right now will have no effect: you don't currently have any unidentified items.":'现在阅读不会生效，因为你没有未鉴定的物品。',
     })
+    data.update({
+        'Once activated, this device is rendered temporarily inert. However, it recharges as you gain experience.':'使用后会暂时失效，获得经验可为它充能。',
+        'Additional devices of the same type can be combined with it to improve the rate at which it recharges.':'合并同类装置可加快充能。',
+        'Increasing your evocations skill will improve the rate at which it recharges.':'提高唤起技能可加快充能。',
+        'However, it recharges as you gain experience.':'获得经验可为它充能。',
+    })
+    equipment_zh.variants(data)
     return data
 
 QUOTES={
@@ -56,6 +63,8 @@ ATTR={'AC':'护甲','EV':'闪避','SH':'格挡','attack delay':'攻击耗时','a
       'damage rating':'伤害评级','Str':'力量','Dex':'敏捷','Int':'智力','Skill':'技能',
       'MP':'魔力','HP':'生命','Strength':'力量','Intelligence':'智力','Dexterity':'敏捷'}
 TAGS.update({'branded':'特殊词缀','missile':'投掷物','missiles':'投掷物','poison':'毒素','poisoned':'淬毒','curare':'箭毒','silver':'白银','heavy':'沉重','flame':'火焰','freeze':'寒冰','elec':'电击','drain':'汲取','distort':'扭曲','holy':'神圣','chaos':'混沌','vamp':'吸血','venom':'毒液','enchanted':'已附魔','identified':'已鉴定','unidentified':'未鉴定','unbranded':'无词缀','wearable':'可穿戴','quivered':'已设快捷','armour':'护甲','weapon':'武器','jewelry':'首饰','jewellery':'首饰'})
+TAGS.update(equipment_zh.aliases())
+TAGS.update({'evoker':'唤起物','misc':'杂物','spellbook':'法术书','book':'书籍'})
 for slot,name in [('helmet','头部'),('head','头部'),('cloak','披风'),('boots','足部'),('gloves','手部'),('shield','盾牌'),('bardings','马铠'),('barding','马铠'),('hat','帽子'),('aux','辅助')]:
     TAGS[slot+' armour']=name+'护甲'
 ATTR.update({'evasion':'闪避','strength':'力量','intelligence':'智力','dexterity':'敏捷','shielding':'格挡','health':'生命上限','magic capacity':'魔力上限','accuracy & damage with ranged weapons and melee':'近战和远程命中与伤害','accuracy and damage with ranged weapons and melee':'近战和远程命中与伤害','spell failure':'施法失败率','stealth':'潜行','willpower':'意志'})
@@ -83,6 +92,15 @@ def training(s):
     return f'按 {ratio} 的训练比例，练到 {m[4]} 级所需经验约相当于提升 {m[6]} 个角色等级。'
 
 def mechanics(s,tr):
+    if m:=re.fullmatch(r'Charges: (\d+)\. Once all charges have been used, this device is rendered temporarily inert\.',s):
+        return f'剩余 {m[1]} 次，用尽后暂时失效。'
+    if re.match(r'^Spells\s+Type\s+Level\s+Known',s):return '法术                            学派                    等级      已学'
+    if m:=re.fullmatch(r'([a-zA-Z]) - (.+?)\s{2,}(.+?)\s+(\d+)\s+(yes|no)',s):
+        return f'{m[1]} - {menu_zh.sub(m[2])}    {menu_zh.sub(m[3])}    {m[4]} 级    '+('已学' if m[5]=='yes' else '未学')
+    prop=re.fullmatch(r'([^: ]+):\s+(It .+)',s)
+    if prop:return mechanics(prop[2],tr)
+    if (value:=equipment_zh.stats(s,tr)):return value
+    s=' '.join(s.split())
     if (value:=training(s) or provenance(s,tr)):return value
     m=re.fullmatch(r'Your (.+?) would remain unchanged\.?',s)
     if m:return ATTR.get(m[1],tr(m[1]))+'保持不变。'
@@ -118,7 +136,11 @@ def mechanics(s,tr):
         values=[]
         for key in keys:
             k=re.sub(r'\barmor\b','armour',key,flags=re.I)
-            values.append(TAGS.get(k.casefold()) or tr(k))
+            label=TAGS.get(k.casefold())
+            if not label:
+                stat=re.fullmatch(r'(AC|SH|EV|Int|Dex|Str|MP|HP|Slay)([+-]\d+)',k)
+                label=(ATTR.get(stat[1],'杀伤')+stat[2]) if stat else tr(k)
+            values.append(label)
         return ('搜索分类：' if search else '菜单着色分类：')+' · '.join(dict.fromkeys(values))
     if '(=)adjust' in s or '(i)nscribe' in s:
         def action(m):
@@ -131,7 +153,7 @@ def mechanics(s,tr):
         return tr(m[2])+'稀有度：'+freq.get(m[1],m[1])
     m=re.fullmatch(r'It affects your (.*?) \((.*?)\)\.',s)
     if m:return ATTR.get(m[1],tr(m[1]))+' '+m[2]
-    m=re.match(r"Your skill: ([\d.]+); use \(s\) to set ([\d.]+) as a target for (.+)\.",s)
+    m=re.match(r"Your (?:base )?skill: ([\d.]+); use \(s\) to set ([\d.]+) as a target for (.+)\.",s)
     if m:return f'当前技能等级 {m[1]}，按 [s] 将{tr(m[3])}的训练目标设为 {m[2]}。'
     m=re.fullmatch(r'(?:This weapon|It) falls into the \'(.+?)\' category\. (.*)',s)
     if m:s='武器类别：'+tr(m[1])+'。'+m[2]
@@ -143,11 +165,13 @@ def mechanics(s,tr):
         (r'It is (?:a|an) one-handed weapon\.',r'单手武器。'),
         (r'It is a two-handed weapon\.',r'双手武器。'),
         (r'It hits all enemies adjacent to the wielder, dealing less damage to those not targeted\.',r'攻击相邻的所有敌人，对非主目标伤害较低。'),
+        (r'It has an extended reach(?: \(target with \[v\]\))?\.',r'攻击距离较远，可按 [v] 指定目标。'),
+        (r'\(Hvy\)',r'（沉重）'),
         (r'It can be evoked to extend its reach\.',r'可唤起以延长攻击距离。'),
         (r'It is good for stabbing helpless or unaware enemies\.',r'适合刺杀无力反抗或未察觉你的敌人。'),
         (r'It is (?:especially|extremely) good for stabbing helpless or unaware enemies\.',r'特别适合刺杀无力反抗或未察觉你的敌人。'),
-        (r'If you (take off|remove|unwield) this (?:armour|weapon|item|ring|amulet|jewellery):',r'卸下后属性变化如下'),
-        (r'If you (wear|put on|wield|equip|switch to wearing|switch to wielding) this (?:armour|weapon|item|ring|amulet|jewellery):',r'装备后属性变化如下'),
+        (r'If you (take off|remove|unwield) this (?:armour|weapon|item|ring|amulet|jewellery|staff):',r'卸下后属性变化如下'),
+        (r'If you (wear|put on|wield|equip|switch to wearing|switch to wielding) this (?:armour|weapon|item|ring|amulet|jewellery|staff):',r'装备后属性变化如下'),
         (r'Base armour rating:',r'基础护甲：'),(r'Base shield rating:',r'基础格挡：'),
         (r'Encumbrance rating:',r'妨碍值：'),(r'Max blocks/turn:',r'每回合最多格挡：'),
         (r'\(Ench\)',r'（附魔）'),(r'Base accuracy:',r'基础命中：'),(r'Base damage:',r'基础伤害：'),
@@ -160,18 +184,49 @@ def mechanics(s,tr):
     s=re.sub(r'\((Dex|Str|Int|Skill)\)',lambda m:'（'+ATTR[m[1]]+'）',s)
     return tr(s).removesuffix('.')
 
-def wrap(text):
+def wrap(text,width=90):
+    if width<2:raise ValueError('Text area must fit a wide character')
     for part in text.splitlines():
-        while wcswidth(part)>90:
-            n=90
-            while wcswidth(part[:n])>90:n-=1
+        while wcswidth(part)>width:
+            n=width
+            while wcswidth(part[:n])>width:n-=1
             yield part[:n]
             part=part[n:]
         yield part
 
-def detail_rows(display,tr):
-    if not re.match(r'^\s*[A-Za-z$] - .+',display[0]) or not any(
-            '(=)adjust' in s or '(i)nscribe' in s or 'Stash search prefixes:' in s for s in display):
+def item_name(text,tr):
+    if m:=re.fullmatch(r"(.+?) of ([A-Z][^{}]+?) (\{.+\})",text):
+        return tr(m[1])+'「'+m[2]+'」'+tr(m[3].replace('Bane','灾厄'))
+    # Translate a known brand inside the first property slot, never a player inscription.
+    text=re.sub(r'(\{)([a-z]+(?: [a-z]+)?)(?=,)',lambda m:'{'+TAGS.get(m[2],m[2]),text)
+    text=text.removesuffix('.')
+    if m:=re.fullmatch(r'(?:[Aa] )?(parchment|manual) of (.+?)( \(unknown\))?',text,re.I):
+        return (menu_zh.sub(m[2])+'羊皮纸' if m[1].lower()=='parchment' else tr(m[2])+'技能手册')+('（未鉴定）' if m[3] else '')
+    return tr(text)
+
+def lookup(entry,tr):
+    # Ego names are printed by describe.cc, separately from the database body.
+    prefix=''
+    m=re.match(r"^'([^']+)':\s*",entry)
+    if m:
+        prefix=tr(m[1]).strip(' （）')+'：'
+        entry=entry[m.end():]
+    prop=re.match(r'^([^:]{1,20}): (?=[A-Z])',entry)
+    if prop:
+        label=prop[1]
+        entry=entry[prop.end():]
+        name=TAGS.get(label.lower())
+        prefix=name+'：' if name else ''
+    if entry.startswith('A strange sea fossil'):
+        entry=re.sub(r"Causes the wearer's .+? to transform","Causes the wearer's hands to transform",entry)
+    if entry in descriptions():return prefix+descriptions()[entry]
+
+def detail_rows(display,tr,shop=False):
+    special=pages_zh.translate(display,tr)
+    if special is not None:return special
+    if any('Stash search prefixes:' in row for row in display) and not re.match(r'^\s*[A-Za-z$] - ',display[0]):shop=True
+    if not shop and (not re.match(r'^\s*[A-Za-z$] - .+',display[0]) or not any(
+            '(=)adjust' in s or '(i)nscribe' in s or 'Stash search prefixes:' in s for s in display)):
         return menu_zh.rows(display,tr)
     lines=[x.strip() for x in display]
     result=menu_zh.quote_rows(display)
@@ -179,7 +234,7 @@ def detail_rows(display,tr):
         parts=list(wrap(text))
         if len(parts)>end-i:return
         for j in range(i,end):result[j]=parts[j-i] if j-i<len(parts) else ''
-    put(0,1,lines[0][:4]+tr(lines[0][4:].removesuffix('.')))
+    put(0,1,item_name(lines[0],tr) if shop else lines[0][:4]+item_name(lines[0][4:],tr))
     i=1
     while i<len(lines):
         if i in result or not lines[i] or lines[i].startswith('___'):
@@ -191,9 +246,9 @@ def detail_rows(display,tr):
         matched=None
         for end in range(i,len(lines)):
             if not lines[end]:continue
-            entry=(entry+' '+lines[end]).strip()
-            if entry in descriptions():matched=(end+1,descriptions()[entry])
-        if not matched and lines[i].startswith(('At ','You took ','You bought ','You found ','You acquired ','You stumbled ','Your wizardly ','It increases the power')):
+            entry=(entry+' '+' '.join(lines[end].split())).strip()
+            if (value:=lookup(entry,tr)):matched=(end+1,value)
+        if not matched and lines[i].startswith(('At ','Your skills are insufficient','You took ','You bought ','You found ','You acquired ','You stumbled ','Your wizardly ','It increases the power')):
             entry=''
             for end in range(i,min(i+3,len(lines))):
                 if not lines[end]:break
@@ -216,6 +271,8 @@ def detail_rows(display,tr):
             put(i,j,quote)
         elif text.startswith(('“','"')):
             for n in range(i,j):result[n]=display[n].rstrip()
+        elif '(=)adjust' in text and text.startswith('('):
+            put(i,j,mechanics(text,tr))
         elif text.startswith(('Stash search','Menu/colouring','This weapon falls','It falls into')):
             put(i,j,mechanics(text,tr))
         else:

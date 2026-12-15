@@ -1,6 +1,7 @@
 """Context-sensitive equipment, missile, melee and unidentified potion text."""
 import re
 import entities
+import encounter_zh
 
 COLOURS=dict(zip(
     'clear blue black silvery cyan purple orange inky red yellow green brown ruby white emerald grey pink coppery golden dark puce amethyst sapphire'.split(),
@@ -83,13 +84,14 @@ def prepare(s):
     s=re.sub(r'fails to defend (?:itself|himself|herself|themselves)\.','没能挡住攻击。',s)
     s=re.sub(r'\b(The|Some) (rock|slime|weird stuff) shatters into small pieces\.',
              lambda m:{'rock':'岩石','slime':'黏液墙','weird stuff':'怪异的物质'}[m[2]]+'碎成了小块。',s)
-    return s
+    return encounter_zh.prepare(s)
 
 def continues(prev,line):
     if not prev or not line or prev.endswith(('.','!','?')):return False
     tail=re.split(r'[.!?] +',prev)[-1]
     combined=tail+' '+line
-    return bool(re.match(r'You (?:continue |start |stop |finish |strike |catch |pounce on )',combined)
+    return bool(encounter_zh.continues(tail,line)
+                or re.match(r'You (?:continue |start |stop |finish |strike |catch |pounce on )',combined)
                 or re.match(r'Your [+-]\d',combined)
                 or re.match(r'The [^.!?]*\b(?:shoots|throws|sling bullet|is poisoned|fails to defend)\b',combined)
                 or tail.count('{')>tail.count('}'))
